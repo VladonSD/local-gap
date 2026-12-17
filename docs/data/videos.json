@@ -1,0 +1,5146 @@
+[
+  {
+    "id": "GEO8nnkC5uY",
+    "title": "What AI Models Actually Run On A 96GB Mac?",
+    "channel": "The Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=GEO8nnkC5uY",
+    "characters": 18913,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "8wTnhA2RwW8",
+    "title": "M5 Ultra vs M6 running Qwen3.8-27B Locally via TensorFold: 3.66× Faster",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=8wTnhA2RwW8",
+    "characters": 3392,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 293,
+      "Documents": 276,
+      "Agents": 278,
+      "Mac Studio": 33,
+      "Mac mini": 24,
+      "MLX": 126
+    }
+  },
+  {
+    "id": "qZTmBhKz7b0",
+    "title": "Qwen 3.8 27B Just Got 2× Faster on Mac Same Hardware",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=qZTmBhKz7b0",
+    "characters": 16117,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 40,
+      "Documents": 936,
+      "Agents": 567,
+      "RTX": 585,
+      "MLX": 141
+    }
+  },
+  {
+    "id": "O3SEDRGacN0",
+    "title": "7 Local LLM Engines Tested on Mac Studio M5 Ultra with Inking-2-Mini (348 tok/s!)",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=O3SEDRGacN0",
+    "characters": 11906,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "kLNDGwaHohE",
+    "title": "Local AI on a Mac Is a Waste of Money (M5 Pro vs a $20 Subscription)",
+    "channel": "JSyntax",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kLNDGwaHohE",
+    "characters": 7725,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "RJrRsjs7w58",
+    "title": "Is a 4B Local Model Actually Good at Coding? Qwen 3.5 Review",
+    "channel": "WEBdoze",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=RJrRsjs7w58",
+    "characters": 12241,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "DuCGcvkTtfw",
+    "title": "Apple MLX Tutorial: Fine-Tune an LLM on Your Mac (QLoRA)",
+    "channel": "RainyTech",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DuCGcvkTtfw",
+    "characters": 12111,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "L7noXCBSObc",
+    "title": "Qwen 3.8 27B Just Hit 200 Token/s on Mac M5 (Lithos Metal)",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=L7noXCBSObc",
+    "characters": 19179,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 47,
+      "Documents": 605,
+      "Email": 1076,
+      "Agents": 775,
+      "Mac mini": 951,
+      "RTX": 594,
+      "MLX": 414
+    }
+  },
+  {
+    "id": "19STGhVkHxo",
+    "title": "MacBook Pro M5 Max vs Qwen 35B: The Ultimate Local AI Test",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=19STGhVkHxo",
+    "characters": 10802,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 68,
+      "Documents": 46,
+      "Invoices & OCR": 506,
+      "Agents": 640,
+      "Mac Studio": 845,
+      "MLX": 19
+    }
+  },
+  {
+    "id": "x_qmqqp6d7s",
+    "title": "Why Your Mac Is Slow at Local AI (And It's Not the Chip)",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=x_qmqqp6d7s",
+    "characters": 14891,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac mini": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "c9VPDM1TYcs",
+    "title": "Qwen 3.8 27B on MacBook Pro M5 Max vs RTX 5090: 31 vs 134 Tokens/s",
+    "channel": "Laxmi Kant | KGP Talkie",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=c9VPDM1TYcs",
+    "characters": 10784,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "4KZQHoalPck",
+    "title": "I Ran DeepSeek V4.1 Flash On My 256GB Mac Studio (It’s Insane)",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=4KZQHoalPck",
+    "characters": 12140,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "iI4AtvOqWlk",
+    "title": "Can you run DeepSeek 4.1 Flash on a Mac Studio M5 Ultra?",
+    "channel": "Local Explained",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=iI4AtvOqWlk",
+    "characters": 27337,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 641,
+      "Agents": 258,
+      "Mac Studio": 23,
+      "RTX": 1133,
+      "MLX": 128
+    }
+  },
+  {
+    "id": "pa14qC2immA",
+    "title": "Deepseek **V4.0** Flash 0731 on M5 Ultra Mac Studio 256GB [medium optimization]",
+    "channel": "Elite Test Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=pa14qC2immA",
+    "characters": 14663,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "DtrI5Si67f8",
+    "title": "DeepSeek V4.1 Flash on 4 DGX Sparks, and the M5 Ultra Wait",
+    "channel": "Measured Locally",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DtrI5Si67f8",
+    "characters": 6378,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "9TyJ9s26ylc",
+    "title": "DeepSeek V4 Flash Runs FULLY LOCAL on Apple Silicon — ds4.c Changes Everything",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=9TyJ9s26ylc",
+    "characters": 2310,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "d2aa6Hnn4y8",
+    "title": "DeepSeek V4 Flash on a Mac Should Be IMPOSSIBLE (Full Setup)",
+    "channel": "James Layne",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=d2aa6Hnn4y8",
+    "characters": 13392,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Meetings": null,
+      "Agents": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "6UjDw-2s4ik",
+    "title": "Can a $22K Mac Studio Replace Claude Subscription? (512GB M5 Ultra)",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6UjDw-2s4ik",
+    "characters": 22893,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 853,
+      "Documents": 211,
+      "Agents": 490,
+      "Mac Studio": 433,
+      "MLX": 788
+    }
+  },
+  {
+    "id": "a0GesZXLwfc",
+    "title": "Deepseek-V4-Flash on a MacBook M5 Max — Does It Actually Work? (Mac Apple silicon)",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=a0GesZXLwfc",
+    "characters": 4067,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "GE10koyaAkA",
+    "title": "[3/3] DeepSeek *V4.1* 552B *IQ20XXS* on M5 Ultra Mac Studio 256GB  ENGRAM  SSD vs DGX Spark Cluster",
+    "channel": "Elite Test Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=GE10koyaAkA",
+    "characters": 16256,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "AfnCPlvkpyQ",
+    "title": "Can You Run DeepSeek-V4.1-Flash at Home?",
+    "channel": "Run It Local",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=AfnCPlvkpyQ",
+    "characters": 3802,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "nqriDMohXio",
+    "title": "Mac Studio M5 Ultra for AI: is it actually good? (what's better, what's worse)",
+    "channel": "USEFUL AI",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=nqriDMohXio",
+    "characters": 5650,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "sKCP8bd9p4k",
+    "title": "DeepSeek V4.1 Flash 1214: Big Jump, Still Behind",
+    "channel": "Model Diff",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=sKCP8bd9p4k",
+    "characters": 7962,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "3RIN092Vvcs",
+    "title": "DeepSeek V4 Flash vs Pro | 1M Tokens, Open Source",
+    "channel": "Build n Bloom",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3RIN092Vvcs",
+    "characters": 12506,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Documents": 216,
+      "Email": 143,
+      "Agents": 71
+    }
+  },
+  {
+    "id": "wzPMdp9Qz6Q",
+    "title": "Ditch 512 GB Monster…this M3 Ultra Just Redefined “Enough”",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=wzPMdp9Qz6Q",
+    "characters": 17000,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Email": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "x3gz1UCxNsI",
+    "title": "RTX 5090 vs M3 Ultra — LLaMA.cpp Benchmark Showdown!",
+    "channel": "Miriah Peterson",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=x3gz1UCxNsI",
+    "characters": 66571,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 6115,
+      "Spreadsheets": 4515,
+      "Email": 4834,
+      "Mac Studio": 399,
+      "Mac mini": 513,
+      "RTX": 3022,
+      "MLX": 2870
+    }
+  },
+  {
+    "id": "J4qwuCXyAcU",
+    "title": "M3 Ultra Mac Studio Review",
+    "channel": "Dave2D",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=J4qwuCXyAcU",
+    "characters": 6267,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "cg3jWZCKKvY",
+    "title": "Mac Studio M3 Ultra LLM real world performance report",
+    "channel": "BusinessBreeze: run your business with AI tips",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cg3jWZCKKvY",
+    "characters": 14512,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "-3ewAcnuN30",
+    "title": "M3 Ultra 512GB Mac Studio - AI Developer REVIEW | Coil Whine, MLX, WAN, Ollama, Llama.cpp",
+    "channel": "xCreate",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=-3ewAcnuN30",
+    "characters": 7755,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "AuYfT3fnlCo",
+    "title": "Are Macs SLOW at LARGE Context Local AI? LM Studio vs Inferencer vs MLX Developer REVIEW",
+    "channel": "xCreate",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=AuYfT3fnlCo",
+    "characters": 37059,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "svzwTUaqyCs",
+    "title": "LM Studio vs llama.cpp - Now Just as Fast? (+20 - 30% Speed Boost)",
+    "channel": "Protorikis",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=svzwTUaqyCs",
+    "characters": 8567,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "2Hgk46_E_1c",
+    "title": "Mac Studio M3 Ultra Vs M2 Ultra - OMG! These Results are CRAZY!",
+    "channel": "Matt Talks Tech",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=2Hgk46_E_1c",
+    "characters": 9211,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "JFYGZ_t0yVU",
+    "title": "How Fast Will Your New Mac Run LLMs?",
+    "channel": "Ian Wootten",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=JFYGZ_t0yVU",
+    "characters": 7352,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "kpMLDIj6Ls8",
+    "title": "One llama.cpp Update Made Local AI 65% Faster",
+    "channel": "Codacus",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kpMLDIj6Ls8",
+    "characters": 6627,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "TgZx35Bmm5M",
+    "title": "Apple's $5,499 Mac Destroys Cloud AI",
+    "channel": "The Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=TgZx35Bmm5M",
+    "characters": 10249,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "hcNa6udDmzY",
+    "title": "QWEN3.8 is 4x FASTER with 0 Config Changes ⚡️",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=hcNa6udDmzY",
+    "characters": 10312,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 3,
+      "Agents": 90,
+      "MLX": 19,
+      "Ollama": 17
+    }
+  },
+  {
+    "id": "FUxFmqIrEng",
+    "title": "Qwen3.6 on M5 Max is INSANE 🔥 | Agentic Coding + Playwright MCP Tool Calling",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=FUxFmqIrEng",
+    "characters": 16185,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "Bd0q3cOWY90",
+    "title": "Run Qwen3.6 27B 2x Faster on M5 Max — Native MTP on Apple Silicon",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Bd0q3cOWY90",
+    "characters": 14873,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 614,
+      "Agents": 547,
+      "MLX": 245
+    }
+  },
+  {
+    "id": "7ugFOo8e8H4",
+    "title": "Mac mini M6 First Look — Qwen3.8-27B Hits 53+ TPS Locally",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=7ugFOo8e8H4",
+    "characters": 12477,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 123,
+      "Mac mini": 1,
+      "MLX": 99
+    }
+  },
+  {
+    "id": "pZMZ9_39308",
+    "title": "Run Qwen3.6-27B on Mac with oMLX: Fast Setup + Benchmarks — Full Guide + Benchmarks",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=pZMZ9_39308",
+    "characters": 6166,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "QYSmQx55e44",
+    "title": "RTX 3090 vs 4090 vs 5090 vs Mac M5 Max: Qwen3.6-27B Local AI Benchmark using llama.cpp(MLX for Mac)",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=QYSmQx55e44",
+    "characters": 5616,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "N87B_sxMsGU",
+    "title": "Mac Studio & LLMs: 30+ Models (DeepSeek, Gemma, Llama 4, Phi4, Qwen3 235B) - Performance Test!",
+    "channel": "Mubbasher Mukhtar",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=N87B_sxMsGU",
+    "characters": 100033,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null,
+      "Meetings": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "xMGs16qFZGg",
+    "title": "Can a Mac Mini M4 16GB Run a 27B Model? Bonsai 27B Tested vs Qwen3.5 9B",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=xMGs16qFZGg",
+    "characters": 14648,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 568,
+      "Agents": 174,
+      "Mac mini": 11,
+      "MLX": 58,
+      "Ollama": 263
+    }
+  },
+  {
+    "id": "JLs10oOX6NY",
+    "title": "I Tested Local AI on My Mac Studio So You Don't Have To",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=JLs10oOX6NY",
+    "characters": 27226,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 126,
+      "Documents": 122,
+      "Agents": 40,
+      "Mac Studio": 0,
+      "Mac mini": 1248,
+      "MLX": 170,
+      "Ollama": 46
+    }
+  },
+  {
+    "id": "D6cvVAo6SO0",
+    "title": "16GB Mac Mini M4 Runs Local LLMs + Pi Coding Agent FAST",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=D6cvVAo6SO0",
+    "characters": 26369,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "qmAbco38pXA",
+    "title": "Your Local LLM Is 3x Slower Than It Should Be",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=qmAbco38pXA",
+    "characters": 16605,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "HjA7_QUGQls",
+    "title": "M4 Pro Mac Mini 24GB RAM vs Local LLMs: Can It Handle It?",
+    "channel": "WEBdoze",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=HjA7_QUGQls",
+    "characters": 11648,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "_XgDngY_Qy8",
+    "title": "What Local LLMs Can You Run on the $599 M4 Mac Mini?",
+    "channel": "BlueSpork",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=_XgDngY_Qy8",
+    "characters": 1797,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "PDxKrp-dTDA",
+    "title": "Gemma 4 12B on a 16GB Mac Mini Is Surprisingly Capable",
+    "channel": "Bart Slodyczka",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=PDxKrp-dTDA",
+    "characters": 16990,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null,
+      "Agents": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "0EInsMyH87Q",
+    "title": "Local LLM Challenge | Speed vs Efficiency",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=0EInsMyH87Q",
+    "characters": 16204,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "IRyiP_U7RuA",
+    "title": "Don't Buy a Mac Mini For Local AI (Do This)",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=IRyiP_U7RuA",
+    "characters": 15536,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 579,
+      "Spreadsheets": 39,
+      "Agents": 633,
+      "Mac Studio": 46,
+      "Mac mini": 2,
+      "RTX": 517
+    }
+  },
+  {
+    "id": "ayI5FVuEdu8",
+    "title": "Mac Mini M4 takes on M3 Pro, AMD 6700XT, and 3080Ti! LLM Ollama generating side by side",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ayI5FVuEdu8",
+    "characters": 4214,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "M00NPdcJQ9s",
+    "title": "Qwen3.6-35B-A3B Hits 220 TPS on M5 Max — 91% Faster!",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=M00NPdcJQ9s",
+    "characters": 15681,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "3vdM73WV7BI",
+    "title": "RTX 3090 vs 4090 vs 5090 vs Mac M5 Max: Qwen3.6-35B-A3B Local AI Benchmark using llama.cpp",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3vdM73WV7BI",
+    "characters": 4349,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 217,
+      "Agents": 231,
+      "RTX": 64
+    }
+  },
+  {
+    "id": "PR-AMSiZKOM",
+    "title": "Ollama powered by MLX on M5 Max: 128GB RAM for INSANE Local LLMs! 🤯",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=PR-AMSiZKOM",
+    "characters": 12434,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "dWz9XgRK_uQ",
+    "title": "Can We Finally Code on M5 MacBook Pro with Local AI?",
+    "channel": "Samuel Gregory",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=dWz9XgRK_uQ",
+    "characters": 7770,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "MLX": null
+    }
+  },
+  {
+    "id": "DWqHGeNExgA",
+    "title": "New Strata App: Qwen3.8-Flash-Next Q5 at 1M Context on M5 Max + Q2 on M6 Mac mini",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DWqHGeNExgA",
+    "characters": 12104,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "Qjhgtic3kiY",
+    "title": "Apple M5 Max MacBook Pro 行 AI 本地 LLM 評測 | 最強 OpenClaw (龍蝦) 免費 AI 大腦筆電 | Apple 最強流動 AI 平台 |",
+    "channel": "UNWIRE.HK",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Qjhgtic3kiY",
+    "characters": 2860,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "GGBJZ6MPMj4",
+    "title": "Qwen3.8-Flash-Next Just Got MUCH Faster on M5 Max — 70 TPS with oMLX",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=GGBJZ6MPMj4",
+    "characters": 8134,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "iB_r_cCQCwg",
+    "title": "I Ran ALL 4 Gemma4 Models on Apple Silicon — The Results Surprised Me (Mac/Macbook/Mac Mini)",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=iB_r_cCQCwg",
+    "characters": 6932,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 226,
+      "MLX": 69,
+      "Ollama": 66
+    }
+  },
+  {
+    "id": "c7ehlyoQrXY",
+    "title": "Ollama Tutorial for Beginners: Run AI Locally on Mac (Free)",
+    "channel": "RainyTech",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=c7ehlyoQrXY",
+    "characters": 10983,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "3UMAALr6TG4",
+    "title": "Intel Macbook vs Apple Silicon (M1, M3 Pro, M4) running LLM Ollama",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3UMAALr6TG4",
+    "characters": 4308,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "bpIjlMJJ0I0",
+    "title": "The budget MacBook so stubborn it survived a 44k-token test",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=bpIjlMJJ0I0",
+    "characters": 17694,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Email": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "cWpsG7x6XpI",
+    "title": "Claude Code + Ollama on Mac (Free AI Coding Setup Guide)",
+    "channel": "ProgrammingKnowledge",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cWpsG7x6XpI",
+    "characters": 8079,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Documents": 31,
+      "Ollama": 8
+    }
+  },
+  {
+    "id": "kd2iZjzJpYA",
+    "title": "Your Mac Just Got 90% Faster at Local AI (Free Update, Nothing to Buy)",
+    "channel": "CloudYeti | Practical AI Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kd2iZjzJpYA",
+    "characters": 1913,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 84,
+      "MLX": 5,
+      "Ollama": 2
+    }
+  },
+  {
+    "id": "OwUm-4I22QI",
+    "title": "M4 MAX MacBook Pro BENCHMARKED: Deepseek v3 vs Qwen, Phi-4 and Llama on Ollama",
+    "channel": "IndyDevDan",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=OwUm-4I22QI",
+    "characters": 36048,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "aBXN6_Aux2Y",
+    "title": "Qwen3.8 27B on NVIDIA DGX Spark - Surprisingly Fast with SGLang!",
+    "channel": "Mukul Tripathi",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=aBXN6_Aux2Y",
+    "characters": 11209,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "crCTWT8645Q",
+    "title": "Nvidia DGX Spark: The \"Tiny\" AI Beast That’s Too Slow for Real Work?",
+    "channel": "Nyedis",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=crCTWT8645Q",
+    "characters": 17182,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "IUSx8Vuo-pQ",
+    "title": "Fastest 1000000 tokens",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=IUSx8Vuo-pQ",
+    "characters": 17647,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 965,
+      "Agents": 721,
+      "Mac Studio": 54,
+      "MLX": 180
+    }
+  },
+  {
+    "id": "6VTt17Evzqo",
+    "title": "Qwen3.5 122B LOCAL Test – The Perfect Unified Memory Model?",
+    "channel": "Bijan Bowen",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6VTt17Evzqo",
+    "characters": 32004,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "DBIqgLWbS_E",
+    "title": "Qwen3.6 27B Gets 20% Faster with MTP and llama.cpp Locally",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DBIqgLWbS_E",
+    "characters": 9164,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "WZ0GCg2SWXs",
+    "title": "Qwen 3.6 27b Breakthrough Running Local AI on nVidia DGX Spark?",
+    "channel": "Ai Flux",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=WZ0GCg2SWXs",
+    "characters": 11177,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "jTE2AeR9DCw",
+    "title": "Qwen3.8-27B on NVIDIA DGX Spark: 4 Builds Tested — Why Benchmarks Aren't Enough",
+    "channel": "Project Gepetto | AI Research & Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=jTE2AeR9DCw",
+    "characters": 24646,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "seaP9jIdKK4",
+    "title": "How Much Context Fits on a 12GB RTX 3060? (Spark X2.5 4B vs Qwen 3.5 9B, Part 3)",
+    "channel": "BizFlowAI",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=seaP9jIdKK4",
+    "characters": 4783,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "hY_7rN9a5vI",
+    "title": "I Run a 30B Coding AI on My Desk: qwen3-coder on an NVIDIA DGX Spark (Real Numbers)",
+    "channel": "AIBuddy",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=hY_7rN9a5vI",
+    "characters": 2498,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "-rRspy_-FxU",
+    "title": "INTEL ARC B70 32GB LOCAL AI GPU",
+    "channel": "Digital Spaceport",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=-rRspy_-FxU",
+    "characters": 14859,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "agDPSAO8gZQ",
+    "title": "RTX 3090 vs 5090: Qwen3.8-27B Local AI Benchmark using llama.cpp",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=agDPSAO8gZQ",
+    "characters": 6055,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "HT2NplHskIQ",
+    "title": "Qwen 3.6 27b Local Ai Review and Benchmark",
+    "channel": "Digital Spaceport",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=HT2NplHskIQ",
+    "characters": 10739,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 20,
+      "Agents": 17,
+      "RTX": 35
+    }
+  },
+  {
+    "id": "7WR1Ht00-Zs",
+    "title": "Qwen3.8 27B Is INSANE — 108 Tok/s on One RTX 5090",
+    "channel": "Square Pc",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=7WR1Ht00-Zs",
+    "characters": 9848,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "PTuGGdDuyPI",
+    "title": "Qwen3.8-27B & How to Serve it Fast",
+    "channel": "Sam Witteveen",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=PTuGGdDuyPI",
+    "characters": 17289,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "Ey3Waiphsa4",
+    "title": "543 Tokens/Sec on ONE RTX 5090 — But There's a Catch",
+    "channel": "Code Bear",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Ey3Waiphsa4",
+    "characters": 12431,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 0,
+      "Agents": 458,
+      "RTX": 4
+    }
+  },
+  {
+    "id": "tMI8-Yc7QwQ",
+    "title": "Which Qwen3.8 27B Quant Should You Run? RTX 5090 vs DGX Spark",
+    "channel": "Stef from Samayas",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=tMI8-Yc7QwQ",
+    "characters": 40178,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 1742,
+      "Invoices & OCR": 1954,
+      "Spreadsheets": 747,
+      "Agents": 124,
+      "RTX": 67,
+      "MLX": 98
+    }
+  },
+  {
+    "id": "jCndyiTpwI8",
+    "title": "I Tested Qwen 3.8 on a $35,000 GPU (NVIDIA H200 vs 5090 & 4090!)",
+    "channel": "Automation Avenue",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=jCndyiTpwI8",
+    "characters": 9181,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "XtcoCRu1V2s",
+    "title": "Qwen 3.8 27B vs Nemotron 3.5 vs Muse Glimmer on RTX 5090: Full Benchmark",
+    "channel": "Laxmi Kant | KGP Talkie",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=XtcoCRu1V2s",
+    "characters": 13802,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "fWBnJ_5U6A4",
+    "title": "Qwen3.5 27B vs 35B – Full LOCAL Head-To-Head Comparison!",
+    "channel": "Bijan Bowen",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=fWBnJ_5U6A4",
+    "characters": 38202,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Email": null,
+      "Meetings": null
+    }
+  },
+  {
+    "id": "xrrcGcsblq0",
+    "title": "220 Tokens/Sec Locally? Qwen 3.8 27B + NInfer Tested",
+    "channel": "NetworkCoder",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=xrrcGcsblq0",
+    "characters": 16737,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "ja_Q3RaNjOo",
+    "title": "Inkling 2 Mini vs Qwen 3.8 27B: Which Is Faster? RTX 5090, Mac, Strix Halo",
+    "channel": "AI Model Specs",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ja_Q3RaNjOo",
+    "characters": 9450,
+    "source": "YouTube",
+    "language": "en-US",
+    "auto": false,
+    "topics": {
+      "Speed": 44,
+      "Documents": 253,
+      "Agents": 497,
+      "Mac mini": 521,
+      "RTX": 37
+    }
+  },
+  {
+    "id": "lZEA73dC0Xc",
+    "title": "RTX 5090 vs 3090 EP3 - Qwen 3.5-35B-A3B Q4_K_M.gguf running on GPU locally",
+    "channel": "Tech-Practice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=lZEA73dC0Xc",
+    "characters": 2090,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 143,
+      "RTX": 2
+    }
+  },
+  {
+    "id": "Xm8FK3Vz6hw",
+    "title": "Local AI Has Gone Too Far (Qwen 4 35B on a Single RTX 4090)",
+    "channel": "y8y.systems",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Xm8FK3Vz6hw",
+    "characters": 14736,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Speed": 12,
+      "Documents": 440,
+      "Agents": 99,
+      "RTX": 16
+    }
+  },
+  {
+    "id": "Nu0TsGmreRk",
+    "title": "1,000 Tokens/Sec on One RTX 3090 (Here's the Config)",
+    "channel": "Cloud Codes",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Nu0TsGmreRk",
+    "characters": 8623,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "3oJcAt-Wcg4",
+    "title": "Qwen4 Just Got 3x Faster – Frontier Speed on RTX 3090?",
+    "channel": "NetworkCoder",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3oJcAt-Wcg4",
+    "characters": 8675,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac mini": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "ft0N_yhnwJ0",
+    "title": "A 22GB AI Model on a $60 GPU",
+    "channel": "CloudAICode",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ft0N_yhnwJ0",
+    "characters": 14984,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "OJ3MDn_61xw",
+    "title": "Your RTX 4090 Runs AI at Half Speed. It's in the Specs.",
+    "channel": "A-Qube",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=OJ3MDn_61xw",
+    "characters": 7078,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 367,
+      "RTX": 63,
+      "Ollama": 382
+    }
+  },
+  {
+    "id": "hlvFaBwgR6c",
+    "title": "¡6 GPU BARATAS que AHORA ejecutan Qwen 4 35B con 400K de contexto!",
+    "channel": "Cognix",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=hlvFaBwgR6c",
+    "characters": 23645,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "wLD8zSJ9IdM",
+    "title": "Why Is the RTX 3090 Still So Good?",
+    "channel": "NetworkCoder",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=wLD8zSJ9IdM",
+    "characters": 12682,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "A4qxG35zrLw",
+    "title": "Fastest Local LLM on a $600 3090: Qwen3.8-27B vs gpt-oss-20b vs Llama vs Nemotron",
+    "channel": "Runs Locally",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=A4qxG35zrLw",
+    "characters": 3207,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "xzwb94eJ-EE",
+    "title": "3090 vs 4090 Local AI Server LLM Inference Speed Comparison on Ollama",
+    "channel": "Digital Spaceport",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=xzwb94eJ-EE",
+    "characters": 7202,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "enteShaxtdU",
+    "title": "TULU 3 70B LLM Model Testing on Quad 3090 Local Ai Server",
+    "channel": "Digital Spaceport",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=enteShaxtdU",
+    "characters": 12980,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "sjrtj05NJMc",
+    "title": "Llama3 speed test on Dual Nvidia 3090",
+    "channel": "Lev Selector",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=sjrtj05NJMc",
+    "characters": 2602,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "VGyKwi9Rfhk",
+    "title": "RTX 3060 vs RTX 3090: LLM Performance on 7B, 14B, 32B, 70B Models",
+    "channel": "BlueSpork",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=VGyKwi9Rfhk",
+    "characters": 2362,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "YfKdj7GtJ80",
+    "title": "OpenAI Chat GPT OSS 120b FULL Local Ai Re-Review (GOOD...???)",
+    "channel": "Digital Spaceport",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=YfKdj7GtJ80",
+    "characters": 12265,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 207
+    }
+  },
+  {
+    "id": "CQxTPgxa3YU",
+    "title": "Can One RTX 3090 End Your Monthly AI Bill?",
+    "channel": "The Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=CQxTPgxa3YU",
+    "characters": 17703,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "UJ7MTji3PlM",
+    "title": "Best GPU for Local LLMs: Why a Used RTX 3090 Still Makes Sense",
+    "channel": "Agent Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=UJ7MTji3PlM",
+    "characters": 10418,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Speed": 12,
+      "Agents": 399,
+      "RTX": 0
+    }
+  },
+  {
+    "id": "md6a4ENM9pg",
+    "title": "DGX Spark vs Quad 3090s Local AI Benchmarks - Best Rig for $4K?",
+    "channel": "Digital Spaceport",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=md6a4ENM9pg",
+    "characters": 15529,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 306,
+      "Spreadsheets": 19,
+      "RTX": 23
+    }
+  },
+  {
+    "id": "8n8JyQWaNWE",
+    "title": "Is A $2,000 5090 Worth It Over A 3090 For Local AI?",
+    "channel": "The Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=8n8JyQWaNWE",
+    "characters": 11377,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "EE92aAdhomk",
+    "title": "RTX 3090 Ti for AI (11% Faster Than a 3090 on 32B, and Not Worth a Premium)",
+    "channel": "GPU Battle",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=EE92aAdhomk",
+    "characters": 1895,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "5YeSOmk_U6k",
+    "title": "GMKTec EVO-X3 Review: AMD's Strix Halo Surprised Me – Local AI Without a Graphics Card!",
+    "channel": "Lon.TV",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=5YeSOmk_U6k",
+    "characters": 14951,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "QtbA58N455g",
+    "title": "Qwen4 on RTX 3060 - 12GB (and 6GB) - Shockingly Fast!",
+    "channel": "NetworkCoder",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=QtbA58N455g",
+    "characters": 13276,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 38,
+      "Documents": 48,
+      "Agents": 56,
+      "RTX": 0
+    }
+  },
+  {
+    "id": "3P1VIw47tgQ",
+    "title": "What It Actually Costs to Run Qwen 4 Locally?",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3P1VIw47tgQ",
+    "characters": 26769,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 34,
+      "Spreadsheets": 1011,
+      "Agents": 525,
+      "Mac mini": 685,
+      "RTX": 645,
+      "MLX": 1160,
+      "Ollama": 221
+    }
+  },
+  {
+    "id": "eQC0khh8kuc",
+    "title": "Qwen 4 Just Got Up to 3.6x Faster on Your 12GB GPU",
+    "channel": "SimplyExplain",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=eQC0khh8kuc",
+    "characters": 12164,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac mini": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "x7s6Mf4xF9A",
+    "title": "Running Qwen 3.8 Flash Next on a $1000 Local AI Build with Strata",
+    "channel": "Digital Spaceport",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=x7s6Mf4xF9A",
+    "characters": 9121,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "Hy_Fm7HB474",
+    "title": "Qwen 3.5 9B on RTX 3060 12GB - Full Local Setup Tutorial",
+    "channel": "BizFlowAI",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Hy_Fm7HB474",
+    "characters": 2673,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "CSRrqRC9QJA",
+    "title": "10 GPUs You Should Get for Local AI Before Qwen 4's Release!",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=CSRrqRC9QJA",
+    "characters": 27878,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "NIxCj-3fFNk",
+    "title": "I Ran a 118B Model on My Old 3060. Here’s What Happened.",
+    "channel": "Codacus",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=NIxCj-3fFNk",
+    "characters": 14294,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "6WLBmP-tZ0Q",
+    "title": "This Engine Makes 177B Qwen 3.8 Flash Extremely Fast with 12GB GPU | Strata",
+    "channel": "Codacus",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6WLBmP-tZ0Q",
+    "characters": 17481,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "zadj6VUjmzM",
+    "title": "255 Tokens/Sec on Qwen 4 35B: RTX 3090 vs 3060 Tested!",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=zadj6VUjmzM",
+    "characters": 11616,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "6Q-buBuWirQ",
+    "title": "Qwen 27B on an RTX 3060 12GB — The Honest Result",
+    "channel": "The Logic Room",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6Q-buBuWirQ",
+    "characters": 4277,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "ZmY35-ifJuo",
+    "title": "Near silent LLM Monster... NVIDIA, take notes",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ZmY35-ifJuo",
+    "characters": 21870,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Email": null,
+      "Meetings": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "0bei8bH5PVA",
+    "title": "What can you do with 112GB VRAM? Testing the Ryzen AI Max+ 395",
+    "channel": "ChameleonAi",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=0bei8bH5PVA",
+    "characters": 16602,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Meetings": null
+    }
+  },
+  {
+    "id": "ipmKFcwuKks",
+    "title": "Testing 70GB LLM on Ryzen AI Max+ Pro 395 – Vulkan vs CPU (HP G1A)",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ipmKFcwuKks",
+    "characters": 3985,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "_cSsNsq6Mto",
+    "title": "Ryzen AI Max+ Pro 395 Unified Memory? Testing  LLM  Ollama + LM Studio",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=_cSsNsq6Mto",
+    "characters": 22218,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "-HJ-VipsuSk",
+    "title": "AMD Ryzen AI Max+ 395 | Local LLM Benchmark on HP ZBook Ultra G1a",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=-HJ-VipsuSk",
+    "characters": 7346,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "prIUKAbHlj8",
+    "title": "AMD Strix Halo/Ryzen AI Max+ 395 for AI – An Honest Review",
+    "channel": "Bijan Bowen",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=prIUKAbHlj8",
+    "characters": 18319,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "3mdaeI8I-lY",
+    "title": "Ryzen AI Max+ 395 Local LLM: 49.6 Tokens/s, or 12.9. Why?",
+    "channel": "AutMa8",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3mdaeI8I-lY",
+    "characters": 6611,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "7LYo_Rf8NLE",
+    "title": "Llama.cpp & Ollama Benchmark on Strix Halo (AMD AI Max 395+)",
+    "channel": "Jason Shen",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=7LYo_Rf8NLE",
+    "characters": 4817,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "qR9hjpqnHsc",
+    "title": "Ryzen AI MAX+ 395 AI Workstation Review | 128GB Unified Memory Mini PC",
+    "channel": "Easy Buy",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=qR9hjpqnHsc",
+    "characters": 6341,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null
+    }
+  },
+  {
+    "id": "S264zdYB-rw",
+    "title": "Linux vs Windows on Ryzen AI Max+ 395 – Which Is Faster for LLMs?",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=S264zdYB-rw",
+    "characters": 10676,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "UDHRo5Kqoxk",
+    "title": "The BEST Mini PC EVER MADE... AMD Ryzen AI 395+ MAX BENCHMARKED",
+    "channel": "Tech Notice",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=UDHRo5Kqoxk",
+    "characters": 22674,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "mmntN7zIekU",
+    "title": "Local AI on the Framework Desktop: Best Models for 32GB, 64GB, and 128GB",
+    "channel": "Framework",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=mmntN7zIekU",
+    "characters": 30551,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "SC5Xo4EAvZI",
+    "title": "Run GPT-OSS-120B Locally with Lemonade on AMD ROCm™ Software",
+    "channel": "AMD Developer Central",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=SC5Xo4EAvZI",
+    "characters": 2220,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "bnLl1V7VXlU",
+    "title": "Ollamometer Benchmarks with Strix Halo + Deepseek and GPT-OSS",
+    "channel": "Hake Hardware",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=bnLl1V7VXlU",
+    "characters": 7955,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "ZoJxWRbdEeE",
+    "title": "Every Day AI with the AMD 395+ Strix Halo and Local LLM",
+    "channel": "Dad's AI Lab",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ZoJxWRbdEeE",
+    "characters": 8175,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "NP882Zur1Dk",
+    "title": "OPENAI GPT 120B on AMD (TEST)",
+    "channel": "Discover AI",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=NP882Zur1Dk",
+    "characters": 7227,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Spreadsheets": null
+    }
+  },
+  {
+    "id": "m5oN-5qWAug",
+    "title": "Bigger AI Models Are Faster On AMD's AI PC",
+    "channel": "The Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=m5oN-5qWAug",
+    "characters": 11827,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "vghZUaidoVQ",
+    "title": "Strix Halo vs DGX Spark vs Mac Studio: Which 128GB Box Runs LLMs?",
+    "channel": "Agent Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=vghZUaidoVQ",
+    "characters": 10383,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Speed": 15,
+      "Documents": 165,
+      "Agents": 149,
+      "Mac Studio": 0,
+      "RTX": 78,
+      "MLX": 158
+    }
+  },
+  {
+    "id": "IuW5w4du3EA",
+    "title": "Containerised LLMs Make Testing Simple & Reliable - Strix Halo Toolboxes",
+    "channel": "Jim's Garage",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=IuW5w4du3EA",
+    "characters": 22289,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "hI5VXB5jWEc",
+    "title": "Qwen3-235b on quad gpu (dual Mi50 + dual 7900 xtx) Comparing performance to AI Max+ 395 strix halo",
+    "channel": "Country Boy Computers",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=hI5VXB5jWEc",
+    "characters": 10472,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "68QinHpIV6Y",
+    "title": "Is this the BEST Local AI 128GB Strix Halo box?",
+    "channel": "ServeTheHome",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=68QinHpIV6Y",
+    "characters": 23154,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Agents": 591,
+      "RTX": 622
+    }
+  },
+  {
+    "id": "wAIzlGwEAO0",
+    "title": "Running vLLM on Strix Halo (AMD Ryzen AI MAX) + ROCm Performance Updates",
+    "channel": "Donato Capitella",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=wAIzlGwEAO0",
+    "characters": 10982,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "ak98uM3LRHQ",
+    "title": "Local AI: Why Am I Still Using Gpt-Oss:120b? It's So Old!",
+    "channel": "Rob Braxman Tech Deep Dive",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ak98uM3LRHQ",
+    "characters": 13514,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "zLj76SZZmpc",
+    "title": "How I Made My Strix Halo 3x Faster (And It's Not Tokens/Sec)",
+    "channel": "Asha Builds",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=zLj76SZZmpc",
+    "characters": 7732,
+    "source": "YouTube",
+    "language": "en-US",
+    "auto": false,
+    "topics": {
+      "Speed": 4,
+      "Agents": 59,
+      "Mac Studio": 279
+    }
+  },
+  {
+    "id": "Gz62bniDkpg",
+    "title": "Is STRIX Better than SPARK? Now Launching w/new Software: AMD's Ryzen AI Halo Developer Workstation",
+    "channel": "Level1Techs",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Gz62bniDkpg",
+    "characters": 32131,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "tAIWgTzUU_k",
+    "title": "M5 Ultra Mac Studio Review: Goodbye Claude?",
+    "channel": "Mark Ellis Reviews",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=tAIWgTzUU_k",
+    "characters": 16097,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "psNfWOOtBGM",
+    "title": "Mac Studio vs $200/Month For AI: Which Is Worth It?",
+    "channel": "RepoChad",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=psNfWOOtBGM",
+    "characters": 10448,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 202,
+      "Documents": 553,
+      "Agents": 452,
+      "Mac Studio": 19,
+      "MLX": 141
+    }
+  },
+  {
+    "id": "9ZqZMUDCuXY",
+    "title": "Apple Just Killed AI Subscriptions Forever (Mac Studio M5 Ultra)",
+    "channel": "AI Master",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=9ZqZMUDCuXY",
+    "characters": 17996,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Email": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "FaucG2b2OKk",
+    "title": "Mac Studio vs Claude Max: I Did the Math",
+    "channel": "Bruno Vega",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=FaucG2b2OKk",
+    "characters": 17326,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "TdnshBitkzo",
+    "title": "Don't Buy a Mac Studio M5 Ultra For Local AI (Do This)",
+    "channel": "Devsplainers",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=TdnshBitkzo",
+    "characters": 7391,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "cyUDevB5PxA",
+    "title": "M5 Ultra Mac Studio: Overkill… Until It Isn’t",
+    "channel": "Bobby Tonelli",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cyUDevB5PxA",
+    "characters": 9948,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "sTtscyNdzOM",
+    "title": "Can a $22K Mac Studio Really Replace Claude? (512GB M5 Ultra)",
+    "channel": "Code District",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=sTtscyNdzOM",
+    "characters": 22799,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 866,
+      "Documents": 218,
+      "Agents": 338,
+      "Mac Studio": 2,
+      "MLX": 806
+    }
+  },
+  {
+    "id": "UyEbXIQZvnY",
+    "title": "M5 Ultra Is Out — Let's See How Good It Is for Local AI",
+    "channel": "Alex Grankin",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=UyEbXIQZvnY",
+    "characters": 17091,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "6t4FuQUTgo0",
+    "title": "Is Mac Studio M5 Ultra for AI, worth it..?",
+    "channel": "Bruno Vega",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6t4FuQUTgo0",
+    "characters": 13359,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "qkvfKK3NP8A",
+    "title": "Qwen4-35B explained in 12min..",
+    "channel": "Caleb Writes Code",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=qkvfKK3NP8A",
+    "characters": 12046,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "rU2eWaDfRHQ",
+    "title": "Qwen 4 vs Qwen 3.8, Bonsai 2.5 & Inkling 2 Mini: Local Coding Test",
+    "channel": "Zero to MVP",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=rU2eWaDfRHQ",
+    "characters": 7051,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Spreadsheets": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "9jSWQ9V5RUU",
+    "title": "Qwen4 35B Is INSANE – Is THIS the BEST Local AI Model?",
+    "channel": "Bijan Bowen",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=9jSWQ9V5RUU",
+    "characters": 38187,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Invoices & OCR": null,
+      "Meetings": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "wGHR2vNAyHw",
+    "title": "Mac mini M4 Pro vs Mac Studio for Local AI: Memory, Tokens per Second, What 85 Owners Say",
+    "channel": "Owner Verdict",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=wGHR2vNAyHw",
+    "characters": 7613,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 0,
+      "Agents": 219,
+      "Mac Studio": 5,
+      "Mac mini": 3,
+      "MLX": 243,
+      "Ollama": 263
+    }
+  },
+  {
+    "id": "qiiJj4W9NgE",
+    "title": "M5 MacBook Pro Review - GPT-OSS:120b at 79 Tokens per Second",
+    "channel": "Eli the Computer Guy",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=qiiJj4W9NgE",
+    "characters": 11309,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "XVwMi_UOfsQ",
+    "title": "Apple Just Killed AI Subscriptions Forever (Mac Mini M5)",
+    "channel": "AI Master",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=XVwMi_UOfsQ",
+    "characters": 15413,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Invoices & OCR": null,
+      "Email": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "3R7yba577uA",
+    "title": "Can a Mac Mini Replace your $200 AI Subscription?",
+    "channel": "Kai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3R7yba577uA",
+    "characters": 18574,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "4_cZDTpd9qo",
+    "title": "Local AI: Which Mac Is Best?",
+    "channel": "Locally",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=4_cZDTpd9qo",
+    "characters": 14457,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Mac Studio": 31,
+      "Mac mini": 0
+    }
+  },
+  {
+    "id": "MzeRCbnOg9Q",
+    "title": "Let's Run NVIDIA's Latest Local AI on Apple Mac | Nemotron 3 Super Review",
+    "channel": "xCreate",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=MzeRCbnOg9Q",
+    "characters": 22110,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "orcNYqhWyCw",
+    "title": "Best Mac for Free Local AI — Stop Paying for ChatGPT (2026)",
+    "channel": "Arthur Winer",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=orcNYqhWyCw",
+    "characters": 14261,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 227,
+      "Documents": 83,
+      "Email": 591,
+      "Agents": 794,
+      "Mac mini": 604
+    }
+  },
+  {
+    "id": "q9MamV9686c",
+    "title": "AI Performance test on Mac - M4 Pro vs M1 Max - LM Studio + OpenAI Whisper Tests  - 4K",
+    "channel": "Blendlogic Tech",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=q9MamV9686c",
+    "characters": 6162,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Meetings": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "DkSK2X2PsRQ",
+    "title": "Apple Undersold Their Own Chip: M5 Ultra vs M3 Ultra",
+    "channel": "Matthew Moniz",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DkSK2X2PsRQ",
+    "characters": 11242,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 509,
+      "Documents": 567,
+      "Mac Studio": 0,
+      "RTX": 48
+    }
+  },
+  {
+    "id": "IvygkNAEhrw",
+    "title": "Cancel Your $200 AI Plan, Buy A $9,499 Mac?",
+    "channel": "The Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=IvygkNAEhrw",
+    "characters": 17262,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Agents": 209,
+      "Mac Studio": 0,
+      "Mac mini": 922
+    }
+  },
+  {
+    "id": "pC3cNljYDB4",
+    "title": "The M5 Ultra Is Insane For Local AI",
+    "channel": "The Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=pC3cNljYDB4",
+    "characters": 10881,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Speed": null,
+      "Documents": 80,
+      "Agents": 493,
+      "Mac Studio": 0,
+      "RTX": 343,
+      "MLX": 241
+    }
+  },
+  {
+    "id": "-YLXp8iBbZI",
+    "title": "The Best Coding Model for a Mac Studio M5 Ultra 512 GB (Benchmarks + Setup)",
+    "channel": "Software Sushi - David",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=-YLXp8iBbZI",
+    "characters": 5506,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "OIVZC4edQ48",
+    "title": "Apple Just Made the Best Local AI Machine. Do Not Buy It Yet.",
+    "channel": "Manolo Remiddi",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=OIVZC4edQ48",
+    "characters": 9293,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "bm6-2u3E59M",
+    "title": "Instructor and Ollama for Invoice Data Extraction in Sparrow [LLM, JSON]",
+    "channel": "Andrej Baranovskij",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=bm6-2u3E59M",
+    "characters": 6659,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "kGtNmkAFYTg",
+    "title": "Qwen2-VL-7B for Data Extraction and Structured JSON Output",
+    "channel": "Andrej Baranovskij",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kGtNmkAFYTg",
+    "characters": 4763,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "kGQOxKRNJx4",
+    "title": "Local Qwen 2.5 (14B) Test using Ollama - Summarization, Structured Text Extraction, Data Labelling",
+    "channel": "Venelin Valkov",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kGQOxKRNJx4",
+    "characters": 16812,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "zCoBF1nwZSs",
+    "title": "Qwen 3.5 Test for JSON Structured Data Extraction",
+    "channel": "Andrej Baranovskij",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=zCoBF1nwZSs",
+    "characters": 5462,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Speed": 356,
+      "Documents": 337,
+      "Mac mini": 9,
+      "MLX": 12
+    }
+  },
+  {
+    "id": "W_xh6qNSfAQ",
+    "title": "Fine-Tuning Local LLMs with Unsloth & Ollama",
+    "channel": "NeuralNine",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=W_xh6qNSfAQ",
+    "characters": 30710,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "SYfcMLkJUmE",
+    "title": "Local Agentic AI Workflow - LangGraph, Ollama, & Qwen(100% Local & Free) - Score card image to JSON",
+    "channel": "abm abm",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=SYfcMLkJUmE",
+    "characters": 14349,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "Huy-Gn4RtGQ",
+    "title": "Build optical character recognition (OCR) using LLM | Ollama | Vision LLM | Open Source",
+    "channel": "BI Insights Inc",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Huy-Gn4RtGQ",
+    "characters": 2457,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "EhYOSRLImMg",
+    "title": "Structured Output & Tool Calling with Ollama For AI Agents",
+    "channel": "Mukul Tripathi",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=EhYOSRLImMg",
+    "characters": 39836,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "-q_NUOIzDXc",
+    "title": "Extracting Invoice Structured Output with Haystack and Ollama Local LLM",
+    "channel": "Andrej Baranovskij",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=-q_NUOIzDXc",
+    "characters": 6098,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "Gor3D_44u1M",
+    "title": "Qwen 3.8 Document OCR in Python: Structured JSON with OpenRouter",
+    "channel": "Tech Expert Tutorials",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Gor3D_44u1M",
+    "characters": 2681,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Documents": 2,
+      "Invoices & OCR": 26
+    }
+  },
+  {
+    "id": "OcZSS37SUCE",
+    "title": "Local Phi-4 (14B) Test using Ollama - Summarization, Structured Text Extraction, Data Labelling",
+    "channel": "Venelin Valkov",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=OcZSS37SUCE",
+    "characters": 12854,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Documents": 924
+    }
+  },
+  {
+    "id": "WbaYvZc4B1o",
+    "title": "Fine-tuning Qwen for Reliable Information Extraction From Documents",
+    "channel": "UBIAI",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=WbaYvZc4B1o",
+    "characters": 3892,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "3ZJ0N937Jhw",
+    "title": "Ollama Structured Outputs: LLM Data with Zero Parsing",
+    "channel": "Ian Wootten",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3ZJ0N937Jhw",
+    "characters": 4247,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {}
+  },
+  {
+    "id": "0ztpKLdjE2A",
+    "title": "GLM-OCR (0.9B) - Local OCR Test | OCR, Document Extraction, Table Recognition",
+    "channel": "Venelin Valkov",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=0ztpKLdjE2A",
+    "characters": 9828,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Documents": 3,
+      "Invoices & OCR": 8
+    }
+  },
+  {
+    "id": "mSdmMdpfHpI",
+    "title": "How To Choose The Right OCR Model",
+    "channel": "Hamel Husain",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=mSdmMdpfHpI",
+    "characters": 31935,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "ry3WBkwg0jI",
+    "title": "OCR vs LLMs: Data Extraction Showdown (Shocking Win!)",
+    "channel": "Simon Scrapes",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ry3WBkwg0jI",
+    "characters": 24031,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "KG1e6ntVqgo",
+    "title": "Which AI OCR Model Fits YOUR Use Case? (Ultimate 2025 Guide!)",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=KG1e6ntVqgo",
+    "characters": 7586,
+    "source": "YouTube",
+    "language": "en",
+    "auto": true,
+    "topics": {
+      "Documents": 24,
+      "Invoices & OCR": 4,
+      "Agents": 292
+    }
+  },
+  {
+    "id": "XZYzW3z-C1w",
+    "title": "Build a Receipt Scanner App in .NET and Local AI with Ollama",
+    "channel": "Milan Jovanović",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=XZYzW3z-C1w",
+    "characters": 15258,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "6X1Ntr-FuQI",
+    "title": "Automate PDF Analysis with AI: Make & Anthropic Tutorial",
+    "channel": "9x",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6X1Ntr-FuQI",
+    "characters": 30041,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "rf_oEMLmrz8",
+    "title": "🔥 Mistral OCR in n8n: Build a 19-Minute Invoice-Reader Bot",
+    "channel": "Maksims Sics",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=rf_oEMLmrz8",
+    "characters": 19615,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "kkUyik6N-UA",
+    "title": "Best Local AI OCR Models Compared (Based on Real-World Use!)",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kkUyik6N-UA",
+    "characters": 6449,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null
+    }
+  },
+  {
+    "id": "381iQFTNJJc",
+    "title": "Master Invoice Extraction: Docling vs. Multimodal LLMs!",
+    "channel": "JUST CODE IT",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=381iQFTNJJc",
+    "characters": 12911,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "GL90_sjr2iA",
+    "title": "5 Best OCR Software Tools in 2026 (Full Demo & Comparison)",
+    "channel": "Business Solution",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=GL90_sjr2iA",
+    "characters": 12443,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "7m1xBODl9tI",
+    "title": "Document Processing, ETL, OCR, and DeepSeek-OCR | AI Deep Dive | Episode 1",
+    "channel": "newline",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=7m1xBODl9tI",
+    "characters": 9465,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "ALLfyomSruE",
+    "title": "Xberg's INSANE AI: Beats Paid OCR Tools for FREE! (Local Setup)",
+    "channel": "Ray Codes",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ALLfyomSruE",
+    "characters": 10237,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "DujqMdI7EOc",
+    "title": "Best AI OCR",
+    "channel": "Lido",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DujqMdI7EOc",
+    "characters": 6638,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null
+    }
+  },
+  {
+    "id": "h_GTxRFYETY",
+    "title": "I Analyzed My Finance With Local LLMs",
+    "channel": "Thu Vu",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=h_GTxRFYETY",
+    "characters": 16795,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "DSQSCYMC11o",
+    "title": "How to Analyze Files Locally with Ollama - No Data Upload Required",
+    "channel": "Laxmi Kant | KGP Talkie",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DSQSCYMC11o",
+    "characters": 13425,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "Rl95bMY77EQ",
+    "title": "How to Run AI Models Locally in Excel for FREE (No API, No Internet, Fully Private)",
+    "channel": "Sven Bosau",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Rl95bMY77EQ",
+    "characters": 11536,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "Meetings": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "RPySSmdVcNA",
+    "title": "Analyze excel files with llama3 free private and secure locally",
+    "channel": "AI for Everyone",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=RPySSmdVcNA",
+    "characters": 4427,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null
+    }
+  },
+  {
+    "id": "A6NjThI_7bg",
+    "title": "Analyze Financial Data with AI! Build a Local Agentic RAG to Analyze Stocks (LangGraph & Ollama)",
+    "channel": "Venelin Valkov",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=A6NjThI_7bg",
+    "characters": 23557,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "x0noiIEkEwk",
+    "title": "Ollama: is this the PERFECT tool to analyse data?",
+    "channel": "Siv W.",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=x0noiIEkEwk",
+    "characters": 8248,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "iGcW0Ix0Y3U",
+    "title": "Run AI on Your PC: Process Excel Files with Ollama + Jupyter 🚀",
+    "channel": "Automate with Mich",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=iGcW0Ix0Y3U",
+    "characters": 7558,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "I2T2F0fbNAw",
+    "title": "I Built an AI Stock Analyst That Runs 100% Locally (Python + Ollama)",
+    "channel": "The Curious Architect",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=I2T2F0fbNAw",
+    "characters": 10005,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "oN_WszaeaEM",
+    "title": "Local LLM + Excel: Keep Your Data on Your Machine | Ollama",
+    "channel": "NeuKare",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=oN_WszaeaEM",
+    "characters": 2616,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Spreadsheets": null
+    }
+  },
+  {
+    "id": "UtSSMs6ObqY",
+    "title": "Learn Ollama in 15 Minutes - Run LLM Models Locally for FREE",
+    "channel": "Tech With Tim",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=UtSSMs6ObqY",
+    "characters": 16583,
+    "source": "YouTube",
+    "language": "en-CA",
+    "auto": false,
+    "topics": {}
+  },
+  {
+    "id": "kgqubHEBE0I",
+    "title": "Local AI for Accountants: Ollama, OpenCode, and Why On-Prem Matters",
+    "channel": "Bennett Bernard, CPA",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kgqubHEBE0I",
+    "characters": 32537,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "Qbl6boaHMjA",
+    "title": "Run Ollama in Google Sheets",
+    "channel": "Deep Charts",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Qbl6boaHMjA",
+    "characters": 5200,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Spreadsheets": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "zS47gE-Pg3w",
+    "title": "Chat With Your PDF's Using Local LLM's [Ollama RAG]",
+    "channel": "Samson Afolabi",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=zS47gE-Pg3w",
+    "characters": 13366,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null
+    }
+  },
+  {
+    "id": "mcWq_kxTSwE",
+    "title": "I Ran AI Locally for FREE Using Ollama & LM Studio — Here’s Everything You Need To Know",
+    "channel": "Prof. Ryan Ahmed",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=mcWq_kxTSwE",
+    "characters": 12120,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "Szcf1E7y1fE",
+    "title": "LM Studio vs Ollama: Which Is Better?",
+    "channel": "Bryan Software",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Szcf1E7y1fE",
+    "characters": 8422,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "6diVTn3J7QE",
+    "title": "Let's Build a Local RAG System with Ollama & Qdrant",
+    "channel": "Maximilian Schwarzmüller Extended",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6diVTn3J7QE",
+    "characters": 85321,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "6uEi19mQSBg",
+    "title": "Ollama RAG Tutorial: Chat With Your PDFs Locally (No LangChain)",
+    "channel": "Skill MD",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6uEi19mQSBg",
+    "characters": 5062,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "jZYWt4GS4p8",
+    "title": "RAG Tutorial: Build a Local AI PDF Assistant with Ollama, LangChain & ChromaDB",
+    "channel": "YantraCode",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=jZYWt4GS4p8",
+    "characters": 5894,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "CvZl4QcM89c",
+    "title": "Ollama vs LM Studio | Which Local LLM Tool Should You Choose? | Uplatz",
+    "channel": "Uplatz",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=CvZl4QcM89c",
+    "characters": 6236,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Ollama": null
+    }
+  },
+  {
+    "id": "ofNbLa2-5SU",
+    "title": "Local RAG with Llama 3.1 for PDFs | Private Chat with Your Documents using LangChain & Streamlit",
+    "channel": "Venelin Valkov",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ofNbLa2-5SU",
+    "characters": 34046,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "6XF4Hy9Co1c",
+    "title": "Local RAG LLM with Ollama",
+    "channel": "APMonitor.com",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6XF4Hy9Co1c",
+    "characters": 9261,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "AFxXOakD18k",
+    "title": "Ollama + LM Studio: Local AI in 10 Minutes",
+    "channel": "Usama Ansari",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=AFxXOakD18k",
+    "characters": 10854,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "UmvqMscxwoc",
+    "title": "How to Compare Multiple Large PDF Files Using AI (w/ Jerry Liu, Co-Founder of LlamaIndex)",
+    "channel": "Chat with data",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=UmvqMscxwoc",
+    "characters": 39235,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "36UchY7OFtc",
+    "title": "Private Legal AI: Qwen 4 Contract Review Test on One Office PC",
+    "channel": "Opichi AI",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=36UchY7OFtc",
+    "characters": 6303,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "WcRt_NRRgoE",
+    "title": "Local Vision LLM That Actually Works (Offline & Free)",
+    "channel": "StanForce Labs",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=WcRt_NRRgoE",
+    "characters": 15244,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "kcoiq8W5PlU",
+    "title": "TestSprite CLI + QWEN 3.6 (Local LLM) — Zero-Cost Agentic Software Testing",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kcoiq8W5PlU",
+    "characters": 11354,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "5VzlwYqXXgc",
+    "title": "Stop Paying for AI Subscriptions! Run Local AI for FREE (LM Studio Tutorial)",
+    "channel": "AI Master",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=5VzlwYqXXgc",
+    "characters": 15178,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Email": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "oQlsKgU51tE",
+    "title": "How to Run Qwen 3.6 LOCALLY for Coding Agent",
+    "channel": "AsapGuide",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=oQlsKgU51tE",
+    "characters": 11814,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "MHZCnzYsvy8",
+    "title": "Comparing LM Studio to Open WebUI for Local AI Beginners",
+    "channel": "Learn Meta-Analysis",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=MHZCnzYsvy8",
+    "characters": 28348,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "ho1g5j-rR9E",
+    "title": "I Am Running AI Locally ($0/month) - Here's how",
+    "channel": "Mehul Mohan",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ho1g5j-rR9E",
+    "characters": 22907,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Email": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "KlEU3tv5g7Q",
+    "title": "LM Studio Bionic: Local Agentic AI Experiments",
+    "channel": "ExplainingComputers",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=KlEU3tv5g7Q",
+    "characters": 20069,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "fTUGVA2EKq0",
+    "title": "Getting started with LM Studio (100% private local AI)",
+    "channel": "Niels Rogge",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=fTUGVA2EKq0",
+    "characters": 32468,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "-sl0oe3-Awc",
+    "title": "Qwen 3.5 Vision – The ONLY LOCAL Setup YOU NEED (No Ollama/LM Studio)! It's INSANE!",
+    "channel": "Lukasz Gawenda",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=-sl0oe3-Awc",
+    "characters": 14625,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "zBYfzecY5ww",
+    "title": "This Local LLM Looked Smart Until I Saw What It Made Up",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=zBYfzecY5ww",
+    "characters": 19127,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "eiEwgjoSK_c",
+    "title": "Free, Private OpenClaw with Qwen3.5 and LM Studio",
+    "channel": "Samuel Gregory",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=eiEwgjoSK_c",
+    "characters": 7264,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "DU2oFVH62aE",
+    "title": "n8n + Ollama: Can a Local LLM Classify Support Emails?",
+    "channel": "GBP Peak",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=DU2oFVH62aE",
+    "characters": 6620,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "hrAkHjw5DUc",
+    "title": "Build AI Agents Without Paying a Dime (N8N + Ollama)",
+    "channel": "Automation Feed",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=hrAkHjw5DUc",
+    "characters": 15854,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Meetings": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "efA1OzVjNP8",
+    "title": "How to Connect Ollama to n8n | Run Ollama AI Models in Your Workflows",
+    "channel": "ProgrammingKnowledge",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=efA1OzVjNP8",
+    "characters": 7580,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Ollama": null
+    }
+  },
+  {
+    "id": "6S49kYogY_I",
+    "title": "Local AI Agents+Ollama+n8n Tutorial: Implement Local AI Agents Using Ollama, n8n, and Llama",
+    "channel": "Aleksandar Haber PhD",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6S49kYogY_I",
+    "characters": 32164,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "nvsNoTJuMMw",
+    "title": "🔥 Automate GMail With N8N and Ollama | Summarize & Reply To Mails",
+    "channel": "MLWorks",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=nvsNoTJuMMw",
+    "characters": 14485,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "_KkvWY5SVR0",
+    "title": "n8n Tutorial: DevOps FAQ Bot with Ollama — Free & Local AI",
+    "channel": "Cloud Advocate",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=_KkvWY5SVR0",
+    "characters": 9992,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "apdpjTFehVk",
+    "title": "How to Connect Ollama with n8n 🤖 Build Local AI Workflows (Beginner Friendly)",
+    "channel": "DevTechie",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=apdpjTFehVk",
+    "characters": 6908,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "X6rR7nJulLA",
+    "title": "Integration of n8n Agents with Local Ollama LLMs - Tutorial - Develop Private and  Local AI Agents",
+    "channel": "Aleksandar Haber PhD",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=X6rR7nJulLA",
+    "characters": 14102,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "JnlmkGC8DkE",
+    "title": "Build Your Own Local AI Assistant with n8n + Ollama | Complete Workflow Tutorial",
+    "channel": "Mohamed Naji Aboo",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=JnlmkGC8DkE",
+    "characters": 13528,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "7FAHn2zKVBA",
+    "title": "n8n Text Classification Tutorial: Learn AI Automation Fast!",
+    "channel": "Ryan & Matt Data Science",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=7FAHn2zKVBA",
+    "characters": 20509,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Invoices & OCR": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "qil5iBwd0IA",
+    "title": "Build a local AI Agent using n8n and Ollama | Open Source | Self-hosted | Ollama | AI",
+    "channel": "BI Insights Inc",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=qil5iBwd0IA",
+    "characters": 4174,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "BOdoDrFQxtk",
+    "title": "How To Connect N8n To Ollama (Tutorial 2026)",
+    "channel": "Just Kristers",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=BOdoDrFQxtk",
+    "characters": 2736,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null
+    }
+  },
+  {
+    "id": "ud1W0-hDGYQ",
+    "title": "n8n + Ollama Tutorial: Build a Local AI Assistant (No Code)",
+    "channel": "Sadigisoft Technologies",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ud1W0-hDGYQ",
+    "characters": 5299,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "cEpbSVkt_Qc",
+    "title": "How To Build An AI Customer Support Agent with n8n (free template)",
+    "channel": "Bart Slodyczka",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cEpbSVkt_Qc",
+    "characters": 38556,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Spreadsheets": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "89rmVpCdkLk",
+    "title": "Use AI to Transcribe & Summarize Recordings & Livestreams (Local LLM + Meetily + Ollama Tutorial)",
+    "channel": "MediaTech",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=89rmVpCdkLk",
+    "characters": 18505,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Meetings": null
+    }
+  },
+  {
+    "id": "cveV7I7ewTA",
+    "title": "FREE Local AI Meeting Note-Taker - Hyprnote - Obsidian - Ollama",
+    "channel": "Noob ML Dude",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cveV7I7ewTA",
+    "characters": 14630,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null
+    }
+  },
+  {
+    "id": "PSkm9GfZIss",
+    "title": "How to Record, Transcribe and Summarize Meetings 100% Locally (Whisper + Ollama)",
+    "channel": "Atomik Factory",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=PSkm9GfZIss",
+    "characters": 4983,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "cmojXMzbDOA",
+    "title": "Whisper AI Tutorial | Free Offline Transcription for Developers",
+    "channel": "AyyazTech",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cmojXMzbDOA",
+    "characters": 15888,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null
+    }
+  },
+  {
+    "id": "KUnUrY8z5N4",
+    "title": "Free Offline AI Meeting Notes With Ollama (No Cloud, No Bot) | Natively",
+    "channel": "natively ai",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=KUnUrY8z5N4",
+    "characters": 2277,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Meetings": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "sxtZpKV0c_c",
+    "title": "Private Free AI Note Taker by Locaal.ai [Tutorial]",
+    "channel": "Roy Shilkrot",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=sxtZpKV0c_c",
+    "characters": 2068,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null
+    }
+  },
+  {
+    "id": "QCtTtFXhnX8",
+    "title": "Meetily: The Free AI Notetaker That Never Leaves Your Laptop (Full Setup)",
+    "channel": "Hyperautomation Labs",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=QCtTtFXhnX8",
+    "characters": 11719,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Meetings": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "rlcKwx2J2f0",
+    "title": "How to Transcribe Audio to Text OFFLINE Using AI (Open WebUI)",
+    "channel": "AsapGuide",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=rlcKwx2J2f0",
+    "characters": 9953,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Meetings": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "LCoF8dCVkIw",
+    "title": "Granola, But Open Source and Local (Meetily)",
+    "channel": "Better Stack",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=LCoF8dCVkIw",
+    "characters": 5513,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null
+    }
+  },
+  {
+    "id": "85tNYUGrofs",
+    "title": "Local Speech-to-Text Transcriber in Python: faster-whisper + Ollama Meeting Notes (Real Project)",
+    "channel": "CodeFlow Daily",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=85tNYUGrofs",
+    "characters": 12024,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "GB6S5cUqZrk",
+    "title": "Free, local meeting transcription. Better than Granola, Fireflies & others",
+    "channel": "The Next New Thing",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=GB6S5cUqZrk",
+    "characters": 12796,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Meetings": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "zgTvLHsRhq0",
+    "title": "Voice Genius AI: Extract, Transcribe & Chat with Any Audio Using Whisper, Ollama, Anthropic & OpenAI",
+    "channel": "APC Mastery Path",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=zgTvLHsRhq0",
+    "characters": 40102,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Meetings": null
+    }
+  },
+  {
+    "id": "lSqKx3D5iis",
+    "title": "Build a Voice Assistant with Ollama: Speech-to-Text and TTS",
+    "channel": "IOT Station",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=lSqKx3D5iis",
+    "characters": 2626,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "ZOsg0WTqiEc",
+    "title": "Comparing Qwen3-VL AI Models for OCR Task",
+    "channel": "Andrej Baranovskij",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ZOsg0WTqiEc",
+    "characters": 7528,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "HnIFprkN5J8",
+    "title": "Local vs. Cloud AI OCR: Which Model Is Best (Dec 2026)?",
+    "channel": "Tech Expert Tutorials",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=HnIFprkN5J8",
+    "characters": 3984,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "XjVgF1xQrmQ",
+    "title": "Qwen-2.5-32B Explained: The Best Open-Source OCR AI (Better Than Google & Adobe)",
+    "channel": "patchnotes",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=XjVgF1xQrmQ",
+    "characters": 4672,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "Im1defY9pUU",
+    "title": "Qwen AI for OCR Text Extraction: Open Source Model - Example in Python",
+    "channel": "Tech Expert Tutorials",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Im1defY9pUU",
+    "characters": 6439,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "Z8XYCXtj7ic",
+    "title": "OCR with Llama (FREE) - Meta Llama OCR Python Tutorial",
+    "channel": "Tech Expert Tutorials",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Z8XYCXtj7ic",
+    "characters": 4213,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "Uj0oxKlbENQ",
+    "title": "This Tiny 0.8B AI Reads Documents Better Than OCR?",
+    "channel": "Prompt Engineer 48",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Uj0oxKlbENQ",
+    "characters": 5515,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "JKmY6uIv7eU",
+    "title": "How to Use Gemini 3 for FREE OCR in 5 Minutes (Python API Tutorial): Image to JSON",
+    "channel": "Tech Expert Tutorials",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=JKmY6uIv7eU",
+    "characters": 3888,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "lPlJR1xVF8c",
+    "title": "Qwen2-VL: The Best Open Source Vision Model for OCR & VQA",
+    "channel": "AI Anytime",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=lPlJR1xVF8c",
+    "characters": 20176,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "IxA-UGGANQM",
+    "title": "#7 Create Your Own Invoice Extractor |  Finetuning Vision language models",
+    "channel": "AI Paatshal",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=IxA-UGGANQM",
+    "characters": 11247,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "7o339oZ2pFc",
+    "title": "Build an AI Invoice Processing Agent with Gemini | OCR, Extraction & Verification",
+    "channel": "AI with Muhammad Moin",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=7o339oZ2pFc",
+    "characters": 30544,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "Kw7ZK9rliLY",
+    "title": "Qwen3-VL-4B: Small but Mighty AI Vision-Language Model | Full Demo",
+    "channel": "Vantage Leaps",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Kw7ZK9rliLY",
+    "characters": 8783,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "sCJaI73cWws",
+    "title": "Qwen 4 вышла! Запустил на MacBook — и вот что случилось",
+    "channel": "Anton Saburov",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=sCJaI73cWws",
+    "characters": 9745,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "9QARflUXVpw",
+    "title": "Личный ChatGPT локально и без VPN | Ставлю LLM на MacBook",
+    "channel": "Alexander K",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=9QARflUXVpw",
+    "characters": 25429,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "pyqC2RgPJrQ",
+    "title": "Apparently This Qwen Add-On Makes It 2.6x Faster",
+    "channel": "Samuel Gregory",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=pyqC2RgPJrQ",
+    "characters": 11808,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "UUdDda9xUf4",
+    "title": "Qwen4 35B — НОВЫЙ КОРОЛЬ ЛОКАЛЬНЫХ НЕЙРОСЕТЕЙ?!",
+    "channel": "NullsCode",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=UUdDda9xUf4",
+    "characters": 12463,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {}
+  },
+  {
+    "id": "G_u9OlF_Tqc",
+    "title": "Apple навсегда убила подписки на ИИ (Mac Mini M6 и M5 Pro)",
+    "channel": "Марк Николаев, Александр Кротенко, Сергей Нагорный",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=G_u9OlF_Tqc",
+    "characters": 21295,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "l4DztNDepJw",
+    "title": "Qwen без цензуры на Mac: это нужно знать при запуске",
+    "channel": "БЕЗ ВОДЫ",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=l4DztNDepJw",
+    "characters": 1961,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "dsUStdaUwsc",
+    "title": "The US Finally Has a Free AI That Matches Qwen",
+    "channel": "Devsplainers",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=dsUStdaUwsc",
+    "characters": 6526,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "xFx2ORszOek",
+    "title": "Qwen 3.8 27B Ultimate Local AI? THE 1 MILLION TOKEN REVIEW 🧐",
+    "channel": "xCreate",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=xFx2ORszOek",
+    "characters": 33082,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "BQVD5STqPH4",
+    "title": "Qwen 27B With 64K Context in 10GB—Better Than Bonsai 2",
+    "channel": "Morgans Code",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=BQVD5STqPH4",
+    "characters": 8292,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "tzF8jv3VGAg",
+    "title": "Let's Run Qwen 3.5 - Local AI HERO Model for OpenClaw, Writing, Coding & More",
+    "channel": "xCreate",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=tzF8jv3VGAg",
+    "characters": 28740,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "f8EtOxqPnBs",
+    "title": "Разогнал Qwen 4 на Mac в 2.4 раза и решил главные проблемы",
+    "channel": "Vitaly Yushkevich | Modern SWE & AI",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=f8EtOxqPnBs",
+    "characters": 10980,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "Mp1Z51JCFqY",
+    "title": "Can Qwen 4 Really Use 1 Million Tokens on a 24GB Mac?",
+    "channel": "AI Makes Sense",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Mp1Z51JCFqY",
+    "characters": 12590,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac mini": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "msbP5yaDqaM",
+    "title": "AnythingLLM + Ollama = Ваш AI научится читать ваши документы!",
+    "channel": "RomNero",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=msbP5yaDqaM",
+    "characters": 13085,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Meetings": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "3ThuO82nvIw",
+    "title": "Обзор инфраструктуры Ollama // Демо-занятие курса «ИИ для разработчиков»",
+    "channel": "OTUS IT Онлайн - образование",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=3ThuO82nvIw",
+    "characters": 104030,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "l2JmohAO0zY",
+    "title": "Локальный запуск LLM в 2025: полный гайд по инструментам (Ollama, LM Studio, Docker Model Runner)",
+    "channel": "AI.Dialogs",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=l2JmohAO0zY",
+    "characters": 30260,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Meetings": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "8jd5hURk2Jg",
+    "title": "Ollama Cloud: The FASTEST Way to Build & Test LLM Apps Locally",
+    "channel": "Execute Automation",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=8jd5hURk2Jg",
+    "characters": 12471,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "8vivttIMAJY",
+    "title": "Обзор инфраструктуры Ollama // Демо-занятие курса «ИИ для разработчиков»",
+    "channel": "OTUS IT Онлайн - образование",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=8vivttIMAJY",
+    "characters": 88826,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "P9qWek5LDUw",
+    "title": "Знакомство с LLM. Ollama",
+    "channel": "Мотькин ИИ",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=P9qWek5LDUw",
+    "characters": 99059,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Agents": null,
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "jslYFbhmwCM",
+    "title": "Лучшее  нейросетевое приложение с поиском по интернету, документам и youtube, с ollama и lm studio",
+    "channel": "code dd3",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=jslYFbhmwCM",
+    "characters": 15856,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "bq8NMQg2MeE",
+    "title": "Ollama. ИИ-модели - локально, приватно и без интернета",
+    "channel": "Теплица социальных технологий",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=bq8NMQg2MeE",
+    "characters": 4927,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "Sd8rsywOB4Y",
+    "title": "OLLAMA - ТВОЙ ЛИЧНЫЙ, ЛОКАЛЬНЫЙ, БЕСПЛАТНЫЙ CHATGPT. #OLLAMA #OPENWEBUI #HUGGINGFACE",
+    "channel": "samohosting",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Sd8rsywOB4Y",
+    "characters": 18019,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null
+    }
+  },
+  {
+    "id": "U22AgvBJwgI",
+    "title": "Финмодель, локальный AI и вестинг: сессия DIGITAL BILLION",
+    "channel": "_DIGITAL BILLION",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=U22AgvBJwgI",
+    "characters": 136569,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "Agents": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "_oa92tt5ubk",
+    "title": "Как запустить AI локально (Ollama) — быстро и без API",
+    "channel": "Мастерская Кода",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=_oa92tt5ubk",
+    "characters": 5468,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Mac mini": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "CH-tkQAxQ7Q",
+    "title": "ЛУЧШИЕ ЛОКАЛЬНЫЕ OCR-модели: тесты и сравнение на реальных документах",
+    "channel": "ServerFlow AI Lab - R&D в области ИИ и LLM",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=CH-tkQAxQ7Q",
+    "characters": 8344,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "Pt_tvSZKkS8",
+    "title": "Нейросети в QA: промпты, автотесты и баг-репорты — живые примеры на реальных проектах",
+    "channel": "Сергей Лебедев | AIQA ",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Pt_tvSZKkS8",
+    "characters": 10286,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "fvjBXg3ZdaA",
+    "title": "Llama vs vllm. Какой llm inference быстрее?",
+    "channel": "nizamov school",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=fvjBXg3ZdaA",
+    "characters": 10892,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "38loqDtlLok",
+    "title": "olmOCR - The Open OCR System",
+    "channel": "Sam Witteveen",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=38loqDtlLok",
+    "characters": 12701,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "rHiL3LxYWY8",
+    "title": "100% Local PDF OCR with Docling and Ollama | PDF to Markdown with VLM (Nanonets-OCR-s)",
+    "channel": "Venelin Valkov",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=rHiL3LxYWY8",
+    "characters": 4894,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "Fec0GVCaiLk",
+    "title": "PaddleOCR-VL-1.5 vs GLM-OCR: Local Test",
+    "channel": "kintu",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=Fec0GVCaiLk",
+    "characters": 20101,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "oxD0b4q_AwI",
+    "title": "olmOCR - Parse Any PDF Document with AI Model - Install Locally",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=oxD0b4q_AwI",
+    "characters": 7178,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "vrokytX1Al0",
+    "title": "PaddleOCR-VL Super Compact Number One Free Document Processing AI",
+    "channel": "AI WITH Rithesh",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=vrokytX1Al0",
+    "characters": 10204,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "05osnDREc34",
+    "title": "PaddleOCR-VL: Multilingual Document OCR with Ultra-Compact Model: Run Locally",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=05osnDREc34",
+    "characters": 8960,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "gEZ5FN7YerQ",
+    "title": "olmOCR-2 7B: Open-Source OCR Beast at Scale: Run Locally",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=gEZ5FN7YerQ",
+    "characters": 8403,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "eOuVG-U8X5Y",
+    "title": "PaddleOCR-VL-1.5: Multi-Task AI for Robust In-the-Wild Document Parsing",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=eOuVG-U8X5Y",
+    "characters": 8476,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "dt5mE4xyRno",
+    "title": "PaddleOCR + hybrid retrieval + Rerank techniques Just Revolutionized Agent OCR Forever",
+    "channel": "Gao Dalie (高達烈)",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=dt5mE4xyRno",
+    "characters": 11521,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "PY3Mrvv7oCk",
+    "title": "GLM OCR : Finally A Better OCR Than PaddleOCR & DeepseekOCR",
+    "channel": "Codedigipt",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=PY3Mrvv7oCk",
+    "characters": 6136,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "2QPKbDJHgEg",
+    "title": "OCR VLMs Explained: PaddleOCR-VL vs Classic OCR",
+    "channel": "cholakovit",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=2QPKbDJHgEg",
+    "characters": 17344,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "AhmW1t9Yw0o",
+    "title": "The Best Open-source OCR model | AI & ML Monthly",
+    "channel": "Daniel Bourke",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=AhmW1t9Yw0o",
+    "characters": 9782,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "GHd5-6gPkmU",
+    "title": "Can't Afford Claude? Testing Free AI Coding Tools (Qwen Code + Qwen 3.5 Plus)",
+    "channel": "Tonbi's AI Garage",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=GHd5-6gPkmU",
+    "characters": 16924,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "VjCPqmESUCg",
+    "title": "Qwen 3.6 + Ollama: A Local Claude Code Alternative? (seriously..)",
+    "channel": "CloudYeti | Practical AI Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=VjCPqmESUCg",
+    "characters": 12628,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "dbk-VXmzpUw",
+    "title": "Claude vs Qwen: Which Is Better?",
+    "channel": "Bryan Software",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=dbk-VXmzpUw",
+    "characters": 8257,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "CnZ3KENn5t8",
+    "title": "Build Anything With Qwen 3.5, Here is How...",
+    "channel": "Julian Goldie SEO",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=CnZ3KENn5t8",
+    "characters": 9822,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "NjBZ2GVu2NI",
+    "title": "This FREE AI Model Is Beating Claude… Get In Early (Qwen 3.6)",
+    "channel": "Nick Ponte",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=NjBZ2GVu2NI",
+    "characters": 10594,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "PWV2SmngkZY",
+    "title": "Qwen3.5 + Claude Code: Run a Free Local AI Coding Agent",
+    "channel": "Fahd Mirza",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=PWV2SmngkZY",
+    "characters": 6943,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "6FqkI1mShcc",
+    "title": "Qwen 3.6 vs Claude: Open Source AI That Actually Works",
+    "channel": "Ray Codes",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6FqkI1mShcc",
+    "characters": 15320,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Meetings": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "OWO3mb4xMZ0",
+    "title": "Qwen 3.7 Plus Coding Test ( Beats Claude Opus 4.7 ) ",
+    "channel": "EarnixLab",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=OWO3mb4xMZ0",
+    "characters": 3523,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "cb1Vds6zlZQ",
+    "title": "How Good is Agentic Coding with Qwen Code?",
+    "channel": "Chris Hay",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cb1Vds6zlZQ",
+    "characters": 12483,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "6NhLP_YGZVw",
+    "title": "Can Qwen 3.6 27B Replace Claude Code? Full Uncut Local Coding Session | Mac AI Lab EP5",
+    "channel": "CloudYeti | Practical AI Engineering",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=6NhLP_YGZVw",
+    "characters": 23761,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Spreadsheets": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "XA7eTCP-CLg",
+    "title": "Free Qwen 4 vs Claude Opus 5.5?",
+    "channel": "MG",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=XA7eTCP-CLg",
+    "characters": 9702,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Meetings": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "guC33TK-320",
+    "title": "New Qwen 3.6 is INSANE (FREE!)",
+    "channel": "Julian Goldie SEO",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=guC33TK-320",
+    "characters": 10376,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Meetings": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "cEOhoBGDTeM",
+    "title": "512GB Mac Studio M5 Ultra: Making Local AI 63% Faster (DeepSeek & GLM)",
+    "channel": "l8w8",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=cEOhoBGDTeM",
+    "characters": 8698,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "vF-LUF6kPsE",
+    "title": "512GB Mac Studio M5 Ultra: My 22-Setup Local AI Test Run",
+    "channel": "l8w8",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=vF-LUF6kPsE",
+    "characters": 8954,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Speed": 293,
+      "Documents": 94,
+      "Mac Studio": 0,
+      "MLX": 73
+    }
+  },
+  {
+    "id": "ILUqMI2BLUo",
+    "title": "I Ran DeepSeek V4.1 Flash on a 128GB MacBook Pro",
+    "channel": "Fits In Memory",
+    "collected": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=ILUqMI2BLUo",
+    "characters": 9690,
+    "source": "YouTube",
+    "language": "en",
+    "auto": false,
+    "topics": {
+      "Speed": 18,
+      "Documents": 143,
+      "Agents": 367,
+      "Mac Studio": 51,
+      "MLX": 203,
+      "Ollama": 23
+    }
+  }
+]

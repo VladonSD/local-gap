@@ -1,0 +1,37 @@
+.report h1 { max-width: 22ch; }
+.report .lede { max-width: 44rem; }
+.report nav [aria-current] { font-weight: 700; color: var(--link); }
+.report section { min-width: 0; }
+.report section p { margin-top: .85rem; max-width: 46rem; }
+.report .eyebrow { color: var(--link); font-size: .83rem; font-weight: 650; letter-spacing: .055em; text-transform: uppercase; margin: 0 0 1rem; }
+.report small, .note, .library div { display: block; color: var(--ink-2); font-size: .9rem; font-weight: 400; }
+.report details, .report article { border-top: 1px solid var(--rule); padding: .85rem 0; }
+.report p + details, .report p + article, .report table, .scroll { margin-top: 1.35rem; }
+.report summary { cursor: pointer; color: var(--link); font-weight: 600; }
+.report article h3, .report article p { margin: .25rem 0; }
+.metrics, .calc, .filters { display: grid; gap: 1.1rem; padding-block: 1.5rem; margin-top: 1.7rem; border-block: 1px solid var(--rule); }
+.metric { display: grid; align-items: center; grid-template-columns: minmax(11rem,1fr) 5rem 2fr 5rem; gap: 1rem; color: var(--ink); text-decoration: none; }
+.metric strong { text-align: right; font-size: 1.3rem; font-stretch: 82%; }
+a.metric:hover span:first-child { text-decoration: underline; }
+.rail { background: var(--rule); height: 1rem; }
+.rail i { display: block; background: var(--accent); height: 100%; }
+#times .metric { grid-template-columns: 4rem 6rem 1fr; margin-top: .5rem; }
+#times .metric:last-child i { background: var(--ink-2); }
+.scroll { overflow-x: auto; }
+.matrix td { background: linear-gradient(to right, color-mix(in srgb,var(--accent) 18%,transparent) var(--fill), transparent var(--fill)) left bottom / 100% 90% no-repeat; padding-left: .6rem; min-width: 5rem; }
+.report label { color: var(--ink-2); font-size: .9rem; min-width: 0; }
+.report select, .report input { width: 100%; display: block; font: inherit; font-size: 1rem; color: var(--ink); background: var(--bg); border: 1px solid var(--axis); border-radius: .35rem; padding: .6rem; margin-top: .35rem; min-height: 2.8rem; accent-color: var(--accent); }
+.report output { float: right; color: var(--ink); font-weight: 700; }
+.filters { grid-template-columns: 2fr 1fr 1fr; }
+.library { padding: 0; list-style: none; }
+.library li { padding: 1rem 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+.library li > a { display: block; margin: .25rem 0; font-weight: 650; text-decoration: none; }
+.library li > a:hover { text-decoration: underline; }
+@media(max-width: 42rem) {
+ .metric { grid-template-columns: 1fr auto; gap: .35rem; }
+ .metric small { text-align: right; }
+ .filters { grid-template-columns: 1fr; gap: .5rem; }
+ .report th, .report td, .report td small, .report th small { white-space: normal; overflow-wrap: anywhere; font-size: .8rem; padding-right: .32rem; }
+ .report .matrix th:first-child { min-width: 9rem; }
+ .report td:last-child { min-width: 3rem; }
+}

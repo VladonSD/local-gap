@@ -65,7 +65,7 @@ Several people have measured the open-versus-closed gap. This repo adds the spli
 
 ## Run it yourself
 
-Python 3.11 or newer. The only dependency is `pyarrow`, and only for the LMArena files; without it the build skips those two scales and says so.
+Python 3.11 or newer. PyArrow reads LMArena files. Beautiful Soup parses public provider tables for the optional speed refresh.
 
 ```bash
 pip install -r requirements.txt  # optional
@@ -142,6 +142,16 @@ Three data files are published with the page:
 | `docs/data/gap.json` | Everything on the page, for anyone who wants the numbers |
 | `docs/data/log.csv` | The headline gap as published each day |
 | `docs/data/scales.csv` | The gap on every scale as published each day |
+
+## What can local AI do at work?
+
+- [Office tasks](https://localaigap.com/office/) · [Outcomes CSV](docs/data/office.csv) · [Setup JSON](docs/data/office.json). Join CSV setup to JSON setups[].id. One Mac Studio M5 Ultra with 512 GB ran 80 distinct cases on 22 setups. Document answers passed 431/440 times and constrained writing passed 284/440. The repeated cases are correlated. They do not measure cloud parity or production accuracy.
+- [Generation speed](https://localaigap.com/speed/) · [Timestamped readings](docs/data/speed.csv) · [Hosted history](docs/data/cloud.json). Join video to the index by ID. Each second is a starting offset on YouTube. A daily OpenRouter sample uses the first provider table and exact named public route, keeping the last dated reading on failure. Output length divided by rate excludes prompt processing, reasoning and tool latency.
+- [YouTube index](https://localaigap.com/videos/) · [Metadata and topic matches](docs/data/videos.json) · [Search queries](tools/video_queries.txt). The initial search returned 420 results from 30 Firecrawl queries. After deduplication and seeds, 371 candidates yielded 319 indexed videos with usable metadata and at least 500 caption characters. Topic values are first matching caption-line seconds or null when timing is unavailable. The initial batch combines timed YouTube captions and Firecrawl transcript text. We do not redistribute transcripts. Mentions are discovery hints, never automatic benchmark results.
+
+Run **python tools/import_office.py** to reconstruct the office dataset from the pinned release. It selects fields, normalizes categories and checks all group totals. Seconds come from workflow_API_seconds. The site computes medians including misses. Data and adapted charts credit [l8w8, Episode 001](https://github.com/l8w8/videos/tree/55adb3c23b743ca41e997b5b36f110fc3ee36a2a/2026/001-m5-ultra-22-setup-comparison) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Run **python -m localgap.cloud** to refresh hosted rates. **python -m localgap.videos --live --query 0** uses paid Firecrawl credits via FIRECRAWL_API_KEY. The daily schedule rotates one query (0–29), requesting up to 14 results and scraping only unseen IDs. New measurements require manual review against the original source. The build reads the checked-in snapshots.
 
 ## Data and licenses
 

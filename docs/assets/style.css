@@ -1065,3 +1065,6 @@ td:last-child {
 .chart-title.first {
   margin-top: 1.25rem;
 }
+
+.top nav { flex-wrap: wrap; gap: .45rem clamp(.7rem, 2vw, 1.25rem); }
+.work-link { margin-top: 1.25rem; padding-left: 1rem; border-left: .2rem solid var(--accent); max-width: 43rem; }

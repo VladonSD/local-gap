@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local LLM YouTube review index | Local AI Gap</title><meta name="description" content="Search YouTube tests of local AI by caption topic, hardware, task and channel, with links to the original videos.">
+<link rel="canonical" href="https://localaigap.com/videos/"><meta property="og:url" content="https://localaigap.com/videos/">
+<meta property="og:title" content="Local LLM YouTube review index"><meta property="og:description" content="Search YouTube tests of local AI by caption topic, hardware, task and channel, with links to the original videos.">
+<link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/reports.css"><script defer src="../assets/reports.js"></script></head>
+<body class="report"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../">Local AI Gap</a><nav aria-label="Site"><a href="../">Gap</a><a href="../office/">Office</a><a href="../speed/">Speed</a><a href="../videos/" aria-current="page">Videos</a><a href="https://github.com/VladonSD/local-gap">GitHub</a></nav></header>
+<main id="main"><section><p class="eyebrow">204 channel names · 51 timed transcripts</p>
+    <h1>319 local AI videos indexed by topic</h1>
+    <p class="lede">Find a demo by hardware, model or task. Linked times jump to the first caption line matching that topic. A mention alone tells you nothing about how well the model performed.</p>
+    <p class="note">For results checked against the captions, see <a href="../speed/">speed readings</a> and <a href="../office/">office tasks</a>. Download the <a href="../data/videos.json">index (JSON)</a>.</p>
+    <div class="filters"><label>Search videos<input type="search" placeholder="Try Qwen, Mac mini or OCR"></label>
+    <label>Caption topic<select id="topic"><option value="">All topics</option><option>Agents</option><option>Documents</option><option>Email</option><option>Invoices &amp; OCR</option><option>MLX</option><option>Mac Studio</option><option>Mac mini</option><option>Meetings</option><option>Ollama</option><option>RTX</option><option>Speed</option><option>Spreadsheets</option></select></label>
+    <label>Source<select id="source"><option value="">All transcripts</option><option value="YouTube">Timed captions</option><option value="Firecrawl">Firecrawl text</option></select></label></div>
+    <p class="note" id="count" role="status">319 videos</p>
+    <details><summary>How the index works</summary><p>Firecrawl searches YouTube using 30 rotating queries plus a small seed list. We deduplicate by video ID and require at least 500 transcript characters. Topic rules scan only the caption body. Auto captions may contain errors. Firecrawl text has no timecodes. We publish metadata and matches only. This sample includes tutorials, reviews and potentially sponsored videos.</p></details>
+    <ul class="library"><li data-topics="Speed|Documents|Agents|Mac Studio|Mac mini|MLX" data-source="YouTube">
+        <small>Tech-Practice · YouTube · 3,392 characters</small>
+        <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8">M5 Ultra vs M6 running Qwen3.8-27B Locally via TensorFold: 3.66× Faster</a><div><a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=293s">Speed 4:53</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=276s">Documents 4:36</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=278s">Agents 4:38</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=33s">Mac Studio 0:33</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=24s">Mac mini 0:24</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=126s">MLX 2:06</a></div></li><li data-topics="Speed|Documents|Agents|RTX|MLX" data-source="YouTube">
+        <small>Kai · YouTube · 16,117 characters</small>
+        <a href="https://www.youtube.com/watch?v=qZTmBhKz7b0">Qwen 3.8 27B Just Got 2× Faster on Mac Same Hardware</a><div><a href="https://www.youtube.com/watch?v=qZTmBhKz7b0&amp;t=40s">Speed 0:40</a> · <a href="https://www.youtube.com/watch?v=qZTmBhKz7b0&amp;t=936s">Documents 15:36</a> · <a href="https://www.youtube.com/watch?v=qZTmBhKz7b0&amp;t=567s">Agents 9:27</a> · <a href="https://www.youtube.com/watch?v=qZTmBhKz7b0&amp;t=585s">RTX 9:45</a> · <a href="https://www.youtube.com/watch?v=qZTmBhKz7b0&amp;t=141s">MLX 2:21</a></div></li><li data-topics="Speed|Documents|Email|Agents|Mac mini|RTX|MLX" data-source="YouTube">
+        <small>Kai · YouTube · 19,179 characters</small>
+        <a href="https://www.youtube.com/watch?v=L7noXCBSObc">Qwen 3.8 27B Just Hit 200 Token/s on Mac M5 (Lithos Metal)</a><div><a href="https://www.youtube.com/watch?v=L7noXCBSObc&amp;t=47s">Speed 0:47</a> · <a href="https://www.youtube.com/watch?v=L7noXCBSObc&amp;t=605s">Documents 10:05</a> · <a href="https://www.youtube.com/watch?v=L7noXCBSObc&amp;t=1076s">Email 17:56</a> · <a href="https://www.youtube.com/watch?v=L7noXCBSObc&amp;t=775s">Agents 12:55</a> · <a href="https://www.youtube.com/watch?v=L7noXCBSObc&amp;t=951s">Mac mini 15:51</a> · <a href="https://www.youtube.com/watch?v=L7noXCBSObc&amp;t=594s">RTX 9:54</a> · <a href="https://www.youtube.com/watch?v=L7noXCBSObc&amp;t=414s">MLX 6:54</a></div></li><li data-topics="Speed|Documents|Invoices &amp; OCR|Agents|Mac Studio|MLX" data-source="YouTube">
+        <small>AIex The AI Workbench · YouTube · 10,802 characters</small>
+        <a href="https://www.youtube.com/watch?v=19STGhVkHxo">MacBook Pro M5 Max vs Qwen 35B: The Ultimate Local AI Test</a><div><a href="https://www.youtube.com/watch?v=19STGhVkHxo&amp;t=68s">Speed 1:08</a> · <a href="https://www.youtube.com/watch?v=19STGhVkHxo&amp;t=46s">Documents 0:46</a> · <a href="https://www.youtube.com/watch?v=19STGhVkHxo&amp;t=506s">Invoices &amp; OCR 8:26</a> · <a href="https://www.youtube.com/watch?v=19STGhVkHxo&amp;t=640s">Agents 10:40</a> · <a href="https://www.youtube.com/watch?v=19STGhVkHxo&amp;t=845s">Mac Studio 14:05</a> · <a href="https://www.youtube.com/watch?v=19STGhVkHxo&amp;t=19s">MLX 0:19</a></div></li><li data-topics="Speed|Agents|Mac Studio|RTX|MLX" data-source="YouTube">
+        <small>Local Explained · YouTube · 27,337 characters</small>
+        <a href="https://www.youtube.com/watch?v=iI4AtvOqWlk">Can you run DeepSeek 4.1 Flash on a Mac Studio M5 Ultra?</a><div><a href="https://www.youtube.com/watch?v=iI4AtvOqWlk&amp;t=641s">Speed 10:41</a> · <a href="https://www.youtube.com/watch?v=iI4AtvOqWlk&amp;t=258s">Agents 4:18</a> · <a href="https://www.youtube.com/watch?v=iI4AtvOqWlk&amp;t=23s">Mac Studio 0:23</a> · <a href="https://www.youtube.com/watch?v=iI4AtvOqWlk&amp;t=1133s">RTX 18:53</a> · <a href="https://www.youtube.com/watch?v=iI4AtvOqWlk&amp;t=128s">MLX 2:08</a></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|MLX" data-source="YouTube">
+        <small>Kai · YouTube · 22,893 characters</small>
+        <a href="https://www.youtube.com/watch?v=6UjDw-2s4ik">Can a $22K Mac Studio Replace Claude Subscription? (512GB M5 Ultra)</a><div><a href="https://www.youtube.com/watch?v=6UjDw-2s4ik&amp;t=853s">Speed 14:13</a> · <a href="https://www.youtube.com/watch?v=6UjDw-2s4ik&amp;t=211s">Documents 3:31</a> · <a href="https://www.youtube.com/watch?v=6UjDw-2s4ik&amp;t=490s">Agents 8:10</a> · <a href="https://www.youtube.com/watch?v=6UjDw-2s4ik&amp;t=433s">Mac Studio 7:13</a> · <a href="https://www.youtube.com/watch?v=6UjDw-2s4ik&amp;t=788s">MLX 13:08</a></div></li><li data-topics="Documents|Email|Agents" data-source="YouTube">
+        <small>Build n Bloom · YouTube · 12,506 characters</small>
+        <a href="https://www.youtube.com/watch?v=3RIN092Vvcs">DeepSeek V4 Flash vs Pro | 1M Tokens, Open Source</a><div><a href="https://www.youtube.com/watch?v=3RIN092Vvcs&amp;t=216s">Documents 3:36</a> · <a href="https://www.youtube.com/watch?v=3RIN092Vvcs&amp;t=143s">Email 2:23</a> · <a href="https://www.youtube.com/watch?v=3RIN092Vvcs&amp;t=71s">Agents 1:11</a></div></li><li data-topics="Speed|Spreadsheets|Email|Mac Studio|Mac mini|RTX|MLX" data-source="YouTube">
+        <small>Miriah Peterson · YouTube · 66,571 characters</small>
+        <a href="https://www.youtube.com/watch?v=x3gz1UCxNsI">RTX 5090 vs M3 Ultra — LLaMA.cpp Benchmark Showdown!</a><div><a href="https://www.youtube.com/watch?v=x3gz1UCxNsI&amp;t=6115s">Speed 101:55</a> · <a href="https://www.youtube.com/watch?v=x3gz1UCxNsI&amp;t=4515s">Spreadsheets 75:15</a> · <a href="https://www.youtube.com/watch?v=x3gz1UCxNsI&amp;t=4834s">Email 80:34</a> · <a href="https://www.youtube.com/watch?v=x3gz1UCxNsI&amp;t=399s">Mac Studio 6:39</a> · <a href="https://www.youtube.com/watch?v=x3gz1UCxNsI&amp;t=513s">Mac mini 8:33</a> · <a href="https://www.youtube.com/watch?v=x3gz1UCxNsI&amp;t=3022s">RTX 50:22</a> · <a href="https://www.youtube.com/watch?v=x3gz1UCxNsI&amp;t=2870s">MLX 47:50</a></div></li><li data-topics="Speed|Agents|MLX|Ollama" data-source="YouTube">
+        <small>Execute Automation · YouTube · 10,312 characters</small>
+        <a href="https://www.youtube.com/watch?v=hcNa6udDmzY">QWEN3.8 is 4x FASTER with 0 Config Changes ⚡️</a><div><a href="https://www.youtube.com/watch?v=hcNa6udDmzY&amp;t=3s">Speed 0:03</a> · <a href="https://www.youtube.com/watch?v=hcNa6udDmzY&amp;t=90s">Agents 1:30</a> · <a href="https://www.youtube.com/watch?v=hcNa6udDmzY&amp;t=19s">MLX 0:19</a> · <a href="https://www.youtube.com/watch?v=hcNa6udDmzY&amp;t=17s">Ollama 0:17</a></div></li><li data-topics="Speed|Agents|MLX" data-source="YouTube">
+        <small>Execute Automation · YouTube · 14,873 characters</small>
+        <a href="https://www.youtube.com/watch?v=Bd0q3cOWY90">Run Qwen3.6 27B 2x Faster on M5 Max — Native MTP on Apple Silicon</a><div><a href="https://www.youtube.com/watch?v=Bd0q3cOWY90&amp;t=614s">Speed 10:14</a> · <a href="https://www.youtube.com/watch?v=Bd0q3cOWY90&amp;t=547s">Agents 9:07</a> · <a href="https://www.youtube.com/watch?v=Bd0q3cOWY90&amp;t=245s">MLX 4:05</a></div></li><li data-topics="Speed|Mac mini|MLX" data-source="YouTube">
+        <small>Execute Automation · YouTube · 12,477 characters</small>
+        <a href="https://www.youtube.com/watch?v=7ugFOo8e8H4">Mac mini M6 First Look — Qwen3.8-27B Hits 53+ TPS Locally</a><div><a href="https://www.youtube.com/watch?v=7ugFOo8e8H4&amp;t=123s">Speed 2:03</a> · <a href="https://www.youtube.com/watch?v=7ugFOo8e8H4&amp;t=1s">Mac mini 0:01</a> · <a href="https://www.youtube.com/watch?v=7ugFOo8e8H4&amp;t=99s">MLX 1:39</a></div></li><li data-topics="Speed|Agents|Mac mini|MLX|Ollama" data-source="YouTube">
+        <small>Execute Automation · YouTube · 14,648 characters</small>
+        <a href="https://www.youtube.com/watch?v=xMGs16qFZGg">Can a Mac Mini M4 16GB Run a 27B Model? Bonsai 27B Tested vs Qwen3.5 9B</a><div><a href="https://www.youtube.com/watch?v=xMGs16qFZGg&amp;t=568s">Speed 9:28</a> · <a href="https://www.youtube.com/watch?v=xMGs16qFZGg&amp;t=174s">Agents 2:54</a> · <a href="https://www.youtube.com/watch?v=xMGs16qFZGg&amp;t=11s">Mac mini 0:11</a> · <a href="https://www.youtube.com/watch?v=xMGs16qFZGg&amp;t=58s">MLX 0:58</a> · <a href="https://www.youtube.com/watch?v=xMGs16qFZGg&amp;t=263s">Ollama 4:23</a></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="YouTube">
+        <small>Kai · YouTube · 27,226 characters</small>
+        <a href="https://www.youtube.com/watch?v=JLs10oOX6NY">I Tested Local AI on My Mac Studio So You Don&#x27;t Have To</a><div><a href="https://www.youtube.com/watch?v=JLs10oOX6NY&amp;t=126s">Speed 2:06</a> · <a href="https://www.youtube.com/watch?v=JLs10oOX6NY&amp;t=122s">Documents 2:02</a> · <a href="https://www.youtube.com/watch?v=JLs10oOX6NY&amp;t=40s">Agents 0:40</a> · <a href="https://www.youtube.com/watch?v=JLs10oOX6NY&amp;t=0s">Mac Studio 0:00</a> · <a href="https://www.youtube.com/watch?v=JLs10oOX6NY&amp;t=1248s">Mac mini 20:48</a> · <a href="https://www.youtube.com/watch?v=JLs10oOX6NY&amp;t=170s">MLX 2:50</a> · <a href="https://www.youtube.com/watch?v=JLs10oOX6NY&amp;t=46s">Ollama 0:46</a></div></li><li data-topics="Speed|Spreadsheets|Agents|Mac Studio|Mac mini|RTX" data-source="YouTube">
+        <small>Kai · YouTube · 15,536 characters</small>
+        <a href="https://www.youtube.com/watch?v=IRyiP_U7RuA">Don&#x27;t Buy a Mac Mini For Local AI (Do This)</a><div><a href="https://www.youtube.com/watch?v=IRyiP_U7RuA&amp;t=579s">Speed 9:39</a> · <a href="https://www.youtube.com/watch?v=IRyiP_U7RuA&amp;t=39s">Spreadsheets 0:39</a> · <a href="https://www.youtube.com/watch?v=IRyiP_U7RuA&amp;t=633s">Agents 10:33</a> · <a href="https://www.youtube.com/watch?v=IRyiP_U7RuA&amp;t=46s">Mac Studio 0:46</a> · <a href="https://www.youtube.com/watch?v=IRyiP_U7RuA&amp;t=2s">Mac mini 0:02</a> · <a href="https://www.youtube.com/watch?v=IRyiP_U7RuA&amp;t=517s">RTX 8:37</a></div></li><li data-topics="Speed|Agents|RTX" data-source="YouTube">
+        <small>Tech-Practice · YouTube · 4,349 characters</small>
+        <a href="https://www.youtube.com/watch?v=3vdM73WV7BI">RTX 3090 vs 4090 vs 5090 vs Mac M5 Max: Qwen3.6-35B-A3B Local AI Benchmark using llama.cpp</a><div><a href="https://www.youtube.com/watch?v=3vdM73WV7BI&amp;t=217s">Speed 3:37</a> · <a href="https://www.youtube.com/watch?v=3vdM73WV7BI&amp;t=231s">Agents 3:51</a> · <a href="https://www.youtube.com/watch?v=3vdM73WV7BI&amp;t=64s">RTX 1:04</a></div></li><li data-topics="Speed|MLX|Ollama" data-source="YouTube">
+        <small>Tech-Practice · YouTube · 6,932 characters</small>
+        <a href="https://www.youtube.com/watch?v=iB_r_cCQCwg">I Ran ALL 4 Gemma4 Models on Apple Silicon — The Results Surprised Me (Mac/Macbook/Mac Mini)</a><div><a href="https://www.youtube.com/watch?v=iB_r_cCQCwg&amp;t=226s">Speed 3:46</a> · <a href="https://www.youtube.com/watch?v=iB_r_cCQCwg&amp;t=69s">MLX 1:09</a> · <a href="https://www.youtube.com/watch?v=iB_r_cCQCwg&amp;t=66s">Ollama 1:06</a></div></li><li data-topics="Documents|Ollama" data-source="YouTube">
+        <small>ProgrammingKnowledge · YouTube · 8,079 characters</small>
+        <a href="https://www.youtube.com/watch?v=cWpsG7x6XpI">Claude Code + Ollama on Mac (Free AI Coding Setup Guide)</a><div><a href="https://www.youtube.com/watch?v=cWpsG7x6XpI&amp;t=31s">Documents 0:31</a> · <a href="https://www.youtube.com/watch?v=cWpsG7x6XpI&amp;t=8s">Ollama 0:08</a></div></li><li data-topics="Speed|MLX|Ollama" data-source="YouTube">
+        <small>CloudYeti | Practical AI Engineering · YouTube · 1,913 characters</small>
+        <a href="https://www.youtube.com/watch?v=kd2iZjzJpYA">Your Mac Just Got 90% Faster at Local AI (Free Update, Nothing to Buy)</a><div><a href="https://www.youtube.com/watch?v=kd2iZjzJpYA&amp;t=84s">Speed 1:24</a> · <a href="https://www.youtube.com/watch?v=kd2iZjzJpYA&amp;t=5s">MLX 0:05</a> · <a href="https://www.youtube.com/watch?v=kd2iZjzJpYA&amp;t=2s">Ollama 0:02</a></div></li><li data-topics="Speed|Agents|Mac Studio|MLX" data-source="YouTube">
+        <small>Alex Ziskind · YouTube · 17,647 characters</small>
+        <a href="https://www.youtube.com/watch?v=IUSx8Vuo-pQ">Fastest 1000000 tokens</a><div><a href="https://www.youtube.com/watch?v=IUSx8Vuo-pQ&amp;t=965s">Speed 16:05</a> · <a href="https://www.youtube.com/watch?v=IUSx8Vuo-pQ&amp;t=721s">Agents 12:01</a> · <a href="https://www.youtube.com/watch?v=IUSx8Vuo-pQ&amp;t=54s">Mac Studio 0:54</a> · <a href="https://www.youtube.com/watch?v=IUSx8Vuo-pQ&amp;t=180s">MLX 3:00</a></div></li><li data-topics="Speed|Agents|RTX" data-source="YouTube">
+        <small>Digital Spaceport · YouTube · 10,739 characters</small>
+        <a href="https://www.youtube.com/watch?v=HT2NplHskIQ">Qwen 3.6 27b Local Ai Review and Benchmark</a><div><a href="https://www.youtube.com/watch?v=HT2NplHskIQ&amp;t=20s">Speed 0:20</a> · <a href="https://www.youtube.com/watch?v=HT2NplHskIQ&amp;t=17s">Agents 0:17</a> · <a href="https://www.youtube.com/watch?v=HT2NplHskIQ&amp;t=35s">RTX 0:35</a></div></li><li data-topics="Speed|Agents|RTX" data-source="YouTube">
+        <small>Code Bear · YouTube · 12,431 characters</small>
+        <a href="https://www.youtube.com/watch?v=Ey3Waiphsa4">543 Tokens/Sec on ONE RTX 5090 — But There&#x27;s a Catch</a><div><a href="https://www.youtube.com/watch?v=Ey3Waiphsa4&amp;t=0s">Speed 0:00</a> · <a href="https://www.youtube.com/watch?v=Ey3Waiphsa4&amp;t=458s">Agents 7:38</a> · <a href="https://www.youtube.com/watch?v=Ey3Waiphsa4&amp;t=4s">RTX 0:04</a></div></li><li data-topics="Speed|Invoices &amp; OCR|Spreadsheets|Agents|RTX|MLX" data-source="YouTube">
+        <small>Stef from Samayas · YouTube · 40,178 characters</small>
+        <a href="https://www.youtube.com/watch?v=tMI8-Yc7QwQ">Which Qwen3.8 27B Quant Should You Run? RTX 5090 vs DGX Spark</a><div><a href="https://www.youtube.com/watch?v=tMI8-Yc7QwQ&amp;t=1742s">Speed 29:02</a> · <a href="https://www.youtube.com/watch?v=tMI8-Yc7QwQ&amp;t=1954s">Invoices &amp; OCR 32:34</a> · <a href="https://www.youtube.com/watch?v=tMI8-Yc7QwQ&amp;t=747s">Spreadsheets 12:27</a> · <a href="https://www.youtube.com/watch?v=tMI8-Yc7QwQ&amp;t=124s">Agents 2:04</a> · <a href="https://www.youtube.com/watch?v=tMI8-Yc7QwQ&amp;t=67s">RTX 1:07</a> · <a href="https://www.youtube.com/watch?v=tMI8-Yc7QwQ&amp;t=98s">MLX 1:38</a></div></li><li data-topics="Speed|Documents|Agents|Mac mini|RTX" data-source="YouTube">
+        <small>AI Model Specs · YouTube · 9,450 characters</small>
+        <a href="https://www.youtube.com/watch?v=ja_Q3RaNjOo">Inkling 2 Mini vs Qwen 3.8 27B: Which Is Faster? RTX 5090, Mac, Strix Halo</a><div><a href="https://www.youtube.com/watch?v=ja_Q3RaNjOo&amp;t=44s">Speed 0:44</a> · <a href="https://www.youtube.com/watch?v=ja_Q3RaNjOo&amp;t=253s">Documents 4:13</a> · <a href="https://www.youtube.com/watch?v=ja_Q3RaNjOo&amp;t=497s">Agents 8:17</a> · <a href="https://www.youtube.com/watch?v=ja_Q3RaNjOo&amp;t=521s">Mac mini 8:41</a> · <a href="https://www.youtube.com/watch?v=ja_Q3RaNjOo&amp;t=37s">RTX 0:37</a></div></li><li data-topics="Speed|RTX" data-source="YouTube">
+        <small>Tech-Practice · YouTube · 2,090 characters</small>
+        <a href="https://www.youtube.com/watch?v=lZEA73dC0Xc">RTX 5090 vs 3090 EP3 - Qwen 3.5-35B-A3B Q4_K_M.gguf running on GPU locally</a><div><a href="https://www.youtube.com/watch?v=lZEA73dC0Xc&amp;t=143s">Speed 2:23</a> · <a href="https://www.youtube.com/watch?v=lZEA73dC0Xc&amp;t=2s">RTX 0:02</a></div></li><li data-topics="Speed|Documents|Agents|RTX" data-source="YouTube">
+        <small>y8y.systems · YouTube · 14,736 characters</small>
+        <a href="https://www.youtube.com/watch?v=Xm8FK3Vz6hw">Local AI Has Gone Too Far (Qwen 4 35B on a Single RTX 4090)</a><div><a href="https://www.youtube.com/watch?v=Xm8FK3Vz6hw&amp;t=12s">Speed 0:12</a> · <a href="https://www.youtube.com/watch?v=Xm8FK3Vz6hw&amp;t=440s">Documents 7:20</a> · <a href="https://www.youtube.com/watch?v=Xm8FK3Vz6hw&amp;t=99s">Agents 1:39</a> · <a href="https://www.youtube.com/watch?v=Xm8FK3Vz6hw&amp;t=16s">RTX 0:16</a></div></li><li data-topics="Speed|RTX|Ollama" data-source="YouTube">
+        <small>A-Qube · YouTube · 7,078 characters</small>
+        <a href="https://www.youtube.com/watch?v=OJ3MDn_61xw">Your RTX 4090 Runs AI at Half Speed. It&#x27;s in the Specs.</a><div><a href="https://www.youtube.com/watch?v=OJ3MDn_61xw&amp;t=367s">Speed 6:07</a> · <a href="https://www.youtube.com/watch?v=OJ3MDn_61xw&amp;t=63s">RTX 1:03</a> · <a href="https://www.youtube.com/watch?v=OJ3MDn_61xw&amp;t=382s">Ollama 6:22</a></div></li><li data-topics="Speed" data-source="YouTube">
+        <small>Digital Spaceport · YouTube · 12,265 characters</small>
+        <a href="https://www.youtube.com/watch?v=YfKdj7GtJ80">OpenAI Chat GPT OSS 120b FULL Local Ai Re-Review (GOOD...???)</a><div><a href="https://www.youtube.com/watch?v=YfKdj7GtJ80&amp;t=207s">Speed 3:27</a></div></li><li data-topics="Speed|Agents|RTX" data-source="YouTube">
+        <small>Agent Engineering · YouTube · 10,418 characters</small>
+        <a href="https://www.youtube.com/watch?v=UJ7MTji3PlM">Best GPU for Local LLMs: Why a Used RTX 3090 Still Makes Sense</a><div><a href="https://www.youtube.com/watch?v=UJ7MTji3PlM&amp;t=12s">Speed 0:12</a> · <a href="https://www.youtube.com/watch?v=UJ7MTji3PlM&amp;t=399s">Agents 6:39</a> · <a href="https://www.youtube.com/watch?v=UJ7MTji3PlM&amp;t=0s">RTX 0:00</a></div></li><li data-topics="Speed|Spreadsheets|RTX" data-source="YouTube">
+        <small>Digital Spaceport · YouTube · 15,529 characters</small>
+        <a href="https://www.youtube.com/watch?v=md6a4ENM9pg">DGX Spark vs Quad 3090s Local AI Benchmarks - Best Rig for $4K?</a><div><a href="https://www.youtube.com/watch?v=md6a4ENM9pg&amp;t=306s">Speed 5:06</a> · <a href="https://www.youtube.com/watch?v=md6a4ENM9pg&amp;t=19s">Spreadsheets 0:19</a> · <a href="https://www.youtube.com/watch?v=md6a4ENM9pg&amp;t=23s">RTX 0:23</a></div></li><li data-topics="Speed|Documents|Agents|RTX" data-source="YouTube">
+        <small>NetworkCoder · YouTube · 13,276 characters</small>
+        <a href="https://www.youtube.com/watch?v=QtbA58N455g">Qwen4 on RTX 3060 - 12GB (and 6GB) - Shockingly Fast!</a><div><a href="https://www.youtube.com/watch?v=QtbA58N455g&amp;t=38s">Speed 0:38</a> · <a href="https://www.youtube.com/watch?v=QtbA58N455g&amp;t=48s">Documents 0:48</a> · <a href="https://www.youtube.com/watch?v=QtbA58N455g&amp;t=56s">Agents 0:56</a> · <a href="https://www.youtube.com/watch?v=QtbA58N455g&amp;t=0s">RTX 0:00</a></div></li><li data-topics="Speed|Spreadsheets|Agents|Mac mini|RTX|MLX|Ollama" data-source="YouTube">
+        <small>Kai · YouTube · 26,769 characters</small>
+        <a href="https://www.youtube.com/watch?v=3P1VIw47tgQ">What It Actually Costs to Run Qwen 4 Locally?</a><div><a href="https://www.youtube.com/watch?v=3P1VIw47tgQ&amp;t=34s">Speed 0:34</a> · <a href="https://www.youtube.com/watch?v=3P1VIw47tgQ&amp;t=1011s">Spreadsheets 16:51</a> · <a href="https://www.youtube.com/watch?v=3P1VIw47tgQ&amp;t=525s">Agents 8:45</a> · <a href="https://www.youtube.com/watch?v=3P1VIw47tgQ&amp;t=685s">Mac mini 11:25</a> · <a href="https://www.youtube.com/watch?v=3P1VIw47tgQ&amp;t=645s">RTX 10:45</a> · <a href="https://www.youtube.com/watch?v=3P1VIw47tgQ&amp;t=1160s">MLX 19:20</a> · <a href="https://www.youtube.com/watch?v=3P1VIw47tgQ&amp;t=221s">Ollama 3:41</a></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|RTX|MLX" data-source="YouTube">
+        <small>Agent Engineering · YouTube · 10,383 characters</small>
+        <a href="https://www.youtube.com/watch?v=vghZUaidoVQ">Strix Halo vs DGX Spark vs Mac Studio: Which 128GB Box Runs LLMs?</a><div><a href="https://www.youtube.com/watch?v=vghZUaidoVQ&amp;t=15s">Speed 0:15</a> · <a href="https://www.youtube.com/watch?v=vghZUaidoVQ&amp;t=165s">Documents 2:45</a> · <a href="https://www.youtube.com/watch?v=vghZUaidoVQ&amp;t=149s">Agents 2:29</a> · <a href="https://www.youtube.com/watch?v=vghZUaidoVQ&amp;t=0s">Mac Studio 0:00</a> · <a href="https://www.youtube.com/watch?v=vghZUaidoVQ&amp;t=78s">RTX 1:18</a> · <a href="https://www.youtube.com/watch?v=vghZUaidoVQ&amp;t=158s">MLX 2:38</a></div></li><li data-topics="Agents|RTX" data-source="YouTube">
+        <small>ServeTheHome · YouTube · 23,154 characters</small>
+        <a href="https://www.youtube.com/watch?v=68QinHpIV6Y">Is this the BEST Local AI 128GB Strix Halo box?</a><div><a href="https://www.youtube.com/watch?v=68QinHpIV6Y&amp;t=591s">Agents 9:51</a> · <a href="https://www.youtube.com/watch?v=68QinHpIV6Y&amp;t=622s">RTX 10:22</a></div></li><li data-topics="Speed|Agents|Mac Studio" data-source="YouTube">
+        <small>Asha Builds · YouTube · 7,732 characters</small>
+        <a href="https://www.youtube.com/watch?v=zLj76SZZmpc">How I Made My Strix Halo 3x Faster (And It&#x27;s Not Tokens/Sec)</a><div><a href="https://www.youtube.com/watch?v=zLj76SZZmpc&amp;t=4s">Speed 0:04</a> · <a href="https://www.youtube.com/watch?v=zLj76SZZmpc&amp;t=59s">Agents 0:59</a> · <a href="https://www.youtube.com/watch?v=zLj76SZZmpc&amp;t=279s">Mac Studio 4:39</a></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|MLX" data-source="YouTube">
+        <small>RepoChad · YouTube · 10,448 characters</small>
+        <a href="https://www.youtube.com/watch?v=psNfWOOtBGM">Mac Studio vs $200/Month For AI: Which Is Worth It?</a><div><a href="https://www.youtube.com/watch?v=psNfWOOtBGM&amp;t=202s">Speed 3:22</a> · <a href="https://www.youtube.com/watch?v=psNfWOOtBGM&amp;t=553s">Documents 9:13</a> · <a href="https://www.youtube.com/watch?v=psNfWOOtBGM&amp;t=452s">Agents 7:32</a> · <a href="https://www.youtube.com/watch?v=psNfWOOtBGM&amp;t=19s">Mac Studio 0:19</a> · <a href="https://www.youtube.com/watch?v=psNfWOOtBGM&amp;t=141s">MLX 2:21</a></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|MLX" data-source="YouTube">
+        <small>Code District · YouTube · 22,799 characters</small>
+        <a href="https://www.youtube.com/watch?v=sTtscyNdzOM">Can a $22K Mac Studio Really Replace Claude? (512GB M5 Ultra)</a><div><a href="https://www.youtube.com/watch?v=sTtscyNdzOM&amp;t=866s">Speed 14:26</a> · <a href="https://www.youtube.com/watch?v=sTtscyNdzOM&amp;t=218s">Documents 3:38</a> · <a href="https://www.youtube.com/watch?v=sTtscyNdzOM&amp;t=338s">Agents 5:38</a> · <a href="https://www.youtube.com/watch?v=sTtscyNdzOM&amp;t=2s">Mac Studio 0:02</a> · <a href="https://www.youtube.com/watch?v=sTtscyNdzOM&amp;t=806s">MLX 13:26</a></div></li><li data-topics="Speed|Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="YouTube">
+        <small>Owner Verdict · YouTube · 7,613 characters</small>
+        <a href="https://www.youtube.com/watch?v=wGHR2vNAyHw">Mac mini M4 Pro vs Mac Studio for Local AI: Memory, Tokens per Second, What 85 Owners Say</a><div><a href="https://www.youtube.com/watch?v=wGHR2vNAyHw&amp;t=0s">Speed 0:00</a> · <a href="https://www.youtube.com/watch?v=wGHR2vNAyHw&amp;t=219s">Agents 3:39</a> · <a href="https://www.youtube.com/watch?v=wGHR2vNAyHw&amp;t=5s">Mac Studio 0:05</a> · <a href="https://www.youtube.com/watch?v=wGHR2vNAyHw&amp;t=3s">Mac mini 0:03</a> · <a href="https://www.youtube.com/watch?v=wGHR2vNAyHw&amp;t=243s">MLX 4:03</a> · <a href="https://www.youtube.com/watch?v=wGHR2vNAyHw&amp;t=263s">Ollama 4:23</a></div></li><li data-topics="Mac Studio|Mac mini" data-source="YouTube">
+        <small>Locally · YouTube · 14,457 characters</small>
+        <a href="https://www.youtube.com/watch?v=4_cZDTpd9qo">Local AI: Which Mac Is Best?</a><div><a href="https://www.youtube.com/watch?v=4_cZDTpd9qo&amp;t=31s">Mac Studio 0:31</a> · <a href="https://www.youtube.com/watch?v=4_cZDTpd9qo&amp;t=0s">Mac mini 0:00</a></div></li><li data-topics="Speed|Documents|Email|Agents|Mac mini" data-source="YouTube">
+        <small>Arthur Winer · YouTube · 14,261 characters</small>
+        <a href="https://www.youtube.com/watch?v=orcNYqhWyCw">Best Mac for Free Local AI — Stop Paying for ChatGPT (2026)</a><div><a href="https://www.youtube.com/watch?v=orcNYqhWyCw&amp;t=227s">Speed 3:47</a> · <a href="https://www.youtube.com/watch?v=orcNYqhWyCw&amp;t=83s">Documents 1:23</a> · <a href="https://www.youtube.com/watch?v=orcNYqhWyCw&amp;t=591s">Email 9:51</a> · <a href="https://www.youtube.com/watch?v=orcNYqhWyCw&amp;t=794s">Agents 13:14</a> · <a href="https://www.youtube.com/watch?v=orcNYqhWyCw&amp;t=604s">Mac mini 10:04</a></div></li><li data-topics="Speed|Documents|Mac Studio|RTX" data-source="YouTube">
+        <small>Matthew Moniz · YouTube · 11,242 characters</small>
+        <a href="https://www.youtube.com/watch?v=DkSK2X2PsRQ">Apple Undersold Their Own Chip: M5 Ultra vs M3 Ultra</a><div><a href="https://www.youtube.com/watch?v=DkSK2X2PsRQ&amp;t=509s">Speed 8:29</a> · <a href="https://www.youtube.com/watch?v=DkSK2X2PsRQ&amp;t=567s">Documents 9:27</a> · <a href="https://www.youtube.com/watch?v=DkSK2X2PsRQ&amp;t=0s">Mac Studio 0:00</a> · <a href="https://www.youtube.com/watch?v=DkSK2X2PsRQ&amp;t=48s">RTX 0:48</a></div></li><li data-topics="Agents|Mac Studio|Mac mini" data-source="YouTube">
+        <small>The Stack · YouTube · 17,262 characters</small>
+        <a href="https://www.youtube.com/watch?v=IvygkNAEhrw">Cancel Your $200 AI Plan, Buy A $9,499 Mac?</a><div><a href="https://www.youtube.com/watch?v=IvygkNAEhrw&amp;t=209s">Agents 3:29</a> · <a href="https://www.youtube.com/watch?v=IvygkNAEhrw&amp;t=0s">Mac Studio 0:00</a> · <a href="https://www.youtube.com/watch?v=IvygkNAEhrw&amp;t=922s">Mac mini 15:22</a></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|RTX|MLX" data-source="YouTube">
+        <small>The Stack · YouTube · 10,881 characters</small>
+        <a href="https://www.youtube.com/watch?v=pC3cNljYDB4">The M5 Ultra Is Insane For Local AI</a><div>Speed · <a href="https://www.youtube.com/watch?v=pC3cNljYDB4&amp;t=80s">Documents 1:20</a> · <a href="https://www.youtube.com/watch?v=pC3cNljYDB4&amp;t=493s">Agents 8:13</a> · <a href="https://www.youtube.com/watch?v=pC3cNljYDB4&amp;t=0s">Mac Studio 0:00</a> · <a href="https://www.youtube.com/watch?v=pC3cNljYDB4&amp;t=343s">RTX 5:43</a> · <a href="https://www.youtube.com/watch?v=pC3cNljYDB4&amp;t=241s">MLX 4:01</a></div></li><li data-topics="Speed|Documents|Mac mini|MLX" data-source="YouTube">
+        <small>Andrej Baranovskij · YouTube · 5,462 characters</small>
+        <a href="https://www.youtube.com/watch?v=zCoBF1nwZSs">Qwen 3.5 Test for JSON Structured Data Extraction</a><div><a href="https://www.youtube.com/watch?v=zCoBF1nwZSs&amp;t=356s">Speed 5:56</a> · <a href="https://www.youtube.com/watch?v=zCoBF1nwZSs&amp;t=337s">Documents 5:37</a> · <a href="https://www.youtube.com/watch?v=zCoBF1nwZSs&amp;t=9s">Mac mini 0:09</a> · <a href="https://www.youtube.com/watch?v=zCoBF1nwZSs&amp;t=12s">MLX 0:12</a></div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="YouTube">
+        <small>Tech Expert Tutorials · YouTube · 2,681 characters</small>
+        <a href="https://www.youtube.com/watch?v=Gor3D_44u1M">Qwen 3.8 Document OCR in Python: Structured JSON with OpenRouter</a><div><a href="https://www.youtube.com/watch?v=Gor3D_44u1M&amp;t=2s">Documents 0:02</a> · <a href="https://www.youtube.com/watch?v=Gor3D_44u1M&amp;t=26s">Invoices &amp; OCR 0:26</a></div></li><li data-topics="Documents" data-source="YouTube">
+        <small>Venelin Valkov · YouTube · 12,854 characters</small>
+        <a href="https://www.youtube.com/watch?v=OcZSS37SUCE">Local Phi-4 (14B) Test using Ollama - Summarization, Structured Text Extraction, Data Labelling</a><div><a href="https://www.youtube.com/watch?v=OcZSS37SUCE&amp;t=924s">Documents 15:24</a></div></li><li data-topics="" data-source="YouTube">
+        <small>Ian Wootten · YouTube · 4,247 characters</small>
+        <a href="https://www.youtube.com/watch?v=3ZJ0N937Jhw">Ollama Structured Outputs: LLM Data with Zero Parsing</a><div></div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="YouTube">
+        <small>Venelin Valkov · YouTube · 9,828 characters</small>
+        <a href="https://www.youtube.com/watch?v=0ztpKLdjE2A">GLM-OCR (0.9B) - Local OCR Test | OCR, Document Extraction, Table Recognition</a><div><a href="https://www.youtube.com/watch?v=0ztpKLdjE2A&amp;t=3s">Documents 0:03</a> · <a href="https://www.youtube.com/watch?v=0ztpKLdjE2A&amp;t=8s">Invoices &amp; OCR 0:08</a></div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="YouTube">
+        <small>Fahd Mirza · YouTube · 7,586 characters</small>
+        <a href="https://www.youtube.com/watch?v=KG1e6ntVqgo">Which AI OCR Model Fits YOUR Use Case? (Ultimate 2025 Guide!)</a><div><a href="https://www.youtube.com/watch?v=KG1e6ntVqgo&amp;t=24s">Documents 0:24</a> · <a href="https://www.youtube.com/watch?v=KG1e6ntVqgo&amp;t=4s">Invoices &amp; OCR 0:04</a> · <a href="https://www.youtube.com/watch?v=KG1e6ntVqgo&amp;t=292s">Agents 4:52</a></div></li><li data-topics="" data-source="YouTube">
+        <small>Tech With Tim · YouTube · 16,583 characters</small>
+        <a href="https://www.youtube.com/watch?v=UtSSMs6ObqY">Learn Ollama in 15 Minutes - Run LLM Models Locally for FREE</a><div></div></li><li data-topics="Speed|Documents|Mac Studio|MLX" data-source="YouTube">
+        <small>l8w8 · YouTube · 8,954 characters</small>
+        <a href="https://www.youtube.com/watch?v=vF-LUF6kPsE">512GB Mac Studio M5 Ultra: My 22-Setup Local AI Test Run</a><div><a href="https://www.youtube.com/watch?v=vF-LUF6kPsE&amp;t=293s">Speed 4:53</a> · <a href="https://www.youtube.com/watch?v=vF-LUF6kPsE&amp;t=94s">Documents 1:34</a> · <a href="https://www.youtube.com/watch?v=vF-LUF6kPsE&amp;t=0s">Mac Studio 0:00</a> · <a href="https://www.youtube.com/watch?v=vF-LUF6kPsE&amp;t=73s">MLX 1:13</a></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|MLX|Ollama" data-source="YouTube">
+        <small>Fits In Memory · YouTube · 9,690 characters</small>
+        <a href="https://www.youtube.com/watch?v=ILUqMI2BLUo">I Ran DeepSeek V4.1 Flash on a 128GB MacBook Pro</a><div><a href="https://www.youtube.com/watch?v=ILUqMI2BLUo&amp;t=18s">Speed 0:18</a> · <a href="https://www.youtube.com/watch?v=ILUqMI2BLUo&amp;t=143s">Documents 2:23</a> · <a href="https://www.youtube.com/watch?v=ILUqMI2BLUo&amp;t=367s">Agents 6:07</a> · <a href="https://www.youtube.com/watch?v=ILUqMI2BLUo&amp;t=51s">Mac Studio 0:51</a> · <a href="https://www.youtube.com/watch?v=ILUqMI2BLUo&amp;t=203s">MLX 3:23</a> · <a href="https://www.youtube.com/watch?v=ILUqMI2BLUo&amp;t=23s">Ollama 0:23</a></div></li><li data-topics="Speed|Documents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>The Stack · Firecrawl · 18,913 characters</small>
+        <a href="https://www.youtube.com/watch?v=GEO8nnkC5uY">What AI Models Actually Run On A 96GB Mac?</a><div>Speed · Documents · Mac Studio · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 11,906 characters</small>
+        <a href="https://www.youtube.com/watch?v=O3SEDRGacN0">7 Local LLM Engines Tested on Mac Studio M5 Ultra with Inking-2-Mini (348 tok/s!)</a><div>Speed · Agents · Mac Studio · Mac mini · MLX · Ollama</div></li><li data-topics="Speed|Agents|Mac Studio|Mac mini" data-source="Firecrawl">
+        <small>JSyntax · Firecrawl · 7,725 characters</small>
+        <a href="https://www.youtube.com/watch?v=kLNDGwaHohE">Local AI on a Mac Is a Waste of Money (M5 Pro vs a $20 Subscription)</a><div>Speed · Agents · Mac Studio · Mac mini</div></li><li data-topics="Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>WEBdoze · Firecrawl · 12,241 characters</small>
+        <a href="https://www.youtube.com/watch?v=RJrRsjs7w58">Is a 4B Local Model Actually Good at Coding? Qwen 3.5 Review</a><div>Agents · Mac Studio · Mac mini · MLX · Ollama</div></li><li data-topics="Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>RainyTech · Firecrawl · 12,111 characters</small>
+        <a href="https://www.youtube.com/watch?v=DuCGcvkTtfw">Apple MLX Tutorial: Fine-Tune an LLM on Your Mac (QLoRA)</a><div>Agents · Mac Studio · Mac mini · MLX · Ollama</div></li><li data-topics="Speed|Documents|Agents|Mac mini|Ollama" data-source="Firecrawl">
+        <small>Kai · Firecrawl · 14,891 characters</small>
+        <a href="https://www.youtube.com/watch?v=x_qmqqp6d7s">Why Your Mac Is Slow at Local AI (And It&#x27;s Not the Chip)</a><div>Speed · Documents · Agents · Mac mini · Ollama</div></li><li data-topics="Speed|Agents|RTX" data-source="Firecrawl">
+        <small>Laxmi Kant | KGP Talkie · Firecrawl · 10,784 characters</small>
+        <a href="https://www.youtube.com/watch?v=c9VPDM1TYcs">Qwen 3.8 27B on MacBook Pro M5 Max vs RTX 5090: 31 vs 134 Tokens/s</a><div>Speed · Agents · RTX</div></li><li data-topics="Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 12,140 characters</small>
+        <a href="https://www.youtube.com/watch?v=4KZQHoalPck">I Ran DeepSeek V4.1 Flash On My 256GB Mac Studio (It’s Insane)</a><div>Agents · Mac Studio · Mac mini · MLX · Ollama</div></li><li data-topics="Speed|Documents|Agents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>Elite Test Engineering · Firecrawl · 14,663 characters</small>
+        <a href="https://www.youtube.com/watch?v=pa14qC2immA">Deepseek **V4.0** Flash 0731 on M5 Ultra Mac Studio 256GB [medium optimization]</a><div>Speed · Documents · Agents · Mac Studio · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|Mac mini|MLX" data-source="Firecrawl">
+        <small>Measured Locally · Firecrawl · 6,378 characters</small>
+        <a href="https://www.youtube.com/watch?v=DtrI5Si67f8">DeepSeek V4.1 Flash on 4 DGX Sparks, and the M5 Ultra Wait</a><div>Speed · Agents · Mac Studio · Mac mini · MLX</div></li><li data-topics="Agents" data-source="Firecrawl">
+        <small>Tech-Practice · Firecrawl · 2,310 characters</small>
+        <a href="https://www.youtube.com/watch?v=9TyJ9s26ylc">DeepSeek V4 Flash Runs FULLY LOCAL on Apple Silicon — ds4.c Changes Everything</a><div>Agents</div></li><li data-topics="Speed|Meetings|Agents|Mac Studio" data-source="Firecrawl">
+        <small>James Layne · Firecrawl · 13,392 characters</small>
+        <a href="https://www.youtube.com/watch?v=d2aa6Hnn4y8">DeepSeek V4 Flash on a Mac Should Be IMPOSSIBLE (Full Setup)</a><div>Speed · Meetings · Agents · Mac Studio</div></li><li data-topics="Speed|MLX" data-source="Firecrawl">
+        <small>Tech-Practice · Firecrawl · 4,067 characters</small>
+        <a href="https://www.youtube.com/watch?v=a0GesZXLwfc">Deepseek-V4-Flash on a MacBook M5 Max — Does It Actually Work? (Mac Apple silicon)</a><div>Speed · MLX</div></li><li data-topics="Speed|Documents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>Elite Test Engineering · Firecrawl · 16,256 characters</small>
+        <a href="https://www.youtube.com/watch?v=GE10koyaAkA">[3/3] DeepSeek *V4.1* 552B *IQ20XXS* on M5 Ultra Mac Studio 256GB  ENGRAM  SSD vs DGX Spark Cluster</a><div>Speed · Documents · Mac Studio · MLX</div></li><li data-topics="Documents|Email|Agents" data-source="Firecrawl">
+        <small>Run It Local · Firecrawl · 3,802 characters</small>
+        <a href="https://www.youtube.com/watch?v=AfnCPlvkpyQ">Can You Run DeepSeek-V4.1-Flash at Home?</a><div>Documents · Email · Agents</div></li><li data-topics="Agents|Mac Studio|Mac mini|RTX" data-source="Firecrawl">
+        <small>USEFUL AI · Firecrawl · 5,650 characters</small>
+        <a href="https://www.youtube.com/watch?v=nqriDMohXio">Mac Studio M5 Ultra for AI: is it actually good? (what&#x27;s better, what&#x27;s worse)</a><div>Agents · Mac Studio · Mac mini · RTX</div></li><li data-topics="Agents" data-source="Firecrawl">
+        <small>Model Diff · Firecrawl · 7,962 characters</small>
+        <a href="https://www.youtube.com/watch?v=sKCP8bd9p4k">DeepSeek V4.1 Flash 1214: Big Jump, Still Behind</a><div>Agents</div></li><li data-topics="Speed|Documents|Email|Agents|Mac Studio|RTX|MLX" data-source="Firecrawl">
+        <small>Alex Ziskind · Firecrawl · 17,000 characters</small>
+        <a href="https://www.youtube.com/watch?v=wzPMdp9Qz6Q">Ditch 512 GB Monster…this M3 Ultra Just Redefined “Enough”</a><div>Speed · Documents · Email · Agents · Mac Studio · RTX · MLX</div></li><li data-topics="Speed|Mac Studio" data-source="Firecrawl">
+        <small>Dave2D · Firecrawl · 6,267 characters</small>
+        <a href="https://www.youtube.com/watch?v=J4qwuCXyAcU">M3 Ultra Mac Studio Review</a><div>Speed · Mac Studio</div></li><li data-topics="Speed|Documents|Mac Studio|RTX|MLX" data-source="Firecrawl">
+        <small>BusinessBreeze: run your business with AI tips · Firecrawl · 14,512 characters</small>
+        <a href="https://www.youtube.com/watch?v=cg3jWZCKKvY">Mac Studio M3 Ultra LLM real world performance report</a><div>Speed · Documents · Mac Studio · RTX · MLX</div></li><li data-topics="Mac Studio|Mac mini|MLX" data-source="Firecrawl">
+        <small>xCreate · Firecrawl · 7,755 characters</small>
+        <a href="https://www.youtube.com/watch?v=-3ewAcnuN30">M3 Ultra 512GB Mac Studio - AI Developer REVIEW | Coil Whine, MLX, WAN, Ollama, Llama.cpp</a><div>Mac Studio · Mac mini · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>xCreate · Firecrawl · 37,059 characters</small>
+        <a href="https://www.youtube.com/watch?v=AuYfT3fnlCo">Are Macs SLOW at LARGE Context Local AI? LM Studio vs Inferencer vs MLX Developer REVIEW</a><div>Speed · Agents · Mac Studio · MLX</div></li><li data-topics="Speed|Documents|Agents" data-source="Firecrawl">
+        <small>Protorikis · Firecrawl · 8,567 characters</small>
+        <a href="https://www.youtube.com/watch?v=svzwTUaqyCs">LM Studio vs llama.cpp - Now Just as Fast? (+20 - 30% Speed Boost)</a><div>Speed · Documents · Agents</div></li><li data-topics="Speed|Mac Studio|Mac mini" data-source="Firecrawl">
+        <small>Matt Talks Tech · Firecrawl · 9,211 characters</small>
+        <a href="https://www.youtube.com/watch?v=2Hgk46_E_1c">Mac Studio M3 Ultra Vs M2 Ultra - OMG! These Results are CRAZY!</a><div>Speed · Mac Studio · Mac mini</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>Ian Wootten · Firecrawl · 7,352 characters</small>
+        <a href="https://www.youtube.com/watch?v=JFYGZ_t0yVU">How Fast Will Your New Mac Run LLMs?</a><div>Speed</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>Codacus · Firecrawl · 6,627 characters</small>
+        <a href="https://www.youtube.com/watch?v=kpMLDIj6Ls8">One llama.cpp Update Made Local AI 65% Faster</a><div>Speed</div></li><li data-topics="Speed|Documents|Agents|Mac Studio" data-source="Firecrawl">
+        <small>The Stack · Firecrawl · 10,249 characters</small>
+        <a href="https://www.youtube.com/watch?v=TgZx35Bmm5M">Apple&#x27;s $5,499 Mac Destroys Cloud AI</a><div>Speed · Documents · Agents · Mac Studio</div></li><li data-topics="Speed|Agents|MLX" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 16,185 characters</small>
+        <a href="https://www.youtube.com/watch?v=FUxFmqIrEng">Qwen3.6 on M5 Max is INSANE 🔥 | Agentic Coding + Playwright MCP Tool Calling</a><div>Speed · Agents · MLX</div></li><li data-topics="Speed|Agents|MLX" data-source="Firecrawl">
+        <small>Tech-Practice · Firecrawl · 6,166 characters</small>
+        <a href="https://www.youtube.com/watch?v=pZMZ9_39308">Run Qwen3.6-27B on Mac with oMLX: Fast Setup + Benchmarks — Full Guide + Benchmarks</a><div>Speed · Agents · MLX</div></li><li data-topics="Speed|Agents|RTX|MLX" data-source="Firecrawl">
+        <small>Tech-Practice · Firecrawl · 5,616 characters</small>
+        <a href="https://www.youtube.com/watch?v=QYSmQx55e44">RTX 3090 vs 4090 vs 5090 vs Mac M5 Max: Qwen3.6-27B Local AI Benchmark using llama.cpp(MLX for Mac)</a><div>Speed · Agents · RTX · MLX</div></li><li data-topics="Speed|Documents|Invoices &amp; OCR|Email|Meetings|Agents|Mac Studio|Mac mini|RTX|MLX" data-source="Firecrawl">
+        <small>Mubbasher Mukhtar · Firecrawl · 100,033 characters</small>
+        <a href="https://www.youtube.com/watch?v=N87B_sxMsGU">Mac Studio &amp; LLMs: 30+ Models (DeepSeek, Gemma, Llama 4, Phi4, Qwen3 235B) - Performance Test!</a><div>Speed · Documents · Invoices &amp; OCR · Email · Meetings · Agents · Mac Studio · Mac mini · RTX · MLX</div></li><li data-topics="Speed|Documents|Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 26,369 characters</small>
+        <a href="https://www.youtube.com/watch?v=D6cvVAo6SO0">16GB Mac Mini M4 Runs Local LLMs + Pi Coding Agent FAST</a><div>Speed · Documents · Agents · Mac Studio · Mac mini · MLX · Ollama</div></li><li data-topics="Speed|Documents|Mac Studio" data-source="Firecrawl">
+        <small>Alex Ziskind · Firecrawl · 16,605 characters</small>
+        <a href="https://www.youtube.com/watch?v=qmAbco38pXA">Your Local LLM Is 3x Slower Than It Should Be</a><div>Speed · Documents · Mac Studio</div></li><li data-topics="Speed|Agents|Mac Studio|Mac mini|RTX|MLX|Ollama" data-source="Firecrawl">
+        <small>WEBdoze · Firecrawl · 11,648 characters</small>
+        <a href="https://www.youtube.com/watch?v=HjA7_QUGQls">M4 Pro Mac Mini 24GB RAM vs Local LLMs: Can It Handle It?</a><div>Speed · Agents · Mac Studio · Mac mini · RTX · MLX · Ollama</div></li><li data-topics="Speed|Mac mini" data-source="Firecrawl">
+        <small>BlueSpork · Firecrawl · 1,797 characters</small>
+        <a href="https://www.youtube.com/watch?v=_XgDngY_Qy8">What Local LLMs Can You Run on the $599 M4 Mac Mini?</a><div>Speed · Mac mini</div></li><li data-topics="Speed|Documents|Invoices &amp; OCR|Email|Agents|Mac mini" data-source="Firecrawl">
+        <small>Bart Slodyczka · Firecrawl · 16,990 characters</small>
+        <a href="https://www.youtube.com/watch?v=PDxKrp-dTDA">Gemma 4 12B on a 16GB Mac Mini Is Surprisingly Capable</a><div>Speed · Documents · Invoices &amp; OCR · Email · Agents · Mac mini</div></li><li data-topics="Speed|Mac Studio|Mac mini|RTX" data-source="Firecrawl">
+        <small>Alex Ziskind · Firecrawl · 16,204 characters</small>
+        <a href="https://www.youtube.com/watch?v=0EInsMyH87Q">Local LLM Challenge | Speed vs Efficiency</a><div>Speed · Mac Studio · Mac mini · RTX</div></li><li data-topics="Speed|Mac mini" data-source="Firecrawl">
+        <small>Tech-Practice · Firecrawl · 4,214 characters</small>
+        <a href="https://www.youtube.com/watch?v=ayI5FVuEdu8">Mac Mini M4 takes on M3 Pro, AMD 6700XT, and 3080Ti! LLM Ollama generating side by side</a><div>Speed · Mac mini</div></li><li data-topics="Speed|Agents|MLX" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 15,681 characters</small>
+        <a href="https://www.youtube.com/watch?v=M00NPdcJQ9s">Qwen3.6-35B-A3B Hits 220 TPS on M5 Max — 91% Faster!</a><div>Speed · Agents · MLX</div></li><li data-topics="Speed|Documents|Agents|MLX|Ollama" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 12,434 characters</small>
+        <a href="https://www.youtube.com/watch?v=PR-AMSiZKOM">Ollama powered by MLX on M5 Max: 128GB RAM for INSANE Local LLMs! 🤯</a><div>Speed · Documents · Agents · MLX · Ollama</div></li><li data-topics="MLX" data-source="Firecrawl">
+        <small>Samuel Gregory · Firecrawl · 7,770 characters</small>
+        <a href="https://www.youtube.com/watch?v=dWz9XgRK_uQ">Can We Finally Code on M5 MacBook Pro with Local AI?</a><div>MLX</div></li><li data-topics="Speed|Agents|Mac mini" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 12,104 characters</small>
+        <a href="https://www.youtube.com/watch?v=DWqHGeNExgA">New Strata App: Qwen3.8-Flash-Next Q5 at 1M Context on M5 Max + Q2 on M6 Mac mini</a><div>Speed · Agents · Mac mini</div></li><li data-topics="Speed|Mac Studio" data-source="Firecrawl">
+        <small>UNWIRE.HK · Firecrawl · 2,860 characters</small>
+        <a href="https://www.youtube.com/watch?v=Qjhgtic3kiY">Apple M5 Max MacBook Pro 行 AI 本地 LLM 評測 | 最強 OpenClaw (龍蝦) 免費 AI 大腦筆電 | Apple 最強流動 AI 平台 |</a><div>Speed · Mac Studio</div></li><li data-topics="Speed|Agents|MLX" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 8,134 characters</small>
+        <a href="https://www.youtube.com/watch?v=GGBJZ6MPMj4">Qwen3.8-Flash-Next Just Got MUCH Faster on M5 Max — 70 TPS with oMLX</a><div>Speed · Agents · MLX</div></li><li data-topics="Speed|Documents|Agents|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>RainyTech · Firecrawl · 10,983 characters</small>
+        <a href="https://www.youtube.com/watch?v=c7ehlyoQrXY">Ollama Tutorial for Beginners: Run AI Locally on Mac (Free)</a><div>Speed · Documents · Agents · Mac mini · MLX · Ollama</div></li><li data-topics="Speed|Mac mini" data-source="Firecrawl">
+        <small>Tech-Practice · Firecrawl · 4,308 characters</small>
+        <a href="https://www.youtube.com/watch?v=3UMAALr6TG4">Intel Macbook vs Apple Silicon (M1, M3 Pro, M4) running LLM Ollama</a><div>Speed · Mac mini</div></li><li data-topics="Speed|Documents|Email|Agents|MLX" data-source="Firecrawl">
+        <small>Alex Ziskind · Firecrawl · 17,694 characters</small>
+        <a href="https://www.youtube.com/watch?v=bpIjlMJJ0I0">The budget MacBook so stubborn it survived a 44k-token test</a><div>Speed · Documents · Email · Agents · MLX</div></li><li data-topics="Speed|Agents|MLX" data-source="Firecrawl">
+        <small>IndyDevDan · Firecrawl · 36,048 characters</small>
+        <a href="https://www.youtube.com/watch?v=OwUm-4I22QI">M4 MAX MacBook Pro BENCHMARKED: Deepseek v3 vs Qwen, Phi-4 and Llama on Ollama</a><div>Speed · Agents · MLX</div></li><li data-topics="Speed|Documents|RTX" data-source="Firecrawl">
+        <small>Mukul Tripathi · Firecrawl · 11,209 characters</small>
+        <a href="https://www.youtube.com/watch?v=aBXN6_Aux2Y">Qwen3.8 27B on NVIDIA DGX Spark - Surprisingly Fast with SGLang!</a><div>Speed · Documents · RTX</div></li><li data-topics="Speed|Mac Studio|Mac mini|RTX" data-source="Firecrawl">
+        <small>Nyedis · Firecrawl · 17,182 characters</small>
+        <a href="https://www.youtube.com/watch?v=crCTWT8645Q">Nvidia DGX Spark: The &quot;Tiny&quot; AI Beast That’s Too Slow for Real Work?</a><div>Speed · Mac Studio · Mac mini · RTX</div></li><li data-topics="Speed|Email" data-source="Firecrawl">
+        <small>Bijan Bowen · Firecrawl · 32,004 characters</small>
+        <a href="https://www.youtube.com/watch?v=6VTt17Evzqo">Qwen3.5 122B LOCAL Test – The Perfect Unified Memory Model?</a><div>Speed · Email</div></li><li data-topics="Speed|RTX|Ollama" data-source="Firecrawl">
+        <small>Fahd Mirza · Firecrawl · 9,164 characters</small>
+        <a href="https://www.youtube.com/watch?v=DBIqgLWbS_E">Qwen3.6 27B Gets 20% Faster with MTP and llama.cpp Locally</a><div>Speed · RTX · Ollama</div></li><li data-topics="Mac Studio|Mac mini|RTX" data-source="Firecrawl">
+        <small>Ai Flux · Firecrawl · 11,177 characters</small>
+        <a href="https://www.youtube.com/watch?v=WZ0GCg2SWXs">Qwen 3.6 27b Breakthrough Running Local AI on nVidia DGX Spark?</a><div>Mac Studio · Mac mini · RTX</div></li><li data-topics="Speed|Documents|Agents" data-source="Firecrawl">
+        <small>Project Gepetto | AI Research &amp; Engineering · Firecrawl · 24,646 characters</small>
+        <a href="https://www.youtube.com/watch?v=jTE2AeR9DCw">Qwen3.8-27B on NVIDIA DGX Spark: 4 Builds Tested — Why Benchmarks Aren&#x27;t Enough</a><div>Speed · Documents · Agents</div></li><li data-topics="Speed|Documents|Agents|RTX" data-source="Firecrawl">
+        <small>BizFlowAI · Firecrawl · 4,783 characters</small>
+        <a href="https://www.youtube.com/watch?v=seaP9jIdKK4">How Much Context Fits on a 12GB RTX 3060? (Spark X2.5 4B vs Qwen 3.5 9B, Part 3)</a><div>Speed · Documents · Agents · RTX</div></li><li data-topics="Speed|Ollama" data-source="Firecrawl">
+        <small>AIBuddy · Firecrawl · 2,498 characters</small>
+        <a href="https://www.youtube.com/watch?v=hY_7rN9a5vI">I Run a 30B Coding AI on My Desk: qwen3-coder on an NVIDIA DGX Spark (Real Numbers)</a><div>Speed · Ollama</div></li><li data-topics="Speed|Agents|RTX|Ollama" data-source="Firecrawl">
+        <small>Digital Spaceport · Firecrawl · 14,859 characters</small>
+        <a href="https://www.youtube.com/watch?v=-rRspy_-FxU">INTEL ARC B70 32GB LOCAL AI GPU</a><div>Speed · Agents · RTX · Ollama</div></li><li data-topics="Speed|Agents|RTX" data-source="Firecrawl">
+        <small>Tech-Practice · Firecrawl · 6,055 characters</small>
+        <a href="https://www.youtube.com/watch?v=agDPSAO8gZQ">RTX 3090 vs 5090: Qwen3.8-27B Local AI Benchmark using llama.cpp</a><div>Speed · Agents · RTX</div></li><li data-topics="Speed|Agents|RTX" data-source="Firecrawl">
+        <small>Square Pc · Firecrawl · 9,848 characters</small>
+        <a href="https://www.youtube.com/watch?v=7WR1Ht00-Zs">Qwen3.8 27B Is INSANE — 108 Tok/s on One RTX 5090</a><div>Speed · Agents · RTX</div></li><li data-topics="Speed|Agents|RTX|MLX" data-source="Firecrawl">
+        <small>Sam Witteveen · Firecrawl · 17,289 characters</small>
+        <a href="https://www.youtube.com/watch?v=PTuGGdDuyPI">Qwen3.8-27B &amp; How to Serve it Fast</a><div>Speed · Agents · RTX · MLX</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>Automation Avenue · Firecrawl · 9,181 characters</small>
+        <a href="https://www.youtube.com/watch?v=jCndyiTpwI8">I Tested Qwen 3.8 on a $35,000 GPU (NVIDIA H200 vs 5090 &amp; 4090!)</a><div>Speed · RTX</div></li><li data-topics="Speed|RTX|Ollama" data-source="Firecrawl">
+        <small>Laxmi Kant | KGP Talkie · Firecrawl · 13,802 characters</small>
+        <a href="https://www.youtube.com/watch?v=XtcoCRu1V2s">Qwen 3.8 27B vs Nemotron 3.5 vs Muse Glimmer on RTX 5090: Full Benchmark</a><div>Speed · RTX · Ollama</div></li><li data-topics="Speed|Email|Meetings" data-source="Firecrawl">
+        <small>Bijan Bowen · Firecrawl · 38,202 characters</small>
+        <a href="https://www.youtube.com/watch?v=fWBnJ_5U6A4">Qwen3.5 27B vs 35B – Full LOCAL Head-To-Head Comparison!</a><div>Speed · Email · Meetings</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>NetworkCoder · Firecrawl · 16,737 characters</small>
+        <a href="https://www.youtube.com/watch?v=xrrcGcsblq0">220 Tokens/Sec Locally? Qwen 3.8 27B + NInfer Tested</a><div>Speed · RTX</div></li><li data-topics="Speed|Documents|Invoices &amp; OCR|Agents|RTX" data-source="Firecrawl">
+        <small>Cloud Codes · Firecrawl · 8,623 characters</small>
+        <a href="https://www.youtube.com/watch?v=Nu0TsGmreRk">1,000 Tokens/Sec on One RTX 3090 (Here&#x27;s the Config)</a><div>Speed · Documents · Invoices &amp; OCR · Agents · RTX</div></li><li data-topics="Speed|Agents|Mac mini|RTX|Ollama" data-source="Firecrawl">
+        <small>NetworkCoder · Firecrawl · 8,675 characters</small>
+        <a href="https://www.youtube.com/watch?v=3oJcAt-Wcg4">Qwen4 Just Got 3x Faster – Frontier Speed on RTX 3090?</a><div>Speed · Agents · Mac mini · RTX · Ollama</div></li><li data-topics="Speed|Agents|RTX|Ollama" data-source="Firecrawl">
+        <small>CloudAICode · Firecrawl · 14,984 characters</small>
+        <a href="https://www.youtube.com/watch?v=ft0N_yhnwJ0">A 22GB AI Model on a $60 GPU</a><div>Speed · Agents · RTX · Ollama</div></li><li data-topics="Speed|Documents|Agents|Mac mini|RTX" data-source="Firecrawl">
+        <small>Cognix · Firecrawl · 23,645 characters</small>
+        <a href="https://www.youtube.com/watch?v=hlvFaBwgR6c">¡6 GPU BARATAS que AHORA ejecutan Qwen 4 35B con 400K de contexto!</a><div>Speed · Documents · Agents · Mac mini · RTX</div></li><li data-topics="Speed|Documents|RTX" data-source="Firecrawl">
+        <small>NetworkCoder · Firecrawl · 12,682 characters</small>
+        <a href="https://www.youtube.com/watch?v=wLD8zSJ9IdM">Why Is the RTX 3090 Still So Good?</a><div>Speed · Documents · RTX</div></li><li data-topics="" data-source="Firecrawl">
+        <small>Runs Locally · Firecrawl · 3,207 characters</small>
+        <a href="https://www.youtube.com/watch?v=A4qxG35zrLw">Fastest Local LLM on a $600 3090: Qwen3.8-27B vs gpt-oss-20b vs Llama vs Nemotron</a><div></div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>Digital Spaceport · Firecrawl · 7,202 characters</small>
+        <a href="https://www.youtube.com/watch?v=xzwb94eJ-EE">3090 vs 4090 Local AI Server LLM Inference Speed Comparison on Ollama</a><div>Speed · RTX</div></li><li data-topics="Speed|Documents|RTX" data-source="Firecrawl">
+        <small>Digital Spaceport · Firecrawl · 12,980 characters</small>
+        <a href="https://www.youtube.com/watch?v=enteShaxtdU">TULU 3 70B LLM Model Testing on Quad 3090 Local Ai Server</a><div>Speed · Documents · RTX</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>Lev Selector · Firecrawl · 2,602 characters</small>
+        <a href="https://www.youtube.com/watch?v=sjrtj05NJMc">Llama3 speed test on Dual Nvidia 3090</a><div>Speed · RTX</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>BlueSpork · Firecrawl · 2,362 characters</small>
+        <a href="https://www.youtube.com/watch?v=VGyKwi9Rfhk">RTX 3060 vs RTX 3090: LLM Performance on 7B, 14B, 32B, 70B Models</a><div>Speed · RTX</div></li><li data-topics="Speed|Documents|RTX" data-source="Firecrawl">
+        <small>The Stack · Firecrawl · 17,703 characters</small>
+        <a href="https://www.youtube.com/watch?v=CQxTPgxa3YU">Can One RTX 3090 End Your Monthly AI Bill?</a><div>Speed · Documents · RTX</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>The Stack · Firecrawl · 11,377 characters</small>
+        <a href="https://www.youtube.com/watch?v=8n8JyQWaNWE">Is A $2,000 5090 Worth It Over A 3090 For Local AI?</a><div>Speed · RTX</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>GPU Battle · Firecrawl · 1,895 characters</small>
+        <a href="https://www.youtube.com/watch?v=EE92aAdhomk">RTX 3090 Ti for AI (11% Faster Than a 3090 on 32B, and Not Worth a Premium)</a><div>Speed · RTX</div></li><li data-topics="Speed|Documents|Mac Studio|RTX" data-source="Firecrawl">
+        <small>Lon.TV · Firecrawl · 14,951 characters</small>
+        <a href="https://www.youtube.com/watch?v=5YeSOmk_U6k">GMKTec EVO-X3 Review: AMD&#x27;s Strix Halo Surprised Me – Local AI Without a Graphics Card!</a><div>Speed · Documents · Mac Studio · RTX</div></li><li data-topics="Speed|Agents|Mac mini|RTX|Ollama" data-source="Firecrawl">
+        <small>SimplyExplain · Firecrawl · 12,164 characters</small>
+        <a href="https://www.youtube.com/watch?v=eQC0khh8kuc">Qwen 4 Just Got Up to 3.6x Faster on Your 12GB GPU</a><div>Speed · Agents · Mac mini · RTX · Ollama</div></li><li data-topics="Speed|Agents|RTX" data-source="Firecrawl">
+        <small>Digital Spaceport · Firecrawl · 9,121 characters</small>
+        <a href="https://www.youtube.com/watch?v=x7s6Mf4xF9A">Running Qwen 3.8 Flash Next on a $1000 Local AI Build with Strata</a><div>Speed · Agents · RTX</div></li><li data-topics="Speed|Agents|RTX" data-source="Firecrawl">
+        <small>BizFlowAI · Firecrawl · 2,673 characters</small>
+        <a href="https://www.youtube.com/watch?v=Hy_Fm7HB474">Qwen 3.5 9B on RTX 3060 12GB - Full Local Setup Tutorial</a><div>Speed · Agents · RTX</div></li><li data-topics="Speed|Documents|Agents|RTX" data-source="Firecrawl">
+        <small>Kai · Firecrawl · 27,878 characters</small>
+        <a href="https://www.youtube.com/watch?v=CSRrqRC9QJA">10 GPUs You Should Get for Local AI Before Qwen 4&#x27;s Release!</a><div>Speed · Documents · Agents · RTX</div></li><li data-topics="Speed|Documents|Agents|RTX" data-source="Firecrawl">
+        <small>Codacus · Firecrawl · 14,294 characters</small>
+        <a href="https://www.youtube.com/watch?v=NIxCj-3fFNk">I Ran a 118B Model on My Old 3060. Here’s What Happened.</a><div>Speed · Documents · Agents · RTX</div></li><li data-topics="Speed|Agents" data-source="Firecrawl">
+        <small>Codacus · Firecrawl · 17,481 characters</small>
+        <a href="https://www.youtube.com/watch?v=6WLBmP-tZ0Q">This Engine Makes 177B Qwen 3.8 Flash Extremely Fast with 12GB GPU | Strata</a><div>Speed · Agents</div></li><li data-topics="Speed|Documents|RTX" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 11,616 characters</small>
+        <a href="https://www.youtube.com/watch?v=zadj6VUjmzM">255 Tokens/Sec on Qwen 4 35B: RTX 3090 vs 3060 Tested!</a><div>Speed · Documents · RTX</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>The Logic Room · Firecrawl · 4,277 characters</small>
+        <a href="https://www.youtube.com/watch?v=6Q-buBuWirQ">Qwen 27B on an RTX 3060 12GB — The Honest Result</a><div>Speed · RTX</div></li><li data-topics="Speed|Documents|Email|Meetings|Agents|Mac Studio|Mac mini|RTX|MLX" data-source="Firecrawl">
+        <small>Alex Ziskind · Firecrawl · 21,870 characters</small>
+        <a href="https://www.youtube.com/watch?v=ZmY35-ifJuo">Near silent LLM Monster... NVIDIA, take notes</a><div>Speed · Documents · Email · Meetings · Agents · Mac Studio · Mac mini · RTX · MLX</div></li><li data-topics="Speed|Meetings" data-source="Firecrawl">
+        <small>ChameleonAi · Firecrawl · 16,602 characters</small>
+        <a href="https://www.youtube.com/watch?v=0bei8bH5PVA">What can you do with 112GB VRAM? Testing the Ryzen AI Max+ 395</a><div>Speed · Meetings</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 3,985 characters</small>
+        <a href="https://www.youtube.com/watch?v=ipmKFcwuKks">Testing 70GB LLM on Ryzen AI Max+ Pro 395 – Vulkan vs CPU (HP G1A)</a><div>Speed</div></li><li data-topics="Speed|Ollama" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 22,218 characters</small>
+        <a href="https://www.youtube.com/watch?v=_cSsNsq6Mto">Ryzen AI Max+ Pro 395 Unified Memory? Testing  LLM  Ollama + LM Studio</a><div>Speed · Ollama</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 7,346 characters</small>
+        <a href="https://www.youtube.com/watch?v=-HJ-VipsuSk">AMD Ryzen AI Max+ 395 | Local LLM Benchmark on HP ZBook Ultra G1a</a><div>Speed</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>Bijan Bowen · Firecrawl · 18,319 characters</small>
+        <a href="https://www.youtube.com/watch?v=prIUKAbHlj8">AMD Strix Halo/Ryzen AI Max+ 395 for AI – An Honest Review</a><div>Speed</div></li><li data-topics="Speed|Documents|Agents" data-source="Firecrawl">
+        <small>AutMa8 · Firecrawl · 6,611 characters</small>
+        <a href="https://www.youtube.com/watch?v=3mdaeI8I-lY">Ryzen AI Max+ 395 Local LLM: 49.6 Tokens/s, or 12.9. Why?</a><div>Speed · Documents · Agents</div></li><li data-topics="Speed|Mac Studio" data-source="Firecrawl">
+        <small>Jason Shen · Firecrawl · 4,817 characters</small>
+        <a href="https://www.youtube.com/watch?v=7LYo_Rf8NLE">Llama.cpp &amp; Ollama Benchmark on Strix Halo (AMD AI Max 395+)</a><div>Speed · Mac Studio</div></li><li data-topics="Documents" data-source="Firecrawl">
+        <small>Easy Buy · Firecrawl · 6,341 characters</small>
+        <a href="https://www.youtube.com/watch?v=qR9hjpqnHsc">Ryzen AI MAX+ 395 AI Workstation Review | 128GB Unified Memory Mini PC</a><div>Documents</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 10,676 characters</small>
+        <a href="https://www.youtube.com/watch?v=S264zdYB-rw">Linux vs Windows on Ryzen AI Max+ 395 – Which Is Faster for LLMs?</a><div>Speed</div></li><li data-topics="Speed|Mac Studio|RTX" data-source="Firecrawl">
+        <small>Tech Notice · Firecrawl · 22,674 characters</small>
+        <a href="https://www.youtube.com/watch?v=UDHRo5Kqoxk">The BEST Mini PC EVER MADE... AMD Ryzen AI 395+ MAX BENCHMARKED</a><div>Speed · Mac Studio · RTX</div></li><li data-topics="Speed|Documents|Agents" data-source="Firecrawl">
+        <small>Framework · Firecrawl · 30,551 characters</small>
+        <a href="https://www.youtube.com/watch?v=mmntN7zIekU">Local AI on the Framework Desktop: Best Models for 32GB, 64GB, and 128GB</a><div>Speed · Documents · Agents</div></li><li data-topics="" data-source="Firecrawl">
+        <small>AMD Developer Central · Firecrawl · 2,220 characters</small>
+        <a href="https://www.youtube.com/watch?v=SC5Xo4EAvZI">Run GPT-OSS-120B Locally with Lemonade on AMD ROCm™ Software</a><div></div></li><li data-topics="" data-source="Firecrawl">
+        <small>Hake Hardware · Firecrawl · 7,955 characters</small>
+        <a href="https://www.youtube.com/watch?v=bnLl1V7VXlU">Ollamometer Benchmarks with Strix Halo + Deepseek and GPT-OSS</a><div></div></li><li data-topics="Mac mini" data-source="Firecrawl">
+        <small>Dad&#x27;s AI Lab · Firecrawl · 8,175 characters</small>
+        <a href="https://www.youtube.com/watch?v=ZoJxWRbdEeE">Every Day AI with the AMD 395+ Strix Halo and Local LLM</a><div>Mac mini</div></li><li data-topics="Spreadsheets" data-source="Firecrawl">
+        <small>Discover AI · Firecrawl · 7,227 characters</small>
+        <a href="https://www.youtube.com/watch?v=NP882Zur1Dk">OPENAI GPT 120B on AMD (TEST)</a><div>Spreadsheets</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>The Stack · Firecrawl · 11,827 characters</small>
+        <a href="https://www.youtube.com/watch?v=m5oN-5qWAug">Bigger AI Models Are Faster On AMD&#x27;s AI PC</a><div>Speed</div></li><li data-topics="" data-source="Firecrawl">
+        <small>Jim&#x27;s Garage · Firecrawl · 22,289 characters</small>
+        <a href="https://www.youtube.com/watch?v=IuW5w4du3EA">Containerised LLMs Make Testing Simple &amp; Reliable - Strix Halo Toolboxes</a><div></div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>Country Boy Computers · Firecrawl · 10,472 characters</small>
+        <a href="https://www.youtube.com/watch?v=hI5VXB5jWEc">Qwen3-235b on quad gpu (dual Mi50 + dual 7900 xtx) Comparing performance to AI Max+ 395 strix halo</a><div>Speed</div></li><li data-topics="" data-source="Firecrawl">
+        <small>Donato Capitella · Firecrawl · 10,982 characters</small>
+        <a href="https://www.youtube.com/watch?v=wAIzlGwEAO0">Running vLLM on Strix Halo (AMD Ryzen AI MAX) + ROCm Performance Updates</a><div></div></li><li data-topics="Email|Agents" data-source="Firecrawl">
+        <small>Rob Braxman Tech Deep Dive · Firecrawl · 13,514 characters</small>
+        <a href="https://www.youtube.com/watch?v=ak98uM3LRHQ">Local AI: Why Am I Still Using Gpt-Oss:120b? It&#x27;s So Old!</a><div>Email · Agents</div></li><li data-topics="Speed|Documents|Invoices &amp; OCR|Agents|RTX" data-source="Firecrawl">
+        <small>Level1Techs · Firecrawl · 32,131 characters</small>
+        <a href="https://www.youtube.com/watch?v=Gz62bniDkpg">Is STRIX Better than SPARK? Now Launching w/new Software: AMD&#x27;s Ryzen AI Halo Developer Workstation</a><div>Speed · Documents · Invoices &amp; OCR · Agents · RTX</div></li><li data-topics="Meetings|Mac Studio|Mac mini|Ollama" data-source="Firecrawl">
+        <small>Mark Ellis Reviews · Firecrawl · 16,097 characters</small>
+        <a href="https://www.youtube.com/watch?v=tAIWgTzUU_k">M5 Ultra Mac Studio Review: Goodbye Claude?</a><div>Meetings · Mac Studio · Mac mini · Ollama</div></li><li data-topics="Speed|Email|Agents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>AI Master · Firecrawl · 17,996 characters</small>
+        <a href="https://www.youtube.com/watch?v=9ZqZMUDCuXY">Apple Just Killed AI Subscriptions Forever (Mac Studio M5 Ultra)</a><div>Speed · Email · Agents · Mac Studio · MLX</div></li><li data-topics="Speed|Agents|Mac Studio" data-source="Firecrawl">
+        <small>Bruno Vega · Firecrawl · 17,326 characters</small>
+        <a href="https://www.youtube.com/watch?v=FaucG2b2OKk">Mac Studio vs Claude Max: I Did the Math</a><div>Speed · Agents · Mac Studio</div></li><li data-topics="Speed|Agents|Mac Studio|RTX" data-source="Firecrawl">
+        <small>Devsplainers · Firecrawl · 7,391 characters</small>
+        <a href="https://www.youtube.com/watch?v=TdnshBitkzo">Don&#x27;t Buy a Mac Studio M5 Ultra For Local AI (Do This)</a><div>Speed · Agents · Mac Studio · RTX</div></li><li data-topics="Mac Studio|Mac mini|MLX" data-source="Firecrawl">
+        <small>Bobby Tonelli · Firecrawl · 9,948 characters</small>
+        <a href="https://www.youtube.com/watch?v=cyUDevB5PxA">M5 Ultra Mac Studio: Overkill… Until It Isn’t</a><div>Mac Studio · Mac mini · MLX</div></li><li data-topics="Speed|Mac Studio|Mac mini|RTX|MLX" data-source="Firecrawl">
+        <small>Alex Grankin · Firecrawl · 17,091 characters</small>
+        <a href="https://www.youtube.com/watch?v=UyEbXIQZvnY">M5 Ultra Is Out — Let&#x27;s See How Good It Is for Local AI</a><div>Speed · Mac Studio · Mac mini · RTX · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|RTX|MLX" data-source="Firecrawl">
+        <small>Bruno Vega · Firecrawl · 13,359 characters</small>
+        <a href="https://www.youtube.com/watch?v=6t4FuQUTgo0">Is Mac Studio M5 Ultra for AI, worth it..?</a><div>Speed · Agents · Mac Studio · RTX · MLX</div></li><li data-topics="Speed|Agents|RTX" data-source="Firecrawl">
+        <small>Caleb Writes Code · Firecrawl · 12,046 characters</small>
+        <a href="https://www.youtube.com/watch?v=qkvfKK3NP8A">Qwen4-35B explained in 12min..</a><div>Speed · Agents · RTX</div></li><li data-topics="Speed|Documents|Spreadsheets|Agents|RTX" data-source="Firecrawl">
+        <small>Zero to MVP · Firecrawl · 7,051 characters</small>
+        <a href="https://www.youtube.com/watch?v=rU2eWaDfRHQ">Qwen 4 vs Qwen 3.8, Bonsai 2.5 &amp; Inkling 2 Mini: Local Coding Test</a><div>Speed · Documents · Spreadsheets · Agents · RTX</div></li><li data-topics="Invoices &amp; OCR|Meetings|Agents" data-source="Firecrawl">
+        <small>Bijan Bowen · Firecrawl · 38,187 characters</small>
+        <a href="https://www.youtube.com/watch?v=9jSWQ9V5RUU">Qwen4 35B Is INSANE – Is THIS the BEST Local AI Model?</a><div>Invoices &amp; OCR · Meetings · Agents</div></li><li data-topics="Speed|Documents|Email" data-source="Firecrawl">
+        <small>Eli the Computer Guy · Firecrawl · 11,309 characters</small>
+        <a href="https://www.youtube.com/watch?v=qiiJj4W9NgE">M5 MacBook Pro Review - GPT-OSS:120b at 79 Tokens per Second</a><div>Speed · Documents · Email</div></li><li data-topics="Speed|Invoices &amp; OCR|Email|Agents|Mac Studio|Mac mini|RTX|MLX" data-source="Firecrawl">
+        <small>AI Master · Firecrawl · 15,413 characters</small>
+        <a href="https://www.youtube.com/watch?v=XVwMi_UOfsQ">Apple Just Killed AI Subscriptions Forever (Mac Mini M5)</a><div>Speed · Invoices &amp; OCR · Email · Agents · Mac Studio · Mac mini · RTX · MLX</div></li><li data-topics="Speed|Documents|Invoices &amp; OCR|Agents|Mac Studio|Mac mini|MLX" data-source="Firecrawl">
+        <small>Kai · Firecrawl · 18,574 characters</small>
+        <a href="https://www.youtube.com/watch?v=3R7yba577uA">Can a Mac Mini Replace your $200 AI Subscription?</a><div>Speed · Documents · Invoices &amp; OCR · Agents · Mac Studio · Mac mini · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|RTX|MLX" data-source="Firecrawl">
+        <small>xCreate · Firecrawl · 22,110 characters</small>
+        <a href="https://www.youtube.com/watch?v=MzeRCbnOg9Q">Let&#x27;s Run NVIDIA&#x27;s Latest Local AI on Apple Mac | Nemotron 3 Super Review</a><div>Speed · Agents · Mac Studio · RTX · MLX</div></li><li data-topics="Speed|Meetings|RTX|MLX" data-source="Firecrawl">
+        <small>Blendlogic Tech · Firecrawl · 6,162 characters</small>
+        <a href="https://www.youtube.com/watch?v=q9MamV9686c">AI Performance test on Mac - M4 Pro vs M1 Max - LM Studio + OpenAI Whisper Tests  - 4K</a><div>Speed · Meetings · RTX · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|RTX|MLX" data-source="Firecrawl">
+        <small>Software Sushi - David · Firecrawl · 5,506 characters</small>
+        <a href="https://www.youtube.com/watch?v=-YLXp8iBbZI">The Best Coding Model for a Mac Studio M5 Ultra 512 GB (Benchmarks + Setup)</a><div>Speed · Agents · Mac Studio · RTX · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|Mac mini|RTX" data-source="Firecrawl">
+        <small>Manolo Remiddi · Firecrawl · 9,293 characters</small>
+        <a href="https://www.youtube.com/watch?v=OIVZC4edQ48">Apple Just Made the Best Local AI Machine. Do Not Buy It Yet.</a><div>Speed · Agents · Mac Studio · Mac mini · RTX</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>Andrej Baranovskij · Firecrawl · 6,659 characters</small>
+        <a href="https://www.youtube.com/watch?v=bm6-2u3E59M">Instructor and Ollama for Invoice Data Extraction in Sparrow [LLM, JSON]</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Andrej Baranovskij · Firecrawl · 4,763 characters</small>
+        <a href="https://www.youtube.com/watch?v=kGtNmkAFYTg">Qwen2-VL-7B for Data Extraction and Structured JSON Output</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Speed|Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Venelin Valkov · Firecrawl · 16,812 characters</small>
+        <a href="https://www.youtube.com/watch?v=kGQOxKRNJx4">Local Qwen 2.5 (14B) Test using Ollama - Summarization, Structured Text Extraction, Data Labelling</a><div>Speed · Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|RTX" data-source="Firecrawl">
+        <small>NeuralNine · Firecrawl · 30,710 characters</small>
+        <a href="https://www.youtube.com/watch?v=W_xh6qNSfAQ">Fine-Tuning Local LLMs with Unsloth &amp; Ollama</a><div>Documents · RTX</div></li><li data-topics="Documents|Email|Agents|Ollama" data-source="Firecrawl">
+        <small>abm abm · Firecrawl · 14,349 characters</small>
+        <a href="https://www.youtube.com/watch?v=SYfcMLkJUmE">Local Agentic AI Workflow - LangGraph, Ollama, &amp; Qwen(100% Local &amp; Free) - Score card image to JSON</a><div>Documents · Email · Agents · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Ollama" data-source="Firecrawl">
+        <small>BI Insights Inc · Firecrawl · 2,457 characters</small>
+        <a href="https://www.youtube.com/watch?v=Huy-Gn4RtGQ">Build optical character recognition (OCR) using LLM | Ollama | Vision LLM | Open Source</a><div>Documents · Invoices &amp; OCR · Ollama</div></li><li data-topics="Documents|Agents|RTX" data-source="Firecrawl">
+        <small>Mukul Tripathi · Firecrawl · 39,836 characters</small>
+        <a href="https://www.youtube.com/watch?v=EhYOSRLImMg">Structured Output &amp; Tool Calling with Ollama For AI Agents</a><div>Documents · Agents · RTX</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>Andrej Baranovskij · Firecrawl · 6,098 characters</small>
+        <a href="https://www.youtube.com/watch?v=-q_NUOIzDXc">Extracting Invoice Structured Output with Haystack and Ollama Local LLM</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>UBIAI · Firecrawl · 3,892 characters</small>
+        <a href="https://www.youtube.com/watch?v=WbaYvZc4B1o">Fine-tuning Qwen for Reliable Information Extraction From Documents</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Hamel Husain · Firecrawl · 31,935 characters</small>
+        <a href="https://www.youtube.com/watch?v=mSdmMdpfHpI">How To Choose The Right OCR Model</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Simon Scrapes · Firecrawl · 24,031 characters</small>
+        <a href="https://www.youtube.com/watch?v=ry3WBkwg0jI">OCR vs LLMs: Data Extraction Showdown (Shocking Win!)</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Milan Jovanović · Firecrawl · 15,258 characters</small>
+        <a href="https://www.youtube.com/watch?v=XZYzW3z-C1w">Build a Receipt Scanner App in .NET and Local AI with Ollama</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets|Email" data-source="Firecrawl">
+        <small>9x · Firecrawl · 30,041 characters</small>
+        <a href="https://www.youtube.com/watch?v=6X1Ntr-FuQI">Automate PDF Analysis with AI: Make &amp; Anthropic Tutorial</a><div>Documents · Invoices &amp; OCR · Spreadsheets · Email</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets|Email|Agents" data-source="Firecrawl">
+        <small>Maksims Sics · Firecrawl · 19,615 characters</small>
+        <a href="https://www.youtube.com/watch?v=rf_oEMLmrz8">🔥 Mistral OCR in n8n: Build a 19-Minute Invoice-Reader Bot</a><div>Documents · Invoices &amp; OCR · Spreadsheets · Email · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets" data-source="Firecrawl">
+        <small>Fahd Mirza · Firecrawl · 6,449 characters</small>
+        <a href="https://www.youtube.com/watch?v=kkUyik6N-UA">Best Local AI OCR Models Compared (Based on Real-World Use!)</a><div>Documents · Invoices &amp; OCR · Spreadsheets</div></li><li data-topics="Documents|Invoices &amp; OCR|Email" data-source="Firecrawl">
+        <small>JUST CODE IT · Firecrawl · 12,911 characters</small>
+        <a href="https://www.youtube.com/watch?v=381iQFTNJJc">Master Invoice Extraction: Docling vs. Multimodal LLMs!</a><div>Documents · Invoices &amp; OCR · Email</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets|Email" data-source="Firecrawl">
+        <small>Business Solution · Firecrawl · 12,443 characters</small>
+        <a href="https://www.youtube.com/watch?v=GL90_sjr2iA">5 Best OCR Software Tools in 2026 (Full Demo &amp; Comparison)</a><div>Documents · Invoices &amp; OCR · Spreadsheets · Email</div></li><li data-topics="Documents|Invoices &amp; OCR|Email" data-source="Firecrawl">
+        <small>newline · Firecrawl · 9,465 characters</small>
+        <a href="https://www.youtube.com/watch?v=7m1xBODl9tI">Document Processing, ETL, OCR, and DeepSeek-OCR | AI Deep Dive | Episode 1</a><div>Documents · Invoices &amp; OCR · Email</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets|Ollama" data-source="Firecrawl">
+        <small>Ray Codes · Firecrawl · 10,237 characters</small>
+        <a href="https://www.youtube.com/watch?v=ALLfyomSruE">Xberg&#x27;s INSANE AI: Beats Paid OCR Tools for FREE! (Local Setup)</a><div>Documents · Invoices &amp; OCR · Spreadsheets · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets" data-source="Firecrawl">
+        <small>Lido · Firecrawl · 6,638 characters</small>
+        <a href="https://www.youtube.com/watch?v=DujqMdI7EOc">Best AI OCR</a><div>Documents · Invoices &amp; OCR · Spreadsheets</div></li><li data-topics="" data-source="Firecrawl">
+        <small>Thu Vu · Firecrawl · 16,795 characters</small>
+        <a href="https://www.youtube.com/watch?v=h_GTxRFYETY">I Analyzed My Finance With Local LLMs</a><div></div></li><li data-topics="Documents|Spreadsheets|RTX" data-source="Firecrawl">
+        <small>Laxmi Kant | KGP Talkie · Firecrawl · 13,425 characters</small>
+        <a href="https://www.youtube.com/watch?v=DSQSCYMC11o">How to Analyze Files Locally with Ollama - No Data Upload Required</a><div>Documents · Spreadsheets · RTX</div></li><li data-topics="Documents|Spreadsheets|Email|Meetings|Ollama" data-source="Firecrawl">
+        <small>Sven Bosau · Firecrawl · 11,536 characters</small>
+        <a href="https://www.youtube.com/watch?v=Rl95bMY77EQ">How to Run AI Models Locally in Excel for FREE (No API, No Internet, Fully Private)</a><div>Documents · Spreadsheets · Email · Meetings · Ollama</div></li><li data-topics="Documents|Spreadsheets" data-source="Firecrawl">
+        <small>AI for Everyone · Firecrawl · 4,427 characters</small>
+        <a href="https://www.youtube.com/watch?v=RPySSmdVcNA">Analyze excel files with llama3 free private and secure locally</a><div>Documents · Spreadsheets</div></li><li data-topics="Documents|Email|Agents" data-source="Firecrawl">
+        <small>Venelin Valkov · Firecrawl · 23,557 characters</small>
+        <a href="https://www.youtube.com/watch?v=A6NjThI_7bg">Analyze Financial Data with AI! Build a Local Agentic RAG to Analyze Stocks (LangGraph &amp; Ollama)</a><div>Documents · Email · Agents</div></li><li data-topics="Documents|Spreadsheets|Mac mini" data-source="Firecrawl">
+        <small>Siv W. · Firecrawl · 8,248 characters</small>
+        <a href="https://www.youtube.com/watch?v=x0noiIEkEwk">Ollama: is this the PERFECT tool to analyse data?</a><div>Documents · Spreadsheets · Mac mini</div></li><li data-topics="Documents|Spreadsheets|Ollama" data-source="Firecrawl">
+        <small>Automate with Mich · Firecrawl · 7,558 characters</small>
+        <a href="https://www.youtube.com/watch?v=iGcW0Ix0Y3U">Run AI on Your PC: Process Excel Files with Ollama + Jupyter 🚀</a><div>Documents · Spreadsheets · Ollama</div></li><li data-topics="Agents" data-source="Firecrawl">
+        <small>The Curious Architect · Firecrawl · 10,005 characters</small>
+        <a href="https://www.youtube.com/watch?v=I2T2F0fbNAw">I Built an AI Stock Analyst That Runs 100% Locally (Python + Ollama)</a><div>Agents</div></li><li data-topics="Spreadsheets" data-source="Firecrawl">
+        <small>NeuKare · Firecrawl · 2,616 characters</small>
+        <a href="https://www.youtube.com/watch?v=oN_WszaeaEM">Local LLM + Excel: Keep Your Data on Your Machine | Ollama</a><div>Spreadsheets</div></li><li data-topics="Email|Agents|Ollama" data-source="Firecrawl">
+        <small>Bennett Bernard, CPA · Firecrawl · 32,537 characters</small>
+        <a href="https://www.youtube.com/watch?v=kgqubHEBE0I">Local AI for Accountants: Ollama, OpenCode, and Why On-Prem Matters</a><div>Email · Agents · Ollama</div></li><li data-topics="Spreadsheets|Agents" data-source="Firecrawl">
+        <small>Deep Charts · Firecrawl · 5,200 characters</small>
+        <a href="https://www.youtube.com/watch?v=Qbl6boaHMjA">Run Ollama in Google Sheets</a><div>Spreadsheets · Agents</div></li><li data-topics="Documents" data-source="Firecrawl">
+        <small>Samson Afolabi · Firecrawl · 13,366 characters</small>
+        <a href="https://www.youtube.com/watch?v=zS47gE-Pg3w">Chat With Your PDF&#x27;s Using Local LLM&#x27;s [Ollama RAG]</a><div>Documents</div></li><li data-topics="Documents|Email" data-source="Firecrawl">
+        <small>Prof. Ryan Ahmed · Firecrawl · 12,120 characters</small>
+        <a href="https://www.youtube.com/watch?v=mcWq_kxTSwE">I Ran AI Locally for FREE Using Ollama &amp; LM Studio — Here’s Everything You Need To Know</a><div>Documents · Email</div></li><li data-topics="Speed|Documents|RTX|Ollama" data-source="Firecrawl">
+        <small>Bryan Software · Firecrawl · 8,422 characters</small>
+        <a href="https://www.youtube.com/watch?v=Szcf1E7y1fE">LM Studio vs Ollama: Which Is Better?</a><div>Speed · Documents · RTX · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>Maximilian Schwarzmüller Extended · Firecrawl · 85,321 characters</small>
+        <a href="https://www.youtube.com/watch?v=6diVTn3J7QE">Let&#x27;s Build a Local RAG System with Ollama &amp; Qdrant</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR|Ollama" data-source="Firecrawl">
+        <small>Skill MD · Firecrawl · 5,062 characters</small>
+        <a href="https://www.youtube.com/watch?v=6uEi19mQSBg">Ollama RAG Tutorial: Chat With Your PDFs Locally (No LangChain)</a><div>Documents · Invoices &amp; OCR · Ollama</div></li><li data-topics="Documents|Ollama" data-source="Firecrawl">
+        <small>YantraCode · Firecrawl · 5,894 characters</small>
+        <a href="https://www.youtube.com/watch?v=jZYWt4GS4p8">RAG Tutorial: Build a Local AI PDF Assistant with Ollama, LangChain &amp; ChromaDB</a><div>Documents · Ollama</div></li><li data-topics="Ollama" data-source="Firecrawl">
+        <small>Uplatz · Firecrawl · 6,236 characters</small>
+        <a href="https://www.youtube.com/watch?v=CvZl4QcM89c">Ollama vs LM Studio | Which Local LLM Tool Should You Choose? | Uplatz</a><div>Ollama</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>Venelin Valkov · Firecrawl · 34,046 characters</small>
+        <a href="https://www.youtube.com/watch?v=ofNbLa2-5SU">Local RAG with Llama 3.1 for PDFs | Private Chat with Your Documents using LangChain &amp; Streamlit</a><div>Documents · Agents</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>APMonitor.com · Firecrawl · 9,261 characters</small>
+        <a href="https://www.youtube.com/watch?v=6XF4Hy9Co1c">Local RAG LLM with Ollama</a><div>Documents · Agents</div></li><li data-topics="" data-source="Firecrawl">
+        <small>Usama Ansari · Firecrawl · 10,854 characters</small>
+        <a href="https://www.youtube.com/watch?v=AFxXOakD18k">Ollama + LM Studio: Local AI in 10 Minutes</a><div></div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>Chat with data · Firecrawl · 39,235 characters</small>
+        <a href="https://www.youtube.com/watch?v=UmvqMscxwoc">How to Compare Multiple Large PDF Files Using AI (w/ Jerry Liu, Co-Founder of LlamaIndex)</a><div>Documents · Agents</div></li><li data-topics="Speed|Email" data-source="Firecrawl">
+        <small>Opichi AI · Firecrawl · 6,303 characters</small>
+        <a href="https://www.youtube.com/watch?v=36UchY7OFtc">Private Legal AI: Qwen 4 Contract Review Test on One Office PC</a><div>Speed · Email</div></li><li data-topics="Documents|Agents|Mac Studio" data-source="Firecrawl">
+        <small>StanForce Labs · Firecrawl · 15,244 characters</small>
+        <a href="https://www.youtube.com/watch?v=WcRt_NRRgoE">Local Vision LLM That Actually Works (Offline &amp; Free)</a><div>Documents · Agents · Mac Studio</div></li><li data-topics="Agents|Ollama" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 11,354 characters</small>
+        <a href="https://www.youtube.com/watch?v=kcoiq8W5PlU">TestSprite CLI + QWEN 3.6 (Local LLM) — Zero-Cost Agentic Software Testing</a><div>Agents · Ollama</div></li><li data-topics="Speed|Documents|Email|Agents|MLX" data-source="Firecrawl">
+        <small>AI Master · Firecrawl · 15,178 characters</small>
+        <a href="https://www.youtube.com/watch?v=5VzlwYqXXgc">Stop Paying for AI Subscriptions! Run Local AI for FREE (LM Studio Tutorial)</a><div>Speed · Documents · Email · Agents · MLX</div></li><li data-topics="Speed|Documents|Agents|RTX" data-source="Firecrawl">
+        <small>AsapGuide · Firecrawl · 11,814 characters</small>
+        <a href="https://www.youtube.com/watch?v=oQlsKgU51tE">How to Run Qwen 3.6 LOCALLY for Coding Agent</a><div>Speed · Documents · Agents · RTX</div></li><li data-topics="Documents|Email" data-source="Firecrawl">
+        <small>Learn Meta-Analysis · Firecrawl · 28,348 characters</small>
+        <a href="https://www.youtube.com/watch?v=MHZCnzYsvy8">Comparing LM Studio to Open WebUI for Local AI Beginners</a><div>Documents · Email</div></li><li data-topics="Speed|Email|Agents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>Mehul Mohan · Firecrawl · 22,907 characters</small>
+        <a href="https://www.youtube.com/watch?v=ho1g5j-rR9E">I Am Running AI Locally ($0/month) - Here&#x27;s how</a><div>Speed · Email · Agents · Mac Studio · MLX</div></li><li data-topics="Documents|Spreadsheets|Email|Agents" data-source="Firecrawl">
+        <small>ExplainingComputers · Firecrawl · 20,069 characters</small>
+        <a href="https://www.youtube.com/watch?v=KlEU3tv5g7Q">LM Studio Bionic: Local Agentic AI Experiments</a><div>Documents · Spreadsheets · Email · Agents</div></li><li data-topics="Agents|MLX" data-source="Firecrawl">
+        <small>Niels Rogge · Firecrawl · 32,468 characters</small>
+        <a href="https://www.youtube.com/watch?v=fTUGVA2EKq0">Getting started with LM Studio (100% private local AI)</a><div>Agents · MLX</div></li><li data-topics="Documents|Invoices &amp; OCR|RTX|Ollama" data-source="Firecrawl">
+        <small>Lukasz Gawenda · Firecrawl · 14,625 characters</small>
+        <a href="https://www.youtube.com/watch?v=-sl0oe3-Awc">Qwen 3.5 Vision – The ONLY LOCAL Setup YOU NEED (No Ollama/LM Studio)! It&#x27;s INSANE!</a><div>Documents · Invoices &amp; OCR · RTX · Ollama</div></li><li data-topics="Speed|Documents|Agents|MLX|Ollama" data-source="Firecrawl">
+        <small>Alex Ziskind · Firecrawl · 19,127 characters</small>
+        <a href="https://www.youtube.com/watch?v=zBYfzecY5ww">This Local LLM Looked Smart Until I Saw What It Made Up</a><div>Speed · Documents · Agents · MLX · Ollama</div></li><li data-topics="MLX|Ollama" data-source="Firecrawl">
+        <small>Samuel Gregory · Firecrawl · 7,264 characters</small>
+        <a href="https://www.youtube.com/watch?v=eiEwgjoSK_c">Free, Private OpenClaw with Qwen3.5 and LM Studio</a><div>MLX · Ollama</div></li><li data-topics="Email|Ollama" data-source="Firecrawl">
+        <small>GBP Peak · Firecrawl · 6,620 characters</small>
+        <a href="https://www.youtube.com/watch?v=DU2oFVH62aE">n8n + Ollama: Can a Local LLM Classify Support Emails?</a><div>Email · Ollama</div></li><li data-topics="Documents|Email|Meetings|Agents|Ollama" data-source="Firecrawl">
+        <small>Automation Feed · Firecrawl · 15,854 characters</small>
+        <a href="https://www.youtube.com/watch?v=hrAkHjw5DUc">Build AI Agents Without Paying a Dime (N8N + Ollama)</a><div>Documents · Email · Meetings · Agents · Ollama</div></li><li data-topics="Ollama" data-source="Firecrawl">
+        <small>ProgrammingKnowledge · Firecrawl · 7,580 characters</small>
+        <a href="https://www.youtube.com/watch?v=efA1OzVjNP8">How to Connect Ollama to n8n | Run Ollama AI Models in Your Workflows</a><div>Ollama</div></li><li data-topics="Email|Agents" data-source="Firecrawl">
+        <small>Aleksandar Haber PhD · Firecrawl · 32,164 characters</small>
+        <a href="https://www.youtube.com/watch?v=6S49kYogY_I">Local AI Agents+Ollama+n8n Tutorial: Implement Local AI Agents Using Ollama, n8n, and Llama</a><div>Email · Agents</div></li><li data-topics="Email|Agents|Ollama" data-source="Firecrawl">
+        <small>MLWorks · Firecrawl · 14,485 characters</small>
+        <a href="https://www.youtube.com/watch?v=nvsNoTJuMMw">🔥 Automate GMail With N8N and Ollama | Summarize &amp; Reply To Mails</a><div>Email · Agents · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>Cloud Advocate · Firecrawl · 9,992 characters</small>
+        <a href="https://www.youtube.com/watch?v=_KkvWY5SVR0">n8n Tutorial: DevOps FAQ Bot with Ollama — Free &amp; Local AI</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Agents" data-source="Firecrawl">
+        <small>DevTechie · Firecrawl · 6,908 characters</small>
+        <a href="https://www.youtube.com/watch?v=apdpjTFehVk">How to Connect Ollama with n8n 🤖 Build Local AI Workflows (Beginner Friendly)</a><div>Agents</div></li><li data-topics="Email|Agents" data-source="Firecrawl">
+        <small>Aleksandar Haber PhD · Firecrawl · 14,102 characters</small>
+        <a href="https://www.youtube.com/watch?v=X6rR7nJulLA">Integration of n8n Agents with Local Ollama LLMs - Tutorial - Develop Private and  Local AI Agents</a><div>Email · Agents</div></li><li data-topics="Documents|Email|Agents" data-source="Firecrawl">
+        <small>Mohamed Naji Aboo · Firecrawl · 13,528 characters</small>
+        <a href="https://www.youtube.com/watch?v=JnlmkGC8DkE">Build Your Own Local AI Assistant with n8n + Ollama | Complete Workflow Tutorial</a><div>Documents · Email · Agents</div></li><li data-topics="Invoices &amp; OCR|Email|Agents" data-source="Firecrawl">
+        <small>Ryan &amp; Matt Data Science · Firecrawl · 20,509 characters</small>
+        <a href="https://www.youtube.com/watch?v=7FAHn2zKVBA">n8n Text Classification Tutorial: Learn AI Automation Fast!</a><div>Invoices &amp; OCR · Email · Agents</div></li><li data-topics="Agents|Ollama" data-source="Firecrawl">
+        <small>BI Insights Inc · Firecrawl · 4,174 characters</small>
+        <a href="https://www.youtube.com/watch?v=qil5iBwd0IA">Build a local AI Agent using n8n and Ollama | Open Source | Self-hosted | Ollama | AI</a><div>Agents · Ollama</div></li><li data-topics="Documents" data-source="Firecrawl">
+        <small>Just Kristers · Firecrawl · 2,736 characters</small>
+        <a href="https://www.youtube.com/watch?v=BOdoDrFQxtk">How To Connect N8n To Ollama (Tutorial 2026)</a><div>Documents</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents|Ollama" data-source="Firecrawl">
+        <small>Sadigisoft Technologies · Firecrawl · 5,299 characters</small>
+        <a href="https://www.youtube.com/watch?v=ud1W0-hDGYQ">n8n + Ollama Tutorial: Build a Local AI Assistant (No Code)</a><div>Documents · Invoices &amp; OCR · Agents · Ollama</div></li><li data-topics="Spreadsheets|Email|Agents" data-source="Firecrawl">
+        <small>Bart Slodyczka · Firecrawl · 38,556 characters</small>
+        <a href="https://www.youtube.com/watch?v=cEpbSVkt_Qc">How To Build An AI Customer Support Agent with n8n (free template)</a><div>Spreadsheets · Email · Agents</div></li><li data-topics="Email|Meetings" data-source="Firecrawl">
+        <small>MediaTech · Firecrawl · 18,505 characters</small>
+        <a href="https://www.youtube.com/watch?v=89rmVpCdkLk">Use AI to Transcribe &amp; Summarize Recordings &amp; Livestreams (Local LLM + Meetily + Ollama Tutorial)</a><div>Email · Meetings</div></li><li data-topics="Meetings" data-source="Firecrawl">
+        <small>Noob ML Dude · Firecrawl · 14,630 characters</small>
+        <a href="https://www.youtube.com/watch?v=cveV7I7ewTA">FREE Local AI Meeting Note-Taker - Hyprnote - Obsidian - Ollama</a><div>Meetings</div></li><li data-topics="Meetings|Ollama" data-source="Firecrawl">
+        <small>Atomik Factory · Firecrawl · 4,983 characters</small>
+        <a href="https://www.youtube.com/watch?v=PSkm9GfZIss">How to Record, Transcribe and Summarize Meetings 100% Locally (Whisper + Ollama)</a><div>Meetings · Ollama</div></li><li data-topics="Meetings" data-source="Firecrawl">
+        <small>AyyazTech · Firecrawl · 15,888 characters</small>
+        <a href="https://www.youtube.com/watch?v=cmojXMzbDOA">Whisper AI Tutorial | Free Offline Transcription for Developers</a><div>Meetings</div></li><li data-topics="Email|Meetings|Ollama" data-source="Firecrawl">
+        <small>natively ai · Firecrawl · 2,277 characters</small>
+        <a href="https://www.youtube.com/watch?v=KUnUrY8z5N4">Free Offline AI Meeting Notes With Ollama (No Cloud, No Bot) | Natively</a><div>Email · Meetings · Ollama</div></li><li data-topics="Meetings" data-source="Firecrawl">
+        <small>Roy Shilkrot · Firecrawl · 2,068 characters</small>
+        <a href="https://www.youtube.com/watch?v=sxtZpKV0c_c">Private Free AI Note Taker by Locaal.ai [Tutorial]</a><div>Meetings</div></li><li data-topics="Email|Meetings|Agents|Ollama" data-source="Firecrawl">
+        <small>Hyperautomation Labs · Firecrawl · 11,719 characters</small>
+        <a href="https://www.youtube.com/watch?v=QCtTtFXhnX8">Meetily: The Free AI Notetaker That Never Leaves Your Laptop (Full Setup)</a><div>Email · Meetings · Agents · Ollama</div></li><li data-topics="Documents|Email|Meetings|Ollama" data-source="Firecrawl">
+        <small>AsapGuide · Firecrawl · 9,953 characters</small>
+        <a href="https://www.youtube.com/watch?v=rlcKwx2J2f0">How to Transcribe Audio to Text OFFLINE Using AI (Open WebUI)</a><div>Documents · Email · Meetings · Ollama</div></li><li data-topics="Meetings" data-source="Firecrawl">
+        <small>Better Stack · Firecrawl · 5,513 characters</small>
+        <a href="https://www.youtube.com/watch?v=LCoF8dCVkIw">Granola, But Open Source and Local (Meetily)</a><div>Meetings</div></li><li data-topics="Meetings|Ollama" data-source="Firecrawl">
+        <small>CodeFlow Daily · Firecrawl · 12,024 characters</small>
+        <a href="https://www.youtube.com/watch?v=85tNYUGrofs">Local Speech-to-Text Transcriber in Python: faster-whisper + Ollama Meeting Notes (Real Project)</a><div>Meetings · Ollama</div></li><li data-topics="Email|Meetings|Agents" data-source="Firecrawl">
+        <small>The Next New Thing · Firecrawl · 12,796 characters</small>
+        <a href="https://www.youtube.com/watch?v=GB6S5cUqZrk">Free, local meeting transcription. Better than Granola, Fireflies &amp; others</a><div>Email · Meetings · Agents</div></li><li data-topics="Speed|Meetings" data-source="Firecrawl">
+        <small>APC Mastery Path · Firecrawl · 40,102 characters</small>
+        <a href="https://www.youtube.com/watch?v=zgTvLHsRhq0">Voice Genius AI: Extract, Transcribe &amp; Chat with Any Audio Using Whisper, Ollama, Anthropic &amp; OpenAI</a><div>Speed · Meetings</div></li><li data-topics="" data-source="Firecrawl">
+        <small>IOT Station · Firecrawl · 2,626 characters</small>
+        <a href="https://www.youtube.com/watch?v=lSqKx3D5iis">Build a Voice Assistant with Ollama: Speech-to-Text and TTS</a><div></div></li><li data-topics="Documents|Invoices &amp; OCR|Mac mini" data-source="Firecrawl">
+        <small>Andrej Baranovskij · Firecrawl · 7,528 characters</small>
+        <a href="https://www.youtube.com/watch?v=ZOsg0WTqiEc">Comparing Qwen3-VL AI Models for OCR Task</a><div>Documents · Invoices &amp; OCR · Mac mini</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Tech Expert Tutorials · Firecrawl · 3,984 characters</small>
+        <a href="https://www.youtube.com/watch?v=HnIFprkN5J8">Local vs. Cloud AI OCR: Which Model Is Best (Dec 2026)?</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>patchnotes · Firecrawl · 4,672 characters</small>
+        <a href="https://www.youtube.com/watch?v=XjVgF1xQrmQ">Qwen-2.5-32B Explained: The Best Open-Source OCR AI (Better Than Google &amp; Adobe)</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Tech Expert Tutorials · Firecrawl · 6,439 characters</small>
+        <a href="https://www.youtube.com/watch?v=Im1defY9pUU">Qwen AI for OCR Text Extraction: Open Source Model - Example in Python</a><div>Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR|Ollama" data-source="Firecrawl">
+        <small>Tech Expert Tutorials · Firecrawl · 4,213 characters</small>
+        <a href="https://www.youtube.com/watch?v=Z8XYCXtj7ic">OCR with Llama (FREE) - Meta Llama OCR Python Tutorial</a><div>Documents · Invoices &amp; OCR · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|RTX" data-source="Firecrawl">
+        <small>Prompt Engineer 48 · Firecrawl · 5,515 characters</small>
+        <a href="https://www.youtube.com/watch?v=Uj0oxKlbENQ">This Tiny 0.8B AI Reads Documents Better Than OCR?</a><div>Documents · Invoices &amp; OCR · RTX</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Tech Expert Tutorials · Firecrawl · 3,888 characters</small>
+        <a href="https://www.youtube.com/watch?v=JKmY6uIv7eU">How to Use Gemini 3 for FREE OCR in 5 Minutes (Python API Tutorial): Image to JSON</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>AI Anytime · Firecrawl · 20,176 characters</small>
+        <a href="https://www.youtube.com/watch?v=lPlJR1xVF8c">Qwen2-VL: The Best Open Source Vision Model for OCR &amp; VQA</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Invoices &amp; OCR" data-source="Firecrawl">
+        <small>AI Paatshal · Firecrawl · 11,247 characters</small>
+        <a href="https://www.youtube.com/watch?v=IxA-UGGANQM">#7 Create Your Own Invoice Extractor |  Finetuning Vision language models</a><div>Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>AI with Muhammad Moin · Firecrawl · 30,544 characters</small>
+        <a href="https://www.youtube.com/watch?v=7o339oZ2pFc">Build an AI Invoice Processing Agent with Gemini | OCR, Extraction &amp; Verification</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>Vantage Leaps · Firecrawl · 8,783 characters</small>
+        <a href="https://www.youtube.com/watch?v=Kw7ZK9rliLY">Qwen3-VL-4B: Small but Mighty AI Vision-Language Model | Full Demo</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Documents|Spreadsheets|Agents" data-source="Firecrawl">
+        <small>Anton Saburov · Firecrawl · 9,745 characters</small>
+        <a href="https://www.youtube.com/watch?v=sCJaI73cWws">Qwen 4 вышла! Запустил на MacBook — и вот что случилось</a><div>Documents · Spreadsheets · Agents</div></li><li data-topics="Speed|Documents|Spreadsheets|Email|MLX" data-source="Firecrawl">
+        <small>Alexander K · Firecrawl · 25,429 characters</small>
+        <a href="https://www.youtube.com/watch?v=9QARflUXVpw">Личный ChatGPT локально и без VPN | Ставлю LLM на MacBook</a><div>Speed · Documents · Spreadsheets · Email · MLX</div></li><li data-topics="Speed|Invoices &amp; OCR|Agents|MLX|Ollama" data-source="Firecrawl">
+        <small>Samuel Gregory · Firecrawl · 11,808 characters</small>
+        <a href="https://www.youtube.com/watch?v=pyqC2RgPJrQ">Apparently This Qwen Add-On Makes It 2.6x Faster</a><div>Speed · Invoices &amp; OCR · Agents · MLX · Ollama</div></li><li data-topics="" data-source="Firecrawl">
+        <small>NullsCode · Firecrawl · 12,463 characters</small>
+        <a href="https://www.youtube.com/watch?v=UUdDda9xUf4">Qwen4 35B — НОВЫЙ КОРОЛЬ ЛОКАЛЬНЫХ НЕЙРОСЕТЕЙ?!</a><div></div></li><li data-topics="Speed|Documents|Agents|Mac Studio|Mac mini" data-source="Firecrawl">
+        <small>Марк Николаев, Александр Кротенко, Сергей Нагорный · Firecrawl · 21,295 characters</small>
+        <a href="https://www.youtube.com/watch?v=G_u9OlF_Tqc">Apple навсегда убила подписки на ИИ (Mac Mini M6 и M5 Pro)</a><div>Speed · Documents · Agents · Mac Studio · Mac mini</div></li><li data-topics="Speed|Ollama" data-source="Firecrawl">
+        <small>БЕЗ ВОДЫ · Firecrawl · 1,961 characters</small>
+        <a href="https://www.youtube.com/watch?v=l4DztNDepJw">Qwen без цензуры на Mac: это нужно знать при запуске</a><div>Speed · Ollama</div></li><li data-topics="Speed|Agents|Mac mini|RTX" data-source="Firecrawl">
+        <small>Devsplainers · Firecrawl · 6,526 characters</small>
+        <a href="https://www.youtube.com/watch?v=dsUStdaUwsc">The US Finally Has a Free AI That Matches Qwen</a><div>Speed · Agents · Mac mini · RTX</div></li><li data-topics="Speed|Agents|Mac Studio|Mac mini|RTX" data-source="Firecrawl">
+        <small>xCreate · Firecrawl · 33,082 characters</small>
+        <a href="https://www.youtube.com/watch?v=xFx2ORszOek">Qwen 3.8 27B Ultimate Local AI? THE 1 MILLION TOKEN REVIEW 🧐</a><div>Speed · Agents · Mac Studio · Mac mini · RTX</div></li><li data-topics="Speed|Agents" data-source="Firecrawl">
+        <small>Morgans Code · Firecrawl · 8,292 characters</small>
+        <a href="https://www.youtube.com/watch?v=BQVD5STqPH4">Qwen 27B With 64K Context in 10GB—Better Than Bonsai 2</a><div>Speed · Agents</div></li><li data-topics="Speed|Documents|Agents" data-source="Firecrawl">
+        <small>xCreate · Firecrawl · 28,740 characters</small>
+        <a href="https://www.youtube.com/watch?v=tzF8jv3VGAg">Let&#x27;s Run Qwen 3.5 - Local AI HERO Model for OpenClaw, Writing, Coding &amp; More</a><div>Speed · Documents · Agents</div></li><li data-topics="Speed|Agents|MLX|Ollama" data-source="Firecrawl">
+        <small>Vitaly Yushkevich | Modern SWE &amp; AI · Firecrawl · 10,980 characters</small>
+        <a href="https://www.youtube.com/watch?v=f8EtOxqPnBs">Разогнал Qwen 4 на Mac в 2.4 раза и решил главные проблемы</a><div>Speed · Agents · MLX · Ollama</div></li><li data-topics="Speed|Documents|Mac mini|Ollama" data-source="Firecrawl">
+        <small>AI Makes Sense · Firecrawl · 12,590 characters</small>
+        <a href="https://www.youtube.com/watch?v=Mp1Z51JCFqY">Can Qwen 4 Really Use 1 Million Tokens on a 24GB Mac?</a><div>Speed · Documents · Mac mini · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Meetings|Agents" data-source="Firecrawl">
+        <small>RomNero · Firecrawl · 13,085 characters</small>
+        <a href="https://www.youtube.com/watch?v=msbP5yaDqaM">AnythingLLM + Ollama = Ваш AI научится читать ваши документы!</a><div>Documents · Invoices &amp; OCR · Meetings · Agents</div></li><li data-topics="Documents|Email|Agents|RTX" data-source="Firecrawl">
+        <small>OTUS IT Онлайн - образование · Firecrawl · 104,030 characters</small>
+        <a href="https://www.youtube.com/watch?v=3ThuO82nvIw">Обзор инфраструктуры Ollama // Демо-занятие курса «ИИ для разработчиков»</a><div>Documents · Email · Agents · RTX</div></li><li data-topics="Speed|Documents|Meetings|Agents|Ollama" data-source="Firecrawl">
+        <small>AI.Dialogs · Firecrawl · 30,260 characters</small>
+        <a href="https://www.youtube.com/watch?v=l2JmohAO0zY">Локальный запуск LLM в 2025: полный гайд по инструментам (Ollama, LM Studio, Docker Model Runner)</a><div>Speed · Documents · Meetings · Agents · Ollama</div></li><li data-topics="Agents|Mac Studio|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>Execute Automation · Firecrawl · 12,471 characters</small>
+        <a href="https://www.youtube.com/watch?v=8jd5hURk2Jg">Ollama Cloud: The FASTEST Way to Build &amp; Test LLM Apps Locally</a><div>Agents · Mac Studio · Mac mini · MLX · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Email|Agents|RTX" data-source="Firecrawl">
+        <small>OTUS IT Онлайн - образование · Firecrawl · 88,826 characters</small>
+        <a href="https://www.youtube.com/watch?v=8vivttIMAJY">Обзор инфраструктуры Ollama // Демо-занятие курса «ИИ для разработчиков»</a><div>Documents · Invoices &amp; OCR · Email · Agents · RTX</div></li><li data-topics="Documents|Email|Agents|RTX|Ollama" data-source="Firecrawl">
+        <small>Мотькин ИИ · Firecrawl · 99,059 characters</small>
+        <a href="https://www.youtube.com/watch?v=P9qWek5LDUw">Знакомство с LLM. Ollama</a><div>Documents · Email · Agents · RTX · Ollama</div></li><li data-topics="Documents|Agents|Ollama" data-source="Firecrawl">
+        <small>code dd3 · Firecrawl · 15,856 characters</small>
+        <a href="https://www.youtube.com/watch?v=jslYFbhmwCM">Лучшее  нейросетевое приложение с поиском по интернету, документам и youtube, с ollama и lm studio</a><div>Documents · Agents · Ollama</div></li><li data-topics="MLX|Ollama" data-source="Firecrawl">
+        <small>Теплица социальных технологий · Firecrawl · 4,927 characters</small>
+        <a href="https://www.youtube.com/watch?v=bq8NMQg2MeE">Ollama. ИИ-модели - локально, приватно и без интернета</a><div>MLX · Ollama</div></li><li data-topics="Documents" data-source="Firecrawl">
+        <small>samohosting · Firecrawl · 18,019 characters</small>
+        <a href="https://www.youtube.com/watch?v=Sd8rsywOB4Y">OLLAMA - ТВОЙ ЛИЧНЫЙ, ЛОКАЛЬНЫЙ, БЕСПЛАТНЫЙ CHATGPT. #OLLAMA #OPENWEBUI #HUGGINGFACE</a><div>Documents</div></li><li data-topics="Documents|Spreadsheets|Email|Agents|MLX" data-source="Firecrawl">
+        <small>_DIGITAL BILLION · Firecrawl · 136,569 characters</small>
+        <a href="https://www.youtube.com/watch?v=U22AgvBJwgI">Финмодель, локальный AI и вестинг: сессия DIGITAL BILLION</a><div>Documents · Spreadsheets · Email · Agents · MLX</div></li><li data-topics="Mac mini|Ollama" data-source="Firecrawl">
+        <small>Мастерская Кода · Firecrawl · 5,468 characters</small>
+        <a href="https://www.youtube.com/watch?v=_oa92tt5ubk">Как запустить AI локально (Ollama) — быстро и без API</a><div>Mac mini · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets|Email" data-source="Firecrawl">
+        <small>ServerFlow AI Lab - R&amp;D в области ИИ и LLM · Firecrawl · 8,344 characters</small>
+        <a href="https://www.youtube.com/watch?v=CH-tkQAxQ7Q">ЛУЧШИЕ ЛОКАЛЬНЫЕ OCR-модели: тесты и сравнение на реальных документах</a><div>Documents · Invoices &amp; OCR · Spreadsheets · Email</div></li><li data-topics="Agents" data-source="Firecrawl">
+        <small>Сергей Лебедев | AIQA  · Firecrawl · 10,286 characters</small>
+        <a href="https://www.youtube.com/watch?v=Pt_tvSZKkS8">Нейросети в QA: промпты, автотесты и баг-репорты — живые примеры на реальных проектах</a><div>Agents</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>nizamov school · Firecrawl · 10,892 characters</small>
+        <a href="https://www.youtube.com/watch?v=fvjBXg3ZdaA">Llama vs vllm. Какой llm inference быстрее?</a><div>Speed · RTX</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Sam Witteveen · Firecrawl · 12,701 characters</small>
+        <a href="https://www.youtube.com/watch?v=38loqDtlLok">olmOCR - The Open OCR System</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Venelin Valkov · Firecrawl · 4,894 characters</small>
+        <a href="https://www.youtube.com/watch?v=rHiL3LxYWY8">100% Local PDF OCR with Docling and Ollama | PDF to Markdown with VLM (Nanonets-OCR-s)</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>kintu · Firecrawl · 20,101 characters</small>
+        <a href="https://www.youtube.com/watch?v=Fec0GVCaiLk">PaddleOCR-VL-1.5 vs GLM-OCR: Local Test</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR|RTX" data-source="Firecrawl">
+        <small>Fahd Mirza · Firecrawl · 7,178 characters</small>
+        <a href="https://www.youtube.com/watch?v=oxD0b4q_AwI">olmOCR - Parse Any PDF Document with AI Model - Install Locally</a><div>Documents · Invoices &amp; OCR · RTX</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>AI WITH Rithesh · Firecrawl · 10,204 characters</small>
+        <a href="https://www.youtube.com/watch?v=vrokytX1Al0">PaddleOCR-VL Super Compact Number One Free Document Processing AI</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents|RTX" data-source="Firecrawl">
+        <small>Fahd Mirza · Firecrawl · 8,960 characters</small>
+        <a href="https://www.youtube.com/watch?v=05osnDREc34">PaddleOCR-VL: Multilingual Document OCR with Ultra-Compact Model: Run Locally</a><div>Documents · Invoices &amp; OCR · Agents · RTX</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>Fahd Mirza · Firecrawl · 8,403 characters</small>
+        <a href="https://www.youtube.com/watch?v=gEZ5FN7YerQ">olmOCR-2 7B: Open-Source OCR Beast at Scale: Run Locally</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR|RTX" data-source="Firecrawl">
+        <small>Fahd Mirza · Firecrawl · 8,476 characters</small>
+        <a href="https://www.youtube.com/watch?v=eOuVG-U8X5Y">PaddleOCR-VL-1.5: Multi-Task AI for Robust In-the-Wild Document Parsing</a><div>Documents · Invoices &amp; OCR · RTX</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets|Agents" data-source="Firecrawl">
+        <small>Gao Dalie (高達烈) · Firecrawl · 11,521 characters</small>
+        <a href="https://www.youtube.com/watch?v=dt5mE4xyRno">PaddleOCR + hybrid retrieval + Rerank techniques Just Revolutionized Agent OCR Forever</a><div>Documents · Invoices &amp; OCR · Spreadsheets · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR" data-source="Firecrawl">
+        <small>Codedigipt · Firecrawl · 6,136 characters</small>
+        <a href="https://www.youtube.com/watch?v=PY3Mrvv7oCk">GLM OCR : Finally A Better OCR Than PaddleOCR &amp; DeepseekOCR</a><div>Documents · Invoices &amp; OCR</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets|Agents" data-source="Firecrawl">
+        <small>cholakovit · Firecrawl · 17,344 characters</small>
+        <a href="https://www.youtube.com/watch?v=2QPKbDJHgEg">OCR VLMs Explained: PaddleOCR-VL vs Classic OCR</a><div>Documents · Invoices &amp; OCR · Spreadsheets · Agents</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents|Ollama" data-source="Firecrawl">
+        <small>Daniel Bourke · Firecrawl · 9,782 characters</small>
+        <a href="https://www.youtube.com/watch?v=AhmW1t9Yw0o">The Best Open-source OCR model | AI &amp; ML Monthly</a><div>Documents · Invoices &amp; OCR · Agents · Ollama</div></li><li data-topics="Email|Agents" data-source="Firecrawl">
+        <small>Tonbi&#x27;s AI Garage · Firecrawl · 16,924 characters</small>
+        <a href="https://www.youtube.com/watch?v=GHd5-6gPkmU">Can&#x27;t Afford Claude? Testing Free AI Coding Tools (Qwen Code + Qwen 3.5 Plus)</a><div>Email · Agents</div></li><li data-topics="Agents|Ollama" data-source="Firecrawl">
+        <small>CloudYeti | Practical AI Engineering · Firecrawl · 12,628 characters</small>
+        <a href="https://www.youtube.com/watch?v=VjCPqmESUCg">Qwen 3.6 + Ollama: A Local Claude Code Alternative? (seriously..)</a><div>Agents · Ollama</div></li><li data-topics="Speed|Agents" data-source="Firecrawl">
+        <small>Bryan Software · Firecrawl · 8,257 characters</small>
+        <a href="https://www.youtube.com/watch?v=dbk-VXmzpUw">Claude vs Qwen: Which Is Better?</a><div>Speed · Agents</div></li><li data-topics="Email|Agents" data-source="Firecrawl">
+        <small>Julian Goldie SEO · Firecrawl · 9,822 characters</small>
+        <a href="https://www.youtube.com/watch?v=CnZ3KENn5t8">Build Anything With Qwen 3.5, Here is How...</a><div>Email · Agents</div></li><li data-topics="Documents|Email" data-source="Firecrawl">
+        <small>Nick Ponte · Firecrawl · 10,594 characters</small>
+        <a href="https://www.youtube.com/watch?v=NjBZ2GVu2NI">This FREE AI Model Is Beating Claude… Get In Early (Qwen 3.6)</a><div>Documents · Email</div></li><li data-topics="Agents" data-source="Firecrawl">
+        <small>Fahd Mirza · Firecrawl · 6,943 characters</small>
+        <a href="https://www.youtube.com/watch?v=PWV2SmngkZY">Qwen3.5 + Claude Code: Run a Free Local AI Coding Agent</a><div>Agents</div></li><li data-topics="Documents|Meetings|Agents" data-source="Firecrawl">
+        <small>Ray Codes · Firecrawl · 15,320 characters</small>
+        <a href="https://www.youtube.com/watch?v=6FqkI1mShcc">Qwen 3.6 vs Claude: Open Source AI That Actually Works</a><div>Documents · Meetings · Agents</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>EarnixLab · Firecrawl · 3,523 characters</small>
+        <a href="https://www.youtube.com/watch?v=OWO3mb4xMZ0">Qwen 3.7 Plus Coding Test ( Beats Claude Opus 4.7 ) </a><div>Documents · Agents</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>Chris Hay · Firecrawl · 12,483 characters</small>
+        <a href="https://www.youtube.com/watch?v=cb1Vds6zlZQ">How Good is Agentic Coding with Qwen Code?</a><div>Documents · Agents</div></li><li data-topics="Speed|Documents|Spreadsheets|Agents" data-source="Firecrawl">
+        <small>CloudYeti | Practical AI Engineering · Firecrawl · 23,761 characters</small>
+        <a href="https://www.youtube.com/watch?v=6NhLP_YGZVw">Can Qwen 3.6 27B Replace Claude Code? Full Uncut Local Coding Session | Mac AI Lab EP5</a><div>Speed · Documents · Spreadsheets · Agents</div></li><li data-topics="Meetings|Agents" data-source="Firecrawl">
+        <small>MG · Firecrawl · 9,702 characters</small>
+        <a href="https://www.youtube.com/watch?v=XA7eTCP-CLg">Free Qwen 4 vs Claude Opus 5.5?</a><div>Meetings · Agents</div></li><li data-topics="Documents|Meetings|Agents" data-source="Firecrawl">
+        <small>Julian Goldie SEO · Firecrawl · 10,376 characters</small>
+        <a href="https://www.youtube.com/watch?v=guC33TK-320">New Qwen 3.6 is INSANE (FREE!)</a><div>Documents · Meetings · Agents</div></li><li data-topics="Speed|Documents|Agents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>l8w8 · Firecrawl · 8,698 characters</small>
+        <a href="https://www.youtube.com/watch?v=cEOhoBGDTeM">512GB Mac Studio M5 Ultra: Making Local AI 63% Faster (DeepSeek &amp; GLM)</a><div>Speed · Documents · Agents · Mac Studio · MLX</div></li></ul></section></main></body></html>

@@ -1,0 +1,23 @@
+[
+  {
+    "model": "GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "utc": "2026-12-17T10:45:59+00:00",
+    "tokens_per_second": 43.0,
+    "url": "https://openrouter.ai/openai/gpt-6.3-astra"
+  },
+  {
+    "model": "Claude Fable 5.2",
+    "provider": "Anthropic",
+    "utc": "2026-12-17T10:45:59+00:00",
+    "tokens_per_second": 81.0,
+    "url": "https://openrouter.ai/anthropic/claude-fable-5.2"
+  },
+  {
+    "model": "DeepSeek V4.1 Flash",
+    "provider": "CoreWeave",
+    "utc": "2026-12-17T10:46:00+00:00",
+    "tokens_per_second": 221.0,
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+  }
+]

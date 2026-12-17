@@ -48,3 +48,10 @@ if tree.findtext('.//{*}loc') != site or tree.findtext('.//{*}lastmod') != data[
     raise ValueError('Outdated sitemap')
 if (root/'assets/preview.png').read_bytes()[:8] != b'\x89PNG\r\n\x1a\n':
     raise ValueError('Missing share image')
+
+locations = {n.text for n in tree.findall('.//{*}loc')}
+for slug in ('office', 'speed', 'videos'):
+    report = (root/slug/'index.html').read_text()
+    expected = urljoin(site, slug + '/')
+    if expected not in locations or f'rel="canonical" href="{expected}"' not in report:
+        raise ValueError(f'Missing report URL for {slug}')

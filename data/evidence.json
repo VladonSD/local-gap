@@ -82,10 +82,10 @@
     "title": "Can you run DeepSeek 4.1 Flash on a Mac Studio M5 Ultra?",
     "site": "youtube.com",
     "published": null,
-    "hardware": "Mac Studio M5 Ultra, 96 GB to 512 GB",
+    "hardware": "Mac Studio M3 Ultra, 256 GB",
     "quant": "",
     "speed": "29.85 tokens/s on code",
-    "summary": "Walks through every M5 Ultra memory option and what each one can load.",
+    "summary": "At 10:57 the reviewer cites a custom oMLX build with speculative decoding and SSD Engram. The video title refers to the M5, but this speed is from an M3.",
     "collected": "2026-12-17",
     "by": "search"
    },

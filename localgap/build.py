@@ -824,6 +824,10 @@ def write_discovery(root: Path, url: str, modified: str) -> None:
     page = ET.SubElement(sitemap, "url")
     ET.SubElement(page, "loc").text = url
     ET.SubElement(page, "lastmod").text = date.fromisoformat(modified).isoformat()
+    from .reports import PAGES
+    for slug in PAGES:
+        entry = ET.SubElement(sitemap, "url")
+        ET.SubElement(entry, "loc").text = url + slug + "/"
     ET.ElementTree(sitemap).write(root / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {url}sitemap.xml\n", encoding="utf-8")
 
@@ -1065,6 +1069,8 @@ def main(argv: Optional[list[str]] = None) -> int:
     if template_path.exists():
         page = render_page(data, cfg, template_path.read_text(encoding="utf-8"))
         (ROOT / "docs" / "index.html").write_text(page, encoding="utf-8")
+    from .reports import render
+    render(ROOT / "docs", cfg["site"]["site_url"])
     write_discovery(ROOT / "docs", cfg["site"]["site_url"], data["as_of"])
     update_readme(data, ROOT / "README.md")
     written = ["docs/data/gap.json", "docs/index.html", "the README table"]

@@ -1,0 +1,18 @@
+video,second,model,hardware,conditions,tokens_per_second
+8wTnhA2RwW8,173,Qwen3.8 27B,Mac Studio M5 Ultra 256 GB,4-bit · TensorFold + DFlash2 · speculative · 9 prompts × 3 runs,152
+8wTnhA2RwW8,173,Qwen3.8 27B,Mac mini M6 32 GB,4-bit · TensorFold + DFlash2 · speculative · 9 prompts × 3 runs,41.6
+Bd0q3cOWY90,503,Qwen3.6 27B,M5 Max,LM Studio baseline,17
+Bd0q3cOWY90,611,Qwen3.6 27B,M5 Max,Native multi-token prediction · live reading,45
+lZEA73dC0Xc,136,Qwen3.5 35B A3B,RTX 5090,Q4_K_M · long generation request,162.2
+lZEA73dC0Xc,136,Qwen3.5 35B A3B,RTX 3090,Q4_K_M · long generation request,92.9
+3vdM73WV7BI,202,Qwen3.6 35B A3B,RTX 5090,llama.cpp · live reading,220
+3vdM73WV7BI,202,Qwen3.6 35B A3B,RTX 4090,llama.cpp · live reading,168
+3vdM73WV7BI,202,Qwen3.6 35B A3B,RTX 3090,llama.cpp · live reading,137
+3vdM73WV7BI,202,Qwen3.6 35B A3B,M5 Max,llama.cpp · live reading,95
+QtbA58N455g,133,Qwen4 35B,RTX 3060 12 GB + RAM,IQ4_XS · llama.cpp · 4K input,45
+QtbA58N455g,133,Qwen4 35B,RTX 3060 12 GB + RAM,IQ4_XS · llama.cpp · 32K input,37
+QtbA58N455g,153,Qwen4 35B,RTX 3060 12 GB + RAM,IQ4_XS · Strata · 4K input,126
+QtbA58N455g,153,Qwen4 35B,RTX 3060 12 GB + RAM,IQ4_XS · Strata · 32K input,115
+iI4AtvOqWlk,630,DeepSeek V4.1 Flash,Mac Studio M3 Ultra 512 GB,Q2 · one stream · cited result,19.7
+iI4AtvOqWlk,657,DeepSeek V4.1 Flash,Mac Studio M3 Ultra 256 GB,Custom oMLX · speculative · SSD Engram · code · cited result,29.85
+iI4AtvOqWlk,657,DeepSeek V4.1 Flash,Mac Studio M3 Ultra 256 GB,Custom oMLX · speculative · SSD Engram · prose · cited result,25.08

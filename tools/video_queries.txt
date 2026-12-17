@@ -1,0 +1,30 @@
+Mac Studio M5 Ultra local LLM benchmark tokens per second Qwen
+Mac Studio M5 Ultra DeepSeek V4.1 Flash speed inference tok/s
+M3 Ultra Mac Studio 512GB tokens per second llama.cpp benchmark
+Mac Studio M4 Max Qwen3 tokens second benchmark MLX
+Mac mini M4 16GB local LLM speed benchmark tokens second
+MacBook Pro M5 Max Qwen3.5 local LLM inference speed
+MacBook Air M4 16GB local AI ollama tokens per second
+DGX Spark Qwen3.5 benchmark tokens per second llama.cpp
+RTX 5090 Qwen3.5 27B tokens per second benchmarks
+RTX 4090 local AI tokens per second Qwen benchmarks
+RTX 3090 local LLM benchmarks tokens per second GPT OSS
+RTX 3060 12GB local AI tokens per second Qwen
+Ryzen AI Max 395 128GB local LLM tokens second benchmark
+Strix Halo local AI GPT OSS 120b benchmark tok/s
+Mac Studio M5 Ultra vs cloud AI API speed benchmark Claude
+Qwen4 35b local model benchmark tokens second 2026
+Mac mini M5 local AI tokens per second
+Mac Studio M5 Ultra vs M3 Ultra local AI coding speed
+local LLM Qwen invoice extraction structured JSON accuracy test Ollama
+local AI scanned invoice PDF extraction test OCR local model benchmark
+local LLM Ollama Excel spreadsheet analysis llama finance example
+local AI PDF document Q&A test Ollama LM Studio RAG benchmarks
+local LLM contract review test PDF Qwen legal documents LM Studio
+local LLM classify email support tickets n8n Ollama local AI
+local AI meeting notes transcription summary offline demo Whisper Ollama
+local AI document OCR Qwen VL vs GPT test receipts invoices
+локальная нейросеть тест токенов секунду мак студио Qwen
+локальные модели для бизнеса Ollama анализ документов счета тест
+local LLM PDF OCR tables accuracy benchmark olmOCR PaddleOCR demos
+local AI Qwen tool calling agents business tasks vs Claude practical test
