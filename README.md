@@ -68,7 +68,7 @@ Several people have measured the open-versus-closed gap. This repo adds the spli
 Python 3.11 or newer. The only dependency is `pyarrow`, and only for the LMArena files; without it the build skips those two scales and says so.
 
 ```bash
-pip install pyarrow                         # optional
+pip install -r requirements.txt  # optional
 python -m unittest discover -s tests -t .   # tests, no network needed
 python -m localgap.build                    # download today's data, rebuild docs/
 python -m http.server --directory docs 8000 # open http://localhost:8000
