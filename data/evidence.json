@@ -1,0 +1,206 @@
+{
+ "about": "Hands-on tests of the models this project tracks, found by web search. Each entry links to its source; the summary line is this project's own wording of what the search result says. Entries marked \"firecrawl\" were collected automatically by localgap/evidence.py.",
+ "updated": "2026-12-17",
+ "models": {
+  "Qwen 3.8 27B": [
+   {
+    "url": "https://kevinwelter.com/en/blog/dgx-spark-test",
+    "title": "DGX Spark Tested: Worth Buying?",
+    "site": "kevinwelter.com",
+    "published": null,
+    "hardware": "DGX Spark, 128 GB",
+    "quant": "NVFP4 with a draft model, under SGLang",
+    "speed": "about 50 tokens/s on code, 18 to 21 on German prose",
+    "summary": "After daily use the author would buy the machine again for one large always-on model, and names memory bandwidth as the limit on prose speed.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://pub.towardsai.net/running-qwen3-8-27b-on-an-rtx-4090-cde0cb4ba338",
+    "title": "Running Qwen3.8-27B on an RTX 4090",
+    "site": "pub.towardsai.net",
+    "published": "2026-10-22",
+    "hardware": "RTX 4090, 24 GB",
+    "quant": "reduced weights with a draft model",
+    "speed": "about 100 tokens/s on short, cached prompts",
+    "summary": "Quick enough to serve a local agent from one card; the author stresses the figure covers short prompts, not long documents.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=aBXN6_Aux2Y",
+    "title": "Qwen3.8 27B on NVIDIA DGX Spark - Surprisingly Fast with SGLang!",
+    "site": "youtube.com",
+    "published": null,
+    "hardware": "DGX Spark",
+    "quant": "",
+    "speed": "18 to 26 tokens/s",
+    "summary": "Finds a dense 27B model comfortable to use on a Spark and sees room for more speed from speculative decoding.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://forums.developer.nvidia.com/t/qwen3-8-27b-on-dual-sparks/380350",
+    "title": "Qwen3.8-27B on dual Sparks",
+    "site": "forums.developer.nvidia.com",
+    "published": null,
+    "hardware": "two DGX Sparks, 128 GB each",
+    "quant": "NVFP4",
+    "speed": "",
+    "summary": "The 4-bit build passed 159 of 164 HumanEval problems in the author's own run, with the same result expected on a single Spark.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-TKu-PdHI_Y",
+    "title": "Is Qwen3.8-27B Still #1 for Local LLMs? (M5 Max Test)",
+    "site": "youtube.com",
+    "published": null,
+    "hardware": "Mac with an M5 Max",
+    "quant": "",
+    "speed": "around 30 tokens/s",
+    "summary": "Runs the model on a current Mac laptop chip and reports roughly 30 tokens a second.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://thomas-wiegold.com/blog/qwen-3-8-27b-best-local-llm/",
+    "title": "Qwen3.8-27B: the best local LLM you probably can't run",
+    "site": "thomas-wiegold.com",
+    "published": null,
+    "hardware": "MacBook Air M4",
+    "quant": "",
+    "speed": "about 8 tokens/s",
+    "summary": "Rates it the best local model but too slow on a thin laptop to keep using; about 20 tokens a second on a 24 GB Mac would change that.",
+    "collected": "2026-12-17",
+    "by": "search"
+   }
+  ],
+  "DeepSeek V4.1 Flash": [
+   {
+    "url": "https://www.youtube.com/watch?v=iI4AtvOqWlk",
+    "title": "Can you run DeepSeek 4.1 Flash on a Mac Studio M5 Ultra?",
+    "site": "youtube.com",
+    "published": null,
+    "hardware": "Mac Studio M5 Ultra, 96 GB to 512 GB",
+    "quant": "",
+    "speed": "29.85 tokens/s on code",
+    "summary": "Walks through every M5 Ultra memory option and what each one can load.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://modelfit.io/blog/deepseek-v4-1-flash-mac-memory-requirements/",
+    "title": "DeepSeek V4.1 Flash on a Mac: Which Quantizations Actually Fit Your Memory",
+    "site": "modelfit.io",
+    "published": null,
+    "hardware": "Mac Studio M5 Ultra, 512 GB",
+    "quant": "Q2_K at 246 GiB, Q3_K_M at 323 GiB",
+    "speed": "",
+    "summary": "A memory walk-through: of current Macs only the 512 GB Studio holds the model, and the 3-bit build is a tight fit.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://kingy.ai/blog/deepseek-v4-1-flash-local-hardware-requirements/",
+    "title": "DeepSeek V4.1 Flash 1214 and 1017 hardware requirements",
+    "site": "kingy.ai",
+    "published": null,
+    "hardware": "Mac Studio M3 Ultra, 512 GB, in the report it cites",
+    "quant": "DS4 conversion",
+    "speed": "37.6 tokens/s at 8K context",
+    "summary": "Compares the packaged builds and gathers earlier developer reports for the 1017 release.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z0lkcQK2Oj8",
+    "title": "Run DeepSeek V4.1 Flash on ANY hardware (16GB to 512GB)",
+    "site": "youtube.com",
+    "published": null,
+    "hardware": "machines from 16 GB to 512 GB",
+    "quant": "",
+    "speed": "",
+    "summary": "Asks whether the model can be made to run on anything from a 16 GB machine to a 512 GB one.",
+    "collected": "2026-12-17",
+    "by": "search"
+   }
+  ],
+  "Qwen4-35B-A3B": [
+   {
+    "url": "https://flaviocopes.com/qwen4-35b-a3b/",
+    "title": "A deep dive into Qwen4-35B-A3B",
+    "site": "flaviocopes.com",
+    "published": null,
+    "hardware": "Apple silicon Mac, 24 GB of memory in use",
+    "quant": "Ollama's MLX build",
+    "speed": "63 to 77 tokens/s on warm requests",
+    "summary": "The 35 GB download needed about 24 GB of unified memory once it was loaded.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://medium.com/@noble_olive_tiger_87/i-tripled-qwen4s-speed-what-worked-and-optimal-settings-26ea6e5a3243",
+    "title": "I tripled Qwen4's speed. Here's what was holding it back.",
+    "site": "medium.com",
+    "published": null,
+    "hardware": "16 GB of VRAM across two cards",
+    "quant": "3-bit and 4-bit GGUF",
+    "speed": "from 17 to about 50 tokens/s at 131K context",
+    "summary": "Settings mattered more than the quantization level; the author expects the 4-bit build to fit whole on 24 GB.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/64",
+    "title": "80-85 t/s on an RTX 3060 12GB! Running Qwen4 35B A3B in llama.cpp",
+    "site": "huggingface.co",
+    "published": null,
+    "hardware": "RTX 3060, 12 GB",
+    "quant": "UD-IQ3_S GGUF",
+    "speed": "80 to 85 tokens/s",
+    "summary": "A 3-bit build runs fast on a mid-range card.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://pub.towardsai.net/qwen4-on-a-2014-xeon-reaches-104-tokens-per-second-strata-against-llama-cpp-ddd9c08c1a5d",
+    "title": "Qwen4 on a 2014 Xeon Reaches 104 Tokens per Second: Strata Against llama.cpp",
+    "site": "pub.towardsai.net",
+    "published": null,
+    "hardware": "2014 Xeon workstation with 24 GB of VRAM",
+    "quant": "",
+    "speed": "104 tokens/s; 64 tokens/s after a 504K-token prompt",
+    "summary": "Compares two runtimes on old hardware and finds the difference between them opens up at long context.",
+    "collected": "2026-12-17",
+    "by": "search"
+   }
+  ],
+  "Inkling 2 Mini": [
+   {
+    "url": "https://pub.towardsai.net/inkling-2-mini-vs-qwen3-8-27b-on-a-mac-which-local-llm-to-run-from-16gb-to-128gb-2026-0adf45df848c",
+    "title": "Inkling 2 Mini vs Qwen3.8-27B on a Mac: which local LLM to run from 16GB to 128GB (2026)",
+    "site": "pub.towardsai.net",
+    "published": null,
+    "hardware": "Macs from 16 GB to 128 GB",
+    "quant": "",
+    "speed": "",
+    "summary": "Same memory need and the same independent score as Qwen3.8-27B; its speed lead goes away once draft models are switched on.",
+    "collected": "2026-12-17",
+    "by": "search"
+   },
+   {
+    "url": "https://news.ycombinator.com/item?id=50581260",
+    "title": "Inkling 2 Mini (discussion)",
+    "site": "news.ycombinator.com",
+    "published": null,
+    "hardware": "MacBook Pro M1 Pro, 32 GB",
+    "quant": "Q4 XL",
+    "speed": "about 10 tokens/s",
+    "summary": "Readers report that it works on a 32 GB laptop but sits at the edge of that much memory.",
+    "collected": "2026-12-17",
+    "by": "search"
+   }
+  ]
+ }
+}

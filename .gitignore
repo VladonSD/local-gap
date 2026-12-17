@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets never belong in the repository
+.env
+.env.*
+!.env.example
+
+# Downloaded source files
+/epoch/
+*.zip
+
+# OS and editor noise
+.DS_Store
+.idea/
+.vscode/
+
+.vercel/

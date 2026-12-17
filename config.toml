@@ -1,0 +1,183 @@
+# How the gap is measured and how the site is labelled.
+# Change a value here, then run:  python -m localgap.build
+
+[fit]
+# Weights are assumed quantized to this many bits per parameter.
+# 4.8 is roughly what the common 4-bit "Q4_K_M" GGUF quantization averages.
+bits_per_weight = 4.8
+# Share of memory kept free for the context window, the runtime and the OS.
+headroom = 0.15
+
+# Hardware classes, smallest first. A class without memory_gb means "any size".
+[[tier]]
+id = "32gb"
+label = "32 GB"
+memory_gb = 32
+hardware = "one consumer GPU or a laptop"
+
+[[tier]]
+id = "128gb"
+label = "128 GB"
+memory_gb = 128
+hardware = "DGX Spark, Mac Studio M5 Max, Ryzen AI Max"
+
+[[tier]]
+id = "512gb"
+label = "512 GB"
+memory_gb = 512
+hardware = "Mac Studio M5 Ultra"
+
+[[tier]]
+id = "any"
+label = "Any size"
+hardware = "datacenter hardware"
+
+[data]
+# Both files are published by Epoch AI under CC BY 4.0.
+eci_url = "https://epoch.ai/data/benchmark_data.zip"
+models_url = "https://epoch.ai/data/all_ai_models.csv"
+# LMArena leaderboards to add as scales of their own (human votes, CC BY 4.0).
+arenas = ["text", "webdev"]
+# Open-weight releases newer than this many days are listed on the page.
+recent_days = 120
+# A single benchmark is shown for a hardware class only if a model of that class
+# released in the last benchmark_fresh_days has a result on it, and only if at
+# least benchmark_min_closed closed models have one.
+benchmark_fresh_days = 240
+benchmark_min_closed = 12
+
+# Single benchmarks shown under "The gap by task". `name` is the benchmark's
+# name in Epoch's benchmark_metadata.csv. A benchmark appears for a hardware
+# class only while someone still runs it on recent models of that class.
+# Entries that share a `slot` are versions of one benchmark, newest first.
+
+[[benchmark]]
+name = "FrontierCode"
+label = "Code a maintainer would merge (FrontierCode)"
+group = "Coding"
+
+[[benchmark]]
+name = "FrontierSWE"
+label = "Day-long engineering tasks (FrontierSWE)"
+group = "Coding"
+
+[[benchmark]]
+name = "MirrorCode"
+label = "Rebuilding whole programs (MirrorCode)"
+group = "Coding"
+
+[[benchmark]]
+name = "Terminal Bench"
+label = "Command-line tasks (Terminal-Bench)"
+group = "Coding"
+
+[[benchmark]]
+name = "WeirdML v3"
+label = "Machine-learning code (WeirdML v3)"
+group = "Coding"
+slot = "weirdml"
+
+[[benchmark]]
+name = "WeirdML"
+label = "Machine-learning code (WeirdML)"
+group = "Coding"
+slot = "weirdml"
+
+[[benchmark]]
+name = "APEX-Agents"
+label = "Professional services work (APEX-Agents)"
+group = "Agents doing work"
+
+[[benchmark]]
+name = "Remote Labor Index"
+label = "Paid freelance projects (Remote Labor Index)"
+group = "Agents doing work"
+
+[[benchmark]]
+name = "GDPval"
+label = "Knowledge-work deliverables (GDPval)"
+group = "Agents doing work"
+
+[[benchmark]]
+name = "OSWorld 2.0"
+label = "Operating a computer (OSWorld 2.0)"
+group = "Agents doing work"
+slot = "osworld"
+
+[[benchmark]]
+name = "OSWorld"
+label = "Operating a computer (OSWorld)"
+group = "Agents doing work"
+slot = "osworld"
+
+[[benchmark]]
+name = "METR Time Horizons"
+label = "Long autonomous tasks (METR time horizons)"
+group = "Agents doing work"
+
+[[benchmark]]
+name = "PostTrainBench"
+label = "Fine-tuning other models (PostTrainBench)"
+group = "Agents doing work"
+
+[[benchmark]]
+name = "FrontierMath-Tiers-1-3-v2-Private"
+label = "Research-level math (FrontierMath, tiers 1 to 3)"
+group = "Math"
+
+[[benchmark]]
+name = "FrontierMath-Tier-4-v2-Private"
+label = "Hardest research math (FrontierMath, tier 4)"
+group = "Math"
+
+[[benchmark]]
+name = "OTIS Mock AIME 2024-2025"
+label = "Olympiad-style math (OTIS Mock AIME)"
+group = "Math"
+
+[[benchmark]]
+name = "ProofBench"
+label = "Machine-checked proofs (ProofBench)"
+group = "Math"
+
+[[benchmark]]
+name = "GPQA diamond"
+label = "Graduate science questions (GPQA Diamond)"
+group = "Reasoning and knowledge"
+
+[[benchmark]]
+name = "ARC-AGI-2"
+label = "Abstract puzzles (ARC-AGI-2)"
+group = "Reasoning and knowledge"
+
+[[benchmark]]
+name = "SimpleBench"
+label = "Trick questions (SimpleBench)"
+group = "Reasoning and knowledge"
+
+[[benchmark]]
+name = "SimpleQA Verified"
+label = "Facts from memory, no search (SimpleQA Verified)"
+group = "Reasoning and knowledge"
+
+[releases]
+# Labs whose new open-weight models are listed as "not scored yet" until Epoch
+# scores them. Names are Hugging Face organizations.
+authors = [
+  "Qwen", "deepseek-ai", "google", "meta-llama", "mistralai", "moonshotai",
+  "zai-org", "MiniMaxAI", "tencent", "XiaomiMiMo", "nvidia", "openai",
+  "microsoft", "thinkingmachines", "poolside", "stepfun-ai", "baidu",
+]
+window_days = 45        # how long a release may wait on the list
+min_downloads = 10000   # downloads in the last 30 days; filters out side projects
+min_params_b = 8        # smaller models are not what this page is about
+max_rows = 8
+
+[site]
+default_tier = "32gb"
+# First day shown on the history chart.
+history_start = "2024-07-01"
+repo_url = "https://github.com/VladonSD/local-gap"
+site_url = "https://vladonsd.github.io/local-gap/"
+author = "Vlad Makarov"
+author_url = "https://traictory.com"

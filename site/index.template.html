@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How far behind is local AI?</title>
+<meta name="description" content="The strongest open-weight model that fits in 32 GB, 128 GB or 512 GB of memory, measured in months behind the best closed model: on a composite index, on human votes and task by task. Rebuilt every day.">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta property="og:title" content="How far behind is local AI?">
+<meta property="og:description" content="The strongest open-weight model that fits your memory, in months behind the best closed model. Rebuilt every day.">
+<link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">{{JSON_LD}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the numbers</a>
+
+<header class="top">
+  <a class="brand" href="./">Local Gap</a>
+  <nav aria-label="Site">
+    <a href="#method">Method</a>
+    <a href="data/gap.json">Data</a>
+    <a href="{{REPO_URL}}">GitHub</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="intro">
+    <h1>How far behind is the AI you can run at home?</h1>
+    <p class="lede">Every day this page finds the strongest open-weight model that fits in a given amount of memory, then counts how long ago closed models were at the same level.</p>
+  </section>
+
+  <section class="now" aria-labelledby="now-h">
+    <h2 id="now-h" class="visually-hidden">The gap today</h2>
+    <div class="picker" role="radiogroup" aria-labelledby="pick-label">
+      <span class="picker-label" id="pick-label">Memory</span>
+      <div class="picks">{{PICKER}}</div>
+    </div>
+    <div aria-live="polite">
+      <p class="figure"><span class="figure-value" id="hero-value">{{HERO_VALUE}}</span> <span class="figure-unit">months behind</span></p>
+      <p class="summary" id="hero-summary">{{HERO_SUMMARY}}</p>
+      <p class="range" id="hero-range">{{HERO_RANGE}}</p>
+    </div>
+    <p class="stamp">Updated <time datetime="{{UPDATED_ISO}}">{{UPDATED_HUMAN}}</time>. The best closed model is {{FRONTIER_NAME}}, released {{FRONTIER_DATE}}.</p>
+  </section>
+
+  <section class="tasks-section" aria-labelledby="tasks-h">
+    <h2 id="tasks-h">The gap depends on the task</h2>
+    <p class="sub">The same question asked many ways: one composite index, two leaderboards voted by people, and single benchmarks run by independent teams. Months behind; open a row to see the models.</p>
+    {{TASKS}}
+  </section>
+
+  <section class="history" aria-labelledby="history-h">
+    <h2 id="history-h">How the gap has moved</h2>
+    <p class="sub">The gap grows by one day every day. It drops when a stronger model that fits is released.</p>
+    <figure class="chart">
+      <div class="legend" id="legend"></div>
+      <div class="plot" id="plot" tabindex="0" role="img" aria-label="Line chart: months behind the best closed model over time, one line per hardware class. The same numbers are in the table below the chart." data-start="{{HISTORY_START}}"></div>
+      <noscript><p class="sub">The chart needs JavaScript. The table below has the same numbers.</p></noscript>
+      <details class="table-view">
+        <summary>Show these numbers as a table</summary>
+        <div class="scroll">{{HISTORY_TABLE}}</div>
+      </details>
+    </figure>
+
+    <h3 class="chart-title" id="levels-h">Two staircases</h3>
+    <p class="sub">Each step is a new best model. The closed frontier climbs, the best model that fits climbs after it, and the distance between the two, read sideways, is the gap.</p>
+    <figure class="chart">
+      <div class="legend" id="levels-legend"></div>
+      <div class="plot" id="levels" tabindex="0" role="img" aria-label="Step chart: the index score of the best closed model and of the best open-weight model that fits the selected memory, over time. The steps are listed below the chart."></div>
+      <details class="table-view">
+        <summary>Show the closed frontier as a table</summary>
+        <div class="scroll">{{LEVEL_TABLE}}</div>
+      </details>
+    </figure>
+
+    <h3 class="chart-title">What moved it</h3>
+    <p class="sub">New local models, new closed records and score revisions, newest first.</p>
+    {{EVENTS}}
+  </section>
+
+  <section class="compare" aria-labelledby="compare-h">
+    <h2 id="compare-h">By hardware class</h2>
+    <p class="sub">Months behind the best closed model on the composite index. A shorter bar is closer to the frontier.</p>
+    <ol class="rows" id="rows">{{COMPARE_ROWS}}</ol>
+    <div class="axis" aria-hidden="true"><div class="axis-scale">{{COMPARE_TICKS}}</div></div>
+  </section>
+
+  <section class="tests-section" aria-labelledby="tests-h">
+    <h2 id="tests-h">Tried on real hardware</h2>
+    <p class="sub">A benchmark score says nothing about speed on your desk. These are independent tests and write-ups found by web search; follow a link for the full setup.</p>
+    {{EVIDENCE}}
+  </section>
+
+  <section class="releases" aria-labelledby="rel-h">
+    <h2 id="rel-h">Recent open-weight releases</h2>
+    {{UNSCORED}}
+    <p class="sub">Scored releases from the last {{RECENT_DAYS}} days, with the gap each one had on its release day.</p>
+    <div class="scroll">
+      <table class="rel">
+        <thead><tr><th scope="col">Released</th><th scope="col">Model</th><th scope="col" class="num col-size">Size</th><th scope="col">Fits in</th><th scope="col" class="num">Behind</th></tr></thead>
+        <tbody>{{RELEASES_ROWS}}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="method" id="method" aria-labelledby="method-h">
+    <h2 id="method-h">How this is measured</h2>
+    <ol class="steps">
+      <li>The headline uses the <a href="https://epoch.ai/eci">Epoch Capabilities Index</a>, which places {{N_OPEN}} open-weight and {{N_CLOSED}} closed models on one scale built from many benchmarks.</li>
+      <li>A model fits a machine when its weights, quantized to {{BPW}} bits per parameter, take no more than {{FIT_PCT}}% of the memory. By that rule {{LIMITS}}.</li>
+      <li>For each hardware class, take the highest-scoring open-weight model that fits.</li>
+      <li>The gap is the number of days since a closed model first scored at least as high.</li>
+      <li>The same four steps are repeated on every other scale: <a href="https://lmarena.ai">LMArena</a> ratings from blind human votes, and single benchmarks from Epoch's hub, many of them run by outside teams such as METR, ARC Prize, Cognition and Vals AI.</li>
+    </ol>
+    <h3>What the number leaves out</h3>
+    <ul class="caveats">
+      <li>Scores are measured on full-precision weights. A quantized copy at home scores a little lower, so the real gap is somewhat larger.</li>
+      <li>Memory is the only limit applied. A model that fits can still be slow, which is what the hands-on tests are for.</li>
+      <li>A new model counts once Epoch has scored it, which can take days or weeks after release. The newest model in today's data was released {{DATA_THROUGH_HUMAN}}.</li>
+      <li>A single benchmark is shown for a hardware class only while someone still runs it on recent models of that class, so the list differs from class to class.</li>
+      <li>LMArena retires old models from its leaderboards. A closed model that is no longer listed cannot be counted, which can only make the gap on those two scales look smaller.</li>
+      <li>The rule is stricter than Epoch's own. Epoch treats an open model as caught up when it is not significantly worse, which gives smaller gaps.</li>
+      <li>Epoch re-estimates scores as benchmarks are added, so past values can shift. When that changes a number here, it is listed under "What moved it".</li>
+    </ul>
+    <p><a href="{{REPO_URL}}/blob/main/METHODOLOGY.md">Read the full method on GitHub</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Scores and parameter counts come from <a href="https://epoch.ai/benchmarks">Epoch AI</a>, human-vote ratings from the <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena leaderboard dataset</a>. Both are used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  <p>The page is rebuilt every day. Code and numbers are open on <a href="{{REPO_URL}}">GitHub</a>. Made by <a href="{{AUTHOR_URL}}">{{AUTHOR}}</a>.</p>
+</footer>
+
+<div class="tip" id="tip" role="status" hidden></div>
+<script type="application/json" id="gap-data">{{JSON}}</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+name: Update the numbers
+
+on:
+  schedule:
+    - cron: "23 6 * * *" # every day at 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      # The one optional dependency: it reads the LMArena leaderboard files.
+      - name: Install pyarrow
+        run: python -m pip install --quiet pyarrow==26.0.1
+
+      - name: Run the tests
+        run: python -m unittest discover -s tests -t .
+
+      # Optional. Looks for hands-on tests of the tracked models, at most once a
+      # week per model. Without the FIRECRAWL_API_KEY secret it does nothing.
+      - name: Collect hands-on tests
+        continue-on-error: true # the daily numbers never wait for this step
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+        run: python -m localgap.evidence
+
+      - name: Rebuild from today's data
+        run: python -m localgap.build
+
+      - name: Validate fresh data before publishing
+        run: python .github/check_site.py
+
+
+      - name: Commit the new numbers
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs README.md data/evidence.json
+          git commit -m "Update numbers for $(date -u +%F)"
+          git push

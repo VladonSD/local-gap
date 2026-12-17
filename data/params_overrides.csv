@@ -1,0 +1,17 @@
+# Parameter counts for open-weight models that Epoch's AI models file does not size,
+# or whose name would give the wrong size. Total parameters, in billions.
+# The build prints every open-weight model it could not size; add a row here to fix one.
+# A row applies to every spelling of the name ("X", "X (Thinking)", "X-20261017").
+model,params_b,source
+DeepSeek-V3.2,671,Same architecture as DeepSeek-V3.2-Exp which Epoch lists at 671B
+Qwen4-35B-A3B,35,"Model card: 35B weights; a 20B n-gram embedding table and a 2B MTP head ship beside them (Hugging Face counts 57B). Independent tests load the 4-bit build in 18 to 24 GB, checked 2026-12-17"
+Inkling 2 Mini,26.4,"Model card: 26.4B total, 3.4B active; checked 2026-12-17"
+Qwen3.8-Flash-Next,180,"Hugging Face safetensors metadata for Qwen/Qwen3.8-Flash-Next: 180.0B, checked 2026-12-17"
+MiniMax-M3.1-Flash,220.5,"Hugging Face safetensors metadata for MiniMaxAI/MiniMax-M3.1-Flash: 220.5B, checked 2026-12-17"
+Hy4 preview,780,"Hugging Face safetensors metadata for tencent/Hy4-preview: 780.0B, checked 2026-12-17"
+Hy4-flash,220.3,"Hugging Face safetensors metadata for tencent/Hy4-flash: 220.3B, checked 2026-12-17"
+Hy3 preview,298.8,"Hugging Face safetensors metadata for tencent/Hy3-preview: 298.8B, checked 2026-12-17"
+Laguna M.1,225.8,"Hugging Face safetensors metadata for poolside/Laguna-M.1: 225.8B, checked 2026-12-17"
+Laguna XS.2,33.4,"Hugging Face safetensors metadata for poolside/Laguna-XS.2: 33.4B, checked 2026-12-17"
+Llama-4-Maverick-17B-128E-Instruct,400,"The 17B in the name is one expert; Meta's model card gives 400B in total"
+Llama-4-Scout-17B-16E-Instruct,109,"The 17B in the name is one expert; Meta's model card gives 109B in total"
