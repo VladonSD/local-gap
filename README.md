@@ -6,7 +6,7 @@ The best open-weight models are a few months behind the best closed ones. But th
 
 This project measures the gap for models that fit in the memory people own. It measures it on a composite index, on human votes and task by task, and rebuilds every number once a day.
 
-Live page: https://vladonsd.github.io/local-gap/
+Live page: https://localaigap.com/
 
 ## Latest numbers
 

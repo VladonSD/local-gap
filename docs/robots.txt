@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://vladonsd.github.io/local-gap/sitemap.xml
+Sitemap: https://localaigap.com/sitemap.xml

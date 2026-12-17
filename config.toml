@@ -178,6 +178,6 @@ default_tier = "32gb"
 # First day shown on the history chart.
 history_start = "2024-07-01"
 repo_url = "https://github.com/VladonSD/local-gap"
-site_url = "https://vladonsd.github.io/local-gap/"
+site_url = "https://localaigap.com/"
 author = "Vlad Makarov"
 author_url = "https://traictory.com"
