@@ -56,3 +56,23 @@ jobs:
           git add -A docs README.md data/evidence.json
           git commit -m "Update numbers for $(date -u +%F)"
           git push
+
+      - name: Package the verified site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  publish:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish on GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

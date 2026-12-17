@@ -114,7 +114,7 @@ The build prints every open-weight model it could not size. Add its parameter co
 ## Publish your own copy
 
 1. Fork the repository.
-2. In **Settings, Pages**, deploy from the `main` branch, folder `/docs`.
+2. In **Settings, Pages**, select **GitHub Actions** as the source. The update workflow publishes `docs/` after checking freshness, hardware tiers and embedded data.
 3. In **Actions**, enable workflows. `Update the numbers` runs daily and can be started by hand.
 4. Set `repo_url`, `site_url` and `author` in `config.toml`.
 
