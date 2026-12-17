@@ -158,7 +158,8 @@ Run **python -m localgap.cloud** to refresh hosted rates. **python -m localgap.v
 - Code: [MIT](LICENSE).
 - Scores, single-benchmark results and parameter counts: Epoch AI, [Capabilities and benchmarking](https://epoch.ai/benchmarks) and [Data on AI models](https://epoch.ai/data/ai-models), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Human-vote ratings: the [LMArena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- The numbers in `docs/data/` are derived from those two sources. If you reuse them, credit Epoch AI and LMArena as well.
+- The headline gap and scale histories are derived from those two sources. If you reuse them, credit Epoch AI and LMArena as well.
+- Office results and setup speeds are adapted from [l8w8](https://github.com/l8w8/videos/tree/55adb3c23b743ca41e997b5b36f110fc3ee36a2a/2026/001-m5-ultra-22-setup-comparison) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Hosted measurements link to their OpenRouter model pages. Video metadata and reported speeds link to their respective creators through the index.
 - Hands-on tests: each entry links to its source. The one-line summaries are this project's own wording, not quotations.
 - Typeface: Archivo, SIL Open Font License ([`docs/assets/fonts/OFL.txt`](docs/assets/fonts/OFL.txt)).
 
@@ -166,7 +167,7 @@ Run **python -m localgap.cloud** to refresh hosted rates. **python -m localgap.v
 
 - Uncertainty ranges from the bootstrap draws Epoch publishes with the index.
 - A history chart for every scale, once `scales.csv` has collected enough days.
-- Speed per hardware class as a number, drawn from the hands-on tests.
+- Track matched hardware comparisons across runtime versions and context lengths.
 - A share image with the current number.
 
 Made by [Vlad Makarov](https://traictory.com).
