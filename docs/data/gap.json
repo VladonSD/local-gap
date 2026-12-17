@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-17T10:04:19Z",
+ "generated_at": "2026-12-17T10:08:18Z",
  "as_of": "2026-12-17",
  "data_through": "2026-12-11",
  "method": {
@@ -3037,7 +3037,20 @@
    "params_b": 25.81,
    "fits": "32gb",
    "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-   "evidence": []
+   "evidence": [
+    {
+     "url": "https://computingforgeeks.com/medgemma-2-vllm/",
+     "title": "MedGemma vLLM: X-Rays, Notes, Smallest GPU",
+     "site": "computingforgeeks.com",
+     "published": "2026-12-11",
+     "hardware": "RTX 4090",
+     "quant": "bf16",
+     "speed": "131 tokens/s",
+     "summary": "The 26B-A4B version outperformed the E4B in reading and summarizing X-ray findings.",
+     "collected": "2026-12-17",
+     "by": "firecrawl"
+    }
+   ]
   },
   {
    "model": "ERNIE-5.5-Flash-Preview",

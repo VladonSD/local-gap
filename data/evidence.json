@@ -201,6 +201,23 @@
     "collected": "2026-12-17",
     "by": "search"
    }
+  ],
+  "medgemma-2-26B-A4B-it": [
+   {
+    "url": "https://computingforgeeks.com/medgemma-2-vllm/",
+    "title": "MedGemma vLLM: X-Rays, Notes, Smallest GPU",
+    "site": "computingforgeeks.com",
+    "published": "2026-12-11",
+    "hardware": "RTX 4090",
+    "quant": "bf16",
+    "speed": "131 tokens/s",
+    "summary": "The 26B-A4B version outperformed the E4B in reading and summarizing X-ray findings.",
+    "collected": "2026-12-17",
+    "by": "firecrawl"
+   }
   ]
+ },
+ "searched": {
+  "medgemma-2-26B-A4B-it": "2026-12-17"
  }
 }
