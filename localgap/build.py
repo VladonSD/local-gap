@@ -817,6 +817,17 @@ def render_unscored(data: dict, cfg: dict) -> str:
     )
 
 
+def write_discovery(root: Path, url: str, modified: str) -> None:
+    from xml.etree import ElementTree as ET
+    url = url.rstrip("/") + "/"
+    sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
+    page = ET.SubElement(sitemap, "url")
+    ET.SubElement(page, "loc").text = url
+    ET.SubElement(page, "lastmod").text = date.fromisoformat(modified).isoformat()
+    ET.ElementTree(sitemap).write(root / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+    (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {url}sitemap.xml\n", encoding="utf-8")
+
+
 def render_page(data: dict, cfg: dict, template: str) -> str:
     site = cfg["site"]
     fit = cfg["fit"]
@@ -923,7 +934,7 @@ def render_page(data: dict, cfg: dict, template: str) -> str:
     json_ld = {
         "@context": "https://schema.org",
         "@type": "Dataset",
-        "name": "Local Gap: how far open-weight models that fit home hardware lag the closed frontier",
+        "name": "Local AI Gap: how far open-weight models that fit home hardware lag the closed frontier",
         "description": (
             "Daily measurement, in days and months, of how far the strongest open-weight language model "
             "that fits in 32 GB, 128 GB or 512 GB of memory trails the best closed-weight model, "
@@ -931,11 +942,16 @@ def render_page(data: dict, cfg: dict, template: str) -> str:
         ),
         "url": site["site_url"],
         "dateModified": data["as_of"],
+        "inLanguage": "en",
+        "variableMeasured": ["Days behind the closed frontier", "Epoch Capabilities Index"],
+        "keywords": ["local LLM benchmarks", "open-weight models", "AI hardware"],
+        "image": site["site_url"].rstrip("/") + "/assets/preview.png",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {"@type": "Person", "name": site["author"], "url": site["author_url"]},
         "isBasedOn": ["https://epoch.ai/benchmarks", arena.DATASET_URL],
         "distribution": [
-            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": site["site_url"].rstrip("/") + "/data/gap.json"}
+            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": site["site_url"].rstrip("/") + "/data/gap.json"},
+            {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": site["site_url"].rstrip("/") + "/data/scales.csv"}
         ],
     }
 
@@ -1049,6 +1065,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     if template_path.exists():
         page = render_page(data, cfg, template_path.read_text(encoding="utf-8"))
         (ROOT / "docs" / "index.html").write_text(page, encoding="utf-8")
+    write_discovery(ROOT / "docs", cfg["site"]["site_url"], data["as_of"])
     update_readme(data, ROOT / "README.md")
     written = ["docs/data/gap.json", "docs/index.html", "the README table"]
     if not args.no_log:

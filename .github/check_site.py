@@ -32,3 +32,19 @@ page.feed((root/'index.html').read_text())
 if json.loads(page.content) != data:
     raise ValueError('HTML and JSON disagree')
 print('Verified', data['as_of'], 'and all four hardware tiers')
+
+from xml.etree import ElementTree as ET
+import tomllib
+from urllib.parse import urljoin
+
+site = tomllib.loads(Path('config.toml').read_text())['site']['site_url']
+html = (root/'index.html').read_text()
+if html.count('rel="canonical"') != 1 or f'rel="canonical" href="{site}"' not in html:
+    raise ValueError('Canonical URL mismatch')
+if 'noindex' in html.lower() or 'Sitemap: ' + urljoin(site, 'sitemap.xml') not in (root/'robots.txt').read_text():
+    raise ValueError('Check crawler directives')
+tree = ET.parse(root/'sitemap.xml')
+if tree.findtext('.//{*}loc') != site or tree.findtext('.//{*}lastmod') != data['as_of']:
+    raise ValueError('Outdated sitemap')
+if (root/'assets/preview.png').read_bytes()[:8] != b'\x89PNG\r\n\x1a\n':
+    raise ValueError('Missing share image')

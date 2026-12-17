@@ -3,24 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How far behind is local AI?</title>
-<meta name="description" content="The strongest open-weight model that fits in 32 GB, 128 GB or 512 GB of memory, measured in months behind the best closed model: on a composite index, on human votes and task by task. Rebuilt every day.">
+<title>Local AI Gap — Local LLM Benchmarks vs. Frontier Models</title>
+<meta name="description" content="Compare local LLMs on 32 GB, 128 GB and 512 GB of memory with leading closed models. Track the gap in months across coding, reasoning and human ratings.">
 <link rel="canonical" href="https://vladonsd.github.io/local-gap/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="Local AI Gap">
+<meta property="og:image" content="https://vladonsd.github.io/local-gap/assets/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Local AI Gap compares local language models with frontier models by memory size.">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vladonsd.github.io/local-gap/">
-<meta property="og:title" content="How far behind is local AI?">
+<meta property="og:title" content="Local AI Gap — Local LLM Benchmarks vs. Frontier Models">
 <meta property="og:description" content="The strongest open-weight model that fits your memory, in months behind the best closed model. Rebuilt every day.">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <script>document.documentElement.classList.add("js")</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Local Gap: how far open-weight models that fit home hardware lag the closed frontier","description":"Daily measurement, in days and months, of how far the strongest open-weight language model that fits in 32 GB, 128 GB or 512 GB of memory trails the best closed-weight model, on the Epoch Capabilities Index, LMArena human votes and individual benchmarks.","url":"https://vladonsd.github.io/local-gap/","dateModified":"2026-12-17","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Person","name":"Vlad Makarov","url":"https://traictory.com"},"isBasedOn":["https://epoch.ai/benchmarks","https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://vladonsd.github.io/local-gap/data/gap.json"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Local AI Gap: how far open-weight models that fit home hardware lag the closed frontier","description":"Daily measurement, in days and months, of how far the strongest open-weight language model that fits in 32 GB, 128 GB or 512 GB of memory trails the best closed-weight model, on the Epoch Capabilities Index, LMArena human votes and individual benchmarks.","url":"https://vladonsd.github.io/local-gap/","dateModified":"2026-12-17","inLanguage":"en","variableMeasured":["Days behind the closed frontier","Epoch Capabilities Index"],"keywords":["local LLM benchmarks","open-weight models","AI hardware"],"image":"https://vladonsd.github.io/local-gap/assets/preview.png","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Person","name":"Vlad Makarov","url":"https://traictory.com"},"isBasedOn":["https://epoch.ai/benchmarks","https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://vladonsd.github.io/local-gap/data/gap.json"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://vladonsd.github.io/local-gap/data/scales.csv"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the numbers</a>
 
 <header class="top">
-  <a class="brand" href="./">Local Gap</a>
+  <a class="brand" href="./">Local AI Gap</a>
   <nav aria-label="Site">
     <a href="#method">Method</a>
     <a href="data/gap.json">Data</a>
@@ -31,7 +38,7 @@
 <main id="main">
   <section class="intro">
     <h1>How far behind is the AI you can run at home?</h1>
-    <p class="lede">Every day this page finds the strongest open-weight model that fits in a given amount of memory, then counts how long ago closed models were at the same level.</p>
+    <p class="lede">Choose your memory size to see the strongest local LLM that fits. The gap tells you how many months ago a closed model first matched its benchmark score.</p>
   </section>
 
   <section class="now" aria-labelledby="now-h">
