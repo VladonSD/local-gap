@@ -7,16 +7,28 @@
 <link rel="stylesheet" href="../assets/reports.css"><script defer src="../assets/reports.js"></script></head>
 <body class="report"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="../">Local AI Gap</a><nav aria-label="Site"><a href="../">Gap</a><a href="../office/">Office</a><a href="../speed/">Speed</a><a href="../videos/" aria-current="page">Videos</a><a href="https://github.com/VladonSD/local-gap">GitHub</a></nav></header>
-<main id="main"><section><p class="eyebrow">204 channel names · 51 timed transcripts</p>
-    <h1>319 local AI videos indexed by topic</h1>
+<main id="main"><section><p class="eyebrow">210 channel names · 51 timed transcripts</p>
+    <h1>325 local AI videos indexed by topic</h1>
     <p class="lede">Find a demo by hardware, model or task. Linked times jump to the first caption line matching that topic. A mention alone tells you nothing about how well the model performed.</p>
     <p class="note">For results checked against the captions, see <a href="../speed/">speed readings</a> and <a href="../office/">office tasks</a>. Download the <a href="../data/videos.json">index (JSON)</a>.</p>
     <div class="filters"><label>Search videos<input type="search" placeholder="Try Qwen, Mac mini or OCR"></label>
     <label>Caption topic<select id="topic"><option value="">All topics</option><option>Agents</option><option>Documents</option><option>Email</option><option>Invoices &amp; OCR</option><option>MLX</option><option>Mac Studio</option><option>Mac mini</option><option>Meetings</option><option>Ollama</option><option>RTX</option><option>Speed</option><option>Spreadsheets</option></select></label>
     <label>Source<select id="source"><option value="">All transcripts</option><option value="YouTube">Timed captions</option><option value="Firecrawl">Firecrawl text</option></select></label></div>
-    <p class="note" id="count" role="status">319 videos</p>
+    <p class="note" id="count" role="status">325 videos</p>
     <details><summary>How the index works</summary><p>Firecrawl searches YouTube using 30 rotating queries plus a small seed list. We deduplicate by video ID and require at least 500 transcript characters. Topic rules scan only the caption body. Auto captions may contain errors. Firecrawl text has no timecodes. We publish metadata and matches only. This sample includes tutorials, reviews and potentially sponsored videos.</p></details>
-    <ul class="library"><li data-topics="Speed|Documents|Agents|Mac Studio|Mac mini|MLX" data-source="YouTube">
+    <ul class="library"><li data-topics="Documents" data-source="Firecrawl">
+        <small>Open Source Experience · Firecrawl · 18,125 characters</small>
+        <a href="https://www.youtube.com/watch?v=lxhCbvck2Ps">Evaluation of Open Source LLMs and Prompt Preparation for Retrieval ...</a><div>Documents</div></li><li data-topics="Documents|Ollama" data-source="Firecrawl">
+        <small>KKPBT Online Training by Vicky · Firecrawl · 2,911 characters</small>
+        <a href="https://www.youtube.com/watch?v=09bnla1TH_c">28.Local LLMS Explained: A Simple Guide</a><div>Documents · Ollama</div></li><li data-topics="Agents" data-source="Firecrawl">
+        <small>Aleksei Litvinau · Firecrawl · 2,576 characters</small>
+        <a href="https://www.youtube.com/watch?v=eS3VSjMh5Ks">Local Qwen: Match the Task to the Model&#x27;s Capabilities</a><div>Agents</div></li><li data-topics="Documents|Invoices &amp; OCR|Spreadsheets" data-source="Firecrawl">
+        <small>Gooey AI  · Firecrawl · 4,953 characters</small>
+        <a href="https://www.youtube.com/watch?v=vUJu7Lwqhlk">Gooey.AI Agents: How to organize your Knowledge Base</a><div>Documents · Invoices &amp; OCR · Spreadsheets</div></li><li data-topics="Documents|Invoices &amp; OCR|Agents" data-source="Firecrawl">
+        <small>ambariCloud · Firecrawl · 15,306 characters</small>
+        <a href="https://www.youtube.com/watch?v=ZDvD3ExYUS8">&lt;b&gt;LLM&lt;/b&gt;: 1 - Building Document Search with &lt;b&gt;LLM&lt;/b&gt;</a><div>Documents · Invoices &amp; OCR · Agents</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>AiQualTest | AI Quality &amp; Assurance | AiVELabs · Firecrawl · 5,658 characters</small>
+        <a href="https://www.youtube.com/watch?v=5XggNB4MdB8">Contract Testing for LLM APIs and Tool Interfaces (2026)</a><div>Documents · Agents</div></li><li data-topics="Speed|Documents|Agents|Mac Studio|Mac mini|MLX" data-source="YouTube">
         <small>Tech-Practice · YouTube · 3,392 characters</small>
         <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8">M5 Ultra vs M6 running Qwen3.8-27B Locally via TensorFold: 3.66× Faster</a><div><a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=293s">Speed 4:53</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=276s">Documents 4:36</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=278s">Agents 4:38</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=33s">Mac Studio 0:33</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=24s">Mac mini 0:24</a> · <a href="https://www.youtube.com/watch?v=8wTnhA2RwW8&amp;t=126s">MLX 2:06</a></div></li><li data-topics="Speed|Documents|Agents|RTX|MLX" data-source="YouTube">
         <small>Kai · YouTube · 16,117 characters</small>

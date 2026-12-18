@@ -5142,5 +5142,95 @@
       "MLX": 203,
       "Ollama": 23
     }
+  },
+  {
+    "id": "lxhCbvck2Ps",
+    "title": "Evaluation of Open Source LLMs and Prompt Preparation for Retrieval ...",
+    "channel": "Open Source Experience",
+    "collected": "2026-12-18",
+    "url": "https://www.youtube.com/watch?v=lxhCbvck2Ps",
+    "characters": 18125,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null
+    }
+  },
+  {
+    "id": "09bnla1TH_c",
+    "title": "28.Local LLMS Explained: A Simple Guide",
+    "channel": "KKPBT Online Training by Vicky",
+    "collected": "2026-12-18",
+    "url": "https://www.youtube.com/watch?v=09bnla1TH_c",
+    "characters": 2911,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "eS3VSjMh5Ks",
+    "title": "Local Qwen: Match the Task to the Model's Capabilities",
+    "channel": "Aleksei Litvinau",
+    "collected": "2026-12-18",
+    "url": "https://www.youtube.com/watch?v=eS3VSjMh5Ks",
+    "characters": 2576,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "vUJu7Lwqhlk",
+    "title": "Gooey.AI Agents: How to organize your Knowledge Base",
+    "channel": "Gooey AI ",
+    "collected": "2026-12-18",
+    "url": "https://www.youtube.com/watch?v=vUJu7Lwqhlk",
+    "characters": 4953,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null
+    }
+  },
+  {
+    "id": "ZDvD3ExYUS8",
+    "title": "<b>LLM</b>: 1 - Building Document Search with <b>LLM</b>",
+    "channel": "ambariCloud",
+    "collected": "2026-12-18",
+    "url": "https://www.youtube.com/watch?v=ZDvD3ExYUS8",
+    "characters": 15306,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "5XggNB4MdB8",
+    "title": "Contract Testing for LLM APIs and Tool Interfaces (2026)",
+    "channel": "AiQualTest | AI Quality & Assurance | AiVELabs",
+    "collected": "2026-12-18",
+    "url": "https://www.youtube.com/watch?v=5XggNB4MdB8",
+    "characters": 5658,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null
+    }
   }
 ]
