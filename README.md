@@ -13,12 +13,12 @@ Live page: https://localaigap.com/
 <!-- gap:start -->
 | Hardware class | Strongest open-weight model that fits | Behind the closed frontier | Closed models were there | Across all scales |
 |---|---|---|---|---|
-| **32 GB** (one consumer GPU or a laptop) | Inkling 2 Mini (26B) | **13.0 months** (395 days) | 18 Nov 2025 (Gemini 3 Pro) | 6.3 to 28.4 months |
-| **128 GB** (DGX Spark, Mac Studio M5 Max, Ryzen AI Max) | Inkling 2 Mini (26B) | **13.0 months** (395 days) | 18 Nov 2025 (Gemini 3 Pro) | 4.8 to 28.4 months |
-| **512 GB** (Mac Studio M5 Ultra) | DeepSeek V4.1 Flash 1017 (552B) | **9.5 months** (288 days) | 5 Mar 2026 (GPT-5.4 Pro) | 2.9 to 20.1 months |
-| **Any size** (datacenter hardware) | Kimi K3.1 Pro (2.8T) | **7.9 months** (239 days) | 23 Apr 2026 (GPT-5.5 Pro) | 2.9 to 13.0 months |
+| **32 GB** (one consumer GPU or a laptop) | Inkling 2 Mini (26B) | **13.0 months** (396 days) | 18 Nov 2025 (Gemini 3 Pro) | 6.3 to 28.4 months |
+| **128 GB** (DGX Spark, Mac Studio M5 Max, Ryzen AI Max) | Inkling 2 Mini (26B) | **13.0 months** (396 days) | 18 Nov 2025 (Gemini 3 Pro) | 4.9 to 28.4 months |
+| **512 GB** (Mac Studio M5 Ultra) | Mistral 5 Flash Preview (422B) | **7.9 months** (240 days) | 23 Apr 2026 (GPT-5.5 Pro) | 2.9 to 20.1 months |
+| **Any size** (datacenter hardware) | Kimi K3.1 Pro (2.8T) | **7.9 months** (240 days) | 23 Apr 2026 (GPT-5.5 Pro) | 2.9 to 13.0 months |
 
-As of 18 Dec 2026. Closed frontier: GPT-6.3 Astra (OpenAI). The headline column uses the [Epoch Capabilities Index](https://epoch.ai/eci); the last column spans every scale tracked, including [LMArena](https://lmarena.ai) votes and single benchmarks.
+As of 19 Dec 2026. Closed frontier: GPT-6.3 Astra (OpenAI). The headline column uses the [Epoch Capabilities Index](https://epoch.ai/eci); the last column spans every scale tracked, including [LMArena](https://lmarena.ai) votes and single benchmarks.
 <!-- gap:end -->
 
 A scheduled GitHub Action rewrites this table every day.

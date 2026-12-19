@@ -7,3 +7,7 @@ date,tier,lag_days,model,score,matched_model,matched_released
 2026-12-18,128gb,395,Inkling 2 Mini,151.6,Gemini 3 Pro,2025-11-18
 2026-12-18,512gb,288,DeepSeek V4.1 Flash 1017,158.9,GPT-5.4 Pro,2026-03-05
 2026-12-18,any,239,Kimi K3.1 Pro,160.9,GPT-5.5 Pro,2026-04-23
+2026-12-19,32gb,396,Inkling 2 Mini,151.5,Gemini 3 Pro,2025-11-18
+2026-12-19,128gb,396,Inkling 2 Mini,151.5,Gemini 3 Pro,2025-11-18
+2026-12-19,512gb,240,Mistral 5 Flash Preview,160.4,GPT-5.5 Pro,2026-04-23
+2026-12-19,any,240,Kimi K3.1 Pro,161.1,GPT-5.5 Pro,2026-04-23

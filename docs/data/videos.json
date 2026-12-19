@@ -5232,5 +5232,69 @@
       "Documents": null,
       "Agents": null
     }
+  },
+  {
+    "id": "WGNpdvnwR7o",
+    "title": "LLama 2 LLM for PDF Invoice Data Extraction",
+    "channel": "Andrej Baranovskij",
+    "collected": "2026-12-19",
+    "url": "https://www.youtube.com/watch?v=WGNpdvnwR7o",
+    "characters": 6879,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "9RERupqcFL4",
+    "title": "Invoice Data Processing with Mistral LLM on Local CPU",
+    "channel": "Andrej Baranovskij",
+    "collected": "2026-12-19",
+    "url": "https://www.youtube.com/watch?v=9RERupqcFL4",
+    "characters": 10376,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "oF7FRbJuIA8",
+    "title": "New Mistral OCR-3 Model Handles ANY Document! | n8n",
+    "channel": "Maksims Sics",
+    "collected": "2026-12-19",
+    "url": "https://www.youtube.com/watch?v=oF7FRbJuIA8",
+    "characters": 20945,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null
+    }
+  },
+  {
+    "id": "vorUWHEAid0",
+    "title": "We Tested Free Local AI on Messy Scans, Images & PDFs ...",
+    "channel": "AmbaTube",
+    "collected": "2026-12-19",
+    "url": "https://www.youtube.com/watch?v=vorUWHEAid0",
+    "characters": 3658,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Agents": null,
+      "Mac mini": null,
+      "Ollama": null
+    }
   }
 ]
