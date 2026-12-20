@@ -5296,5 +5296,19 @@
       "Mac mini": null,
       "Ollama": null
     }
+  },
+  {
+    "id": "9p4MPuzNyQI",
+    "title": "End to End Build AI Agent That Understands Excel Files",
+    "channel": "PyRuntime",
+    "collected": "2026-12-20",
+    "url": "https://www.youtube.com/watch?v=9p4MPuzNyQI",
+    "characters": 22386,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Spreadsheets": null
+    }
   }
 ]

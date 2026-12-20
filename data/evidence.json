@@ -1,6 +1,6 @@
 {
  "about": "Hands-on tests of the models this project tracks, found by web search. Each entry links to its source; the summary line is this project's own wording of what the search result says. Entries marked \"firecrawl\" were collected automatically by localgap/evidence.py.",
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "models": {
   "Qwen 3.8 27B": [
    {
@@ -218,6 +218,8 @@
   ]
  },
  "searched": {
-  "medgemma-2-26B-A4B-it": "2026-12-17"
+  "medgemma-2-26B-A4B-it": "2026-12-17",
+  "Mistral 5 Flash Preview": "2026-12-20",
+  "NemoChonk-Nano-95B-A7B-Preview": "2026-12-20"
  }
 }
