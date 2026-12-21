@@ -5310,5 +5310,50 @@
     "topics": {
       "Spreadsheets": null
     }
+  },
+  {
+    "id": "pTaSDVz0gok",
+    "title": "EASIEST Way to Fine-Tune a LLM and Use It With Ollama",
+    "channel": "Tech With Tim",
+    "collected": "2026-12-21",
+    "url": "https://www.youtube.com/watch?v=pTaSDVz0gok",
+    "characters": 26468,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "XT4cVBzbpnE",
+    "title": "Ollama vs LM Studio: Which Local AI Tool Is Winner in 2026?",
+    "channel": "Amir Tutorial",
+    "collected": "2026-12-21",
+    "url": "https://www.youtube.com/watch?v=XT4cVBzbpnE",
+    "characters": 4211,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "iIWbhwLyDQQ",
+    "title": "Completely LOCAL and OFFLINE RAG (Retrieval ...",
+    "channel": "Emporium of the Arcane",
+    "collected": "2026-12-21",
+    "url": "https://www.youtube.com/watch?v=iIWbhwLyDQQ",
+    "characters": 3549,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null
+    }
   }
 ]

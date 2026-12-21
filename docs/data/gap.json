@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "generated_at": "2026-12-20T12:43:38Z",
- "as_of": "2026-12-20",
+ "generated_at": "2026-12-21T15:55:20Z",
+ "as_of": "2026-12-21",
  "data_through": "2026-12-17",
  "method": {
   "index": "Epoch Capabilities Index (ECI)",
@@ -167,8 +167,8 @@
    "memory_gb": 32,
    "max_params_b": 45.3,
    "now": {
-    "lag_days": 397,
-    "lag_months": 13.0,
+    "lag_days": 398,
+    "lag_months": 13.1,
     "lag_at_release_days": 367,
     "points_behind": 23.2,
     "model": {
@@ -185,15 +185,15 @@
      "released": "2025-11-18"
     }
    },
-   "summary": "The strongest open-weight model that fits in 32 GB is Inkling 2 Mini (26B parameters, released 20 Nov 2026). Closed models first reached its score on 18 Nov 2025 with Gemini 3 Pro, 397 days ago.",
+   "summary": "The strongest open-weight model that fits in 32 GB is Inkling 2 Mini (26B parameters, released 20 Nov 2026). Closed models first reached its score on 18 Nov 2025 with Gemini 3 Pro, 398 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 397,
-     "lag_months": 13.0,
+     "lag_days": 398,
+     "lag_months": 13.1,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -209,7 +209,7 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 563,
+     "lag_days": 564,
      "lag_months": 18.5,
      "model": {
       "name": "Gemma 4 31B",
@@ -227,7 +227,7 @@
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "Qwen3.8-27B",
@@ -245,8 +245,8 @@
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 290,
-     "lag_months": 9.5,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -262,16 +262,16 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 500,
-     "lag_months": 16.4,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
-      "name": "Qwen4-35B-A3B",
-      "params_b": 35.0,
-      "released": "2026-12-04"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
-      "name": "GPT-5",
-      "released": "2025-08-07"
+      "name": "GPT-5.4 Pro",
+      "released": "2026-03-05"
      }
     },
     {
@@ -279,16 +279,16 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 500,
-     "lag_months": 16.4,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
-      "name": "Qwen4-35B-A3B",
-      "params_b": 35.0,
-      "released": "2026-12-04"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
-      "name": "GPT-5",
-      "released": "2025-08-07"
+      "name": "GPT-5.4 Pro",
+      "released": "2026-03-05"
      }
     },
     {
@@ -296,16 +296,16 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 290,
-     "lag_months": 9.5,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
-      "name": "Qwen4-35B-A3B",
-      "params_b": 35.0,
-      "released": "2026-12-04"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
-      "name": "GPT-5.4",
-      "released": "2026-03-05"
+      "name": "GPT-5.5",
+      "released": "2026-04-23"
      }
     },
     {
@@ -313,8 +313,8 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 500,
-     "lag_months": 16.4,
+     "lag_days": 501,
+     "lag_months": 16.5,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -330,12 +330,12 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 397,
-     "lag_months": 13.0,
+     "lag_days": 398,
+     "lag_months": 13.1,
      "model": {
-      "name": "Qwen 3.8 27B",
-      "params_b": 27.0,
-      "released": "2026-08-14"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
       "name": "Gemini 3 Pro",
@@ -347,7 +347,7 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 374,
+     "lag_days": 375,
      "lag_months": 12.3,
      "model": {
       "name": "Inkling 2 Mini",
@@ -364,7 +364,7 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 563,
+     "lag_days": 564,
      "lag_months": 18.5,
      "model": {
       "name": "Qwen 3.8 27B",
@@ -381,7 +381,7 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 866,
+     "lag_days": 867,
      "lag_months": 28.5,
      "model": {
       "name": "Qwen4-35B-A3B",
@@ -580,8 +580,8 @@
    "memory_gb": 128,
    "max_params_b": 181.3,
    "now": {
-    "lag_days": 397,
-    "lag_months": 13.0,
+    "lag_days": 398,
+    "lag_months": 13.1,
     "lag_at_release_days": 367,
     "points_behind": 23.2,
     "model": {
@@ -598,15 +598,15 @@
      "released": "2025-11-18"
     }
    },
-   "summary": "The strongest open-weight model that fits in 128 GB is Inkling 2 Mini (26B parameters, released 20 Nov 2026). Closed models first reached its score on 18 Nov 2025 with Gemini 3 Pro, 397 days ago.",
+   "summary": "The strongest open-weight model that fits in 128 GB is Inkling 2 Mini (26B parameters, released 20 Nov 2026). Closed models first reached its score on 18 Nov 2025 with Gemini 3 Pro, 398 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 397,
-     "lag_months": 13.0,
+     "lag_days": 398,
+     "lag_months": 13.1,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -622,7 +622,7 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 563,
+     "lag_days": 564,
      "lag_months": 18.5,
      "model": {
       "name": "Gemma 4 31B",
@@ -640,7 +640,7 @@
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 149,
+     "lag_days": 150,
      "lag_months": 4.9,
      "model": {
       "name": "Qwen3.8-Flash-Next",
@@ -658,8 +658,8 @@
      "label": "Code a maintainer would merge (FrontierCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 318,
-     "lag_months": 10.4,
+     "lag_days": 319,
+     "lag_months": 10.5,
      "model": {
       "name": "Mistral Medium 3.5",
       "params_b": 128.0,
@@ -675,8 +675,8 @@
      "label": "Machine-learning code (WeirdML)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 613,
-     "lag_months": 20.1,
+     "lag_days": 614,
+     "lag_months": 20.2,
      "model": {
       "name": "Gemma 4 31B IT",
       "params_b": 31.0,
@@ -692,8 +692,8 @@
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 290,
-     "lag_months": 9.5,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -709,16 +709,16 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 500,
-     "lag_months": 16.4,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
-      "name": "Qwen4-35B-A3B",
-      "params_b": 35.0,
-      "released": "2026-12-04"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
-      "name": "GPT-5",
-      "released": "2025-08-07"
+      "name": "GPT-5.4 Pro",
+      "released": "2026-03-05"
      }
     },
     {
@@ -726,16 +726,16 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 500,
-     "lag_months": 16.4,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
-      "name": "Qwen4-35B-A3B",
-      "params_b": 35.0,
-      "released": "2026-12-04"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
-      "name": "GPT-5",
-      "released": "2025-08-07"
+      "name": "GPT-5.4 Pro",
+      "released": "2026-03-05"
      }
     },
     {
@@ -743,16 +743,16 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 290,
-     "lag_months": 9.5,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
-      "name": "Qwen4-35B-A3B",
-      "params_b": 35.0,
-      "released": "2026-12-04"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
-      "name": "GPT-5.4",
-      "released": "2026-03-05"
+      "name": "GPT-5.5",
+      "released": "2026-04-23"
      }
     },
     {
@@ -760,8 +760,8 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 500,
-     "lag_months": 16.4,
+     "lag_days": 501,
+     "lag_months": 16.5,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -777,12 +777,12 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 397,
-     "lag_months": 13.0,
+     "lag_days": 398,
+     "lag_months": 13.1,
      "model": {
-      "name": "Qwen 3.8 27B",
-      "params_b": 27.0,
-      "released": "2026-08-14"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
       "name": "Gemini 3 Pro",
@@ -794,7 +794,7 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 374,
+     "lag_days": 375,
      "lag_months": 12.3,
      "model": {
       "name": "Inkling 2 Mini",
@@ -811,7 +811,7 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 563,
+     "lag_days": 564,
      "lag_months": 18.5,
      "model": {
       "name": "Qwen 3.8 27B",
@@ -828,7 +828,7 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 866,
+     "lag_days": 867,
      "lag_months": 28.5,
      "model": {
       "name": "Qwen4-35B-A3B",
@@ -1051,8 +1051,8 @@
    "memory_gb": 512,
    "max_params_b": 725.3,
    "now": {
-    "lag_days": 241,
-    "lag_months": 7.9,
+    "lag_days": 242,
+    "lag_months": 8.0,
     "lag_at_release_days": 238,
     "points_behind": 14.3,
     "model": {
@@ -1069,15 +1069,15 @@
      "released": "2026-04-23"
     }
    },
-   "summary": "The strongest open-weight model that fits in 512 GB is Mistral 5 Flash Preview (422B parameters, released 17 Dec 2026). Closed models first reached its score on 23 Apr 2026 with GPT-5.5 Pro, 241 days ago.",
+   "summary": "The strongest open-weight model that fits in 512 GB is Mistral 5 Flash Preview (422B parameters, released 17 Dec 2026). Closed models first reached its score on 23 Apr 2026 with GPT-5.5 Pro, 242 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 241,
-     "lag_months": 7.9,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
       "name": "Mistral 5 Flash Preview",
       "params_b": 422.1,
@@ -1093,8 +1093,8 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 397,
-     "lag_months": 13.0,
+     "lag_days": 398,
+     "lag_months": 13.1,
      "model": {
       "name": "GLM-5.3-Flash",
       "params_b": 320.0,
@@ -1111,7 +1111,7 @@
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 110,
+     "lag_days": 111,
      "lag_months": 3.6,
      "model": {
       "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
@@ -1129,7 +1129,7 @@
      "label": "Code a maintainer would merge (FrontierCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 206,
+     "lag_days": 207,
      "lag_months": 6.8,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1146,7 +1146,7 @@
      "label": "Day-long engineering tasks (FrontierSWE)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "Inkling 2 Small",
@@ -1163,7 +1163,7 @@
      "label": "Rebuilding whole programs (MirrorCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 206,
+     "lag_days": 207,
      "lag_months": 6.8,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1180,7 +1180,7 @@
      "label": "Machine-learning code (WeirdML v3)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1197,7 +1197,7 @@
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 90,
+     "lag_days": 91,
      "lag_months": 3.0,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1214,7 +1214,7 @@
      "label": "Paid freelance projects (Remote Labor Index)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1231,7 +1231,7 @@
      "label": "Fine-tuning other models (PostTrainBench)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "GLM-5.3-Flash",
@@ -1248,8 +1248,8 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 290,
-     "lag_months": 9.5,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
       "name": "Mistral 5 Flash Preview",
       "params_b": 422.1,
@@ -1265,8 +1265,8 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 290,
-     "lag_months": 9.5,
+     "lag_days": 291,
+     "lag_months": 9.6,
      "model": {
       "name": "Mistral 5 Flash Preview",
       "params_b": 422.1,
@@ -1282,8 +1282,8 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 241,
-     "lag_months": 7.9,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
       "name": "Mistral 5 Flash Preview",
       "params_b": 422.1,
@@ -1299,7 +1299,7 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 206,
+     "lag_days": 207,
      "lag_months": 6.8,
      "model": {
       "name": "MiMo-V2.6 Flash",
@@ -1316,7 +1316,7 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 304,
+     "lag_days": 305,
      "lag_months": 10.0,
      "model": {
       "name": "Mistral 5 Flash Preview",
@@ -1333,8 +1333,8 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 311,
-     "lag_months": 10.2,
+     "lag_days": 312,
+     "lag_months": 10.3,
      "model": {
       "name": "Inkling 2 Small",
       "params_b": 594.0,
@@ -1350,8 +1350,8 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 397,
-     "lag_months": 13.0,
+     "lag_days": 398,
+     "lag_months": 13.1,
      "model": {
       "name": "DeepSeek V4.1 Flash",
       "params_b": 552.0,
@@ -1367,8 +1367,8 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 613,
-     "lag_months": 20.1,
+     "lag_days": 614,
+     "lag_months": 20.2,
      "model": {
       "name": "DeepSeek V4.1 Flash",
       "params_b": 552.0,
@@ -1390,9 +1390,9 @@
     "max": {
      "id": "bench-simpleqa-verified",
      "label": "Facts from memory, no search (SimpleQA Verified)",
-     "lag_months": 20.1
+     "lag_months": 20.2
     },
-    "text": "Across 18 separate scales the gap runs from 3.0 months (professional services work) to 20.1 months (facts from memory, no search)."
+    "text": "Across 18 separate scales the gap runs from 3.0 months (professional services work) to 20.2 months (facts from memory, no search)."
    },
    "evidence": [],
    "segments": [
@@ -1581,8 +1581,8 @@
    "memory_gb": null,
    "max_params_b": null,
    "now": {
-    "lag_days": 241,
-    "lag_months": 7.9,
+    "lag_days": 242,
+    "lag_months": 8.0,
     "lag_at_release_days": 183,
     "points_behind": 13.6,
     "model": {
@@ -1599,15 +1599,15 @@
      "released": "2026-04-23"
     }
    },
-   "summary": "The strongest open-weight model of any size is Kimi K3.1 Pro (2.8T parameters, released 23 Oct 2026). It is too large for a 512 GB machine. Closed models first reached its score on 23 Apr 2026 with GPT-5.5 Pro, 241 days ago.",
+   "summary": "The strongest open-weight model of any size is Kimi K3.1 Pro (2.8T parameters, released 23 Oct 2026). It is too large for a 512 GB machine. Closed models first reached its score on 23 Apr 2026 with GPT-5.5 Pro, 242 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 241,
-     "lag_months": 7.9,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
       "name": "Kimi K3.1 Pro",
       "params_b": 2800.0,
@@ -1623,8 +1623,8 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 318,
-     "lag_months": 10.4,
+     "lag_days": 319,
+     "lag_months": 10.5,
      "model": {
       "name": "MiMo-V2.6-Pro",
       "params_b": 1020.0,
@@ -1641,7 +1641,7 @@
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 110,
+     "lag_days": 111,
      "lag_months": 3.6,
      "model": {
       "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
@@ -1659,7 +1659,7 @@
      "label": "Code a maintainer would merge (FrontierCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 206,
+     "lag_days": 207,
      "lag_months": 6.8,
      "model": {
       "name": "Kimi K3",
@@ -1676,7 +1676,7 @@
      "label": "Day-long engineering tasks (FrontierSWE)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "GLM-5.3",
@@ -1693,7 +1693,7 @@
      "label": "Rebuilding whole programs (MirrorCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 206,
+     "lag_days": 207,
      "lag_months": 6.8,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1710,7 +1710,7 @@
      "label": "Machine-learning code (WeirdML v3)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1727,7 +1727,7 @@
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 90,
+     "lag_days": 91,
      "lag_months": 3.0,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1744,7 +1744,7 @@
      "label": "Paid freelance projects (Remote Labor Index)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1761,7 +1761,7 @@
      "label": "Fine-tuning other models (PostTrainBench)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "GLM-5.3-Flash",
@@ -1778,8 +1778,8 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 241,
-     "lag_months": 7.9,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
       "name": "Tencent Hy4",
       "params_b": 771.23,
@@ -1795,8 +1795,8 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 241,
-     "lag_months": 7.9,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
       "name": "Kimi K3.1 Pro",
       "params_b": 2800.0,
@@ -1812,8 +1812,8 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 241,
-     "lag_months": 7.9,
+     "lag_days": 242,
+     "lag_months": 8.0,
      "model": {
       "name": "Kimi K3.1 Pro",
       "params_b": 2800.0,
@@ -1829,7 +1829,7 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 194,
+     "lag_days": 195,
      "lag_months": 6.4,
      "model": {
       "name": "Kimi K3.1 Pro",
@@ -1846,7 +1846,7 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 304,
+     "lag_days": 305,
      "lag_months": 10.0,
      "model": {
       "name": "Kimi K3.1 Pro",
@@ -1863,8 +1863,8 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 311,
-     "lag_months": 10.2,
+     "lag_days": 312,
+     "lag_months": 10.3,
      "model": {
       "name": "Inkling 2 Small",
       "params_b": 594.0,
@@ -1880,8 +1880,8 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 397,
-     "lag_months": 13.0,
+     "lag_days": 398,
+     "lag_months": 13.1,
      "model": {
       "name": "DeepSeek V4.1 Flash",
       "params_b": 552.0,
@@ -1897,7 +1897,7 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 368,
+     "lag_days": 369,
      "lag_months": 12.1,
      "model": {
       "name": "Kimi K3.1 Pro",
@@ -1920,9 +1920,9 @@
     "max": {
      "id": "bench-simplebench",
      "label": "Trick questions (SimpleBench)",
-     "lag_months": 13.0
+     "lag_months": 13.1
     },
-    "text": "Across 18 separate scales the gap runs from 3.0 months (professional services work) to 13.0 months (trick questions)."
+    "text": "Across 18 separate scales the gap runs from 3.0 months (professional services work) to 13.1 months (trick questions)."
    },
    "evidence": [],
    "segments": [
