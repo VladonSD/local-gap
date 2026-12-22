@@ -7,16 +7,22 @@
 <link rel="stylesheet" href="../assets/reports.css"><script defer src="../assets/reports.js"></script></head>
 <body class="report"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="../">Local AI Gap</a><nav aria-label="Site"><a href="../">Gap</a><a href="../office/">Office</a><a href="../speed/">Speed</a><a href="../videos/" aria-current="page">Videos</a><a href="https://github.com/VladonSD/local-gap">GitHub</a></nav></header>
-<main id="main"><section><p class="eyebrow">214 channel names · 51 timed transcripts</p>
-    <h1>333 local AI videos indexed by topic</h1>
+<main id="main"><section><p class="eyebrow">216 channel names · 51 timed transcripts</p>
+    <h1>336 local AI videos indexed by topic</h1>
     <p class="lede">Find a demo by hardware, model or task. Linked times jump to the first caption line matching that topic. A mention alone tells you nothing about how well the model performed.</p>
     <p class="note">For results checked against the captions, see <a href="../speed/">speed readings</a> and <a href="../office/">office tasks</a>. Download the <a href="../data/videos.json">index (JSON)</a>.</p>
     <div class="filters"><label>Search videos<input type="search" placeholder="Try Qwen, Mac mini or OCR"></label>
     <label>Caption topic<select id="topic"><option value="">All topics</option><option>Agents</option><option>Documents</option><option>Email</option><option>Invoices &amp; OCR</option><option>MLX</option><option>Mac Studio</option><option>Mac mini</option><option>Meetings</option><option>Ollama</option><option>RTX</option><option>Speed</option><option>Spreadsheets</option></select></label>
     <label>Source<select id="source"><option value="">All transcripts</option><option value="YouTube">Timed captions</option><option value="Firecrawl">Firecrawl text</option></select></label></div>
-    <p class="note" id="count" role="status">333 videos</p>
+    <p class="note" id="count" role="status">336 videos</p>
     <details><summary>How the index works</summary><p>Firecrawl searches YouTube using 30 rotating queries plus a small seed list. We deduplicate by video ID and require at least 500 transcript characters. Topic rules scan only the caption body. Auto captions may contain errors. Firecrawl text has no timecodes. We publish metadata and matches only. This sample includes tutorials, reviews and potentially sponsored videos.</p></details>
-    <ul class="library"><li data-topics="Documents|Spreadsheets|Agents|RTX" data-source="Firecrawl">
+    <ul class="library"><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>Eric Tech · Firecrawl · 19,292 characters</small>
+        <a href="https://www.youtube.com/watch?v=FHzWptAH9V0">LM Studio Is Getting Insane — Master Local AI Now</a><div>Documents · Agents</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
+        <small>PRP Coding · Firecrawl · 6,753 characters</small>
+        <a href="https://www.youtube.com/watch?v=HTH7hQnfUGQ">Claude Code for FREE with LM Studio &amp; Qwen3-Coder ...</a><div>Documents · Agents</div></li><li data-topics="Speed" data-source="Firecrawl">
+        <small>Prompt Engineer 48 · Firecrawl · 6,916 characters</small>
+        <a href="https://www.youtube.com/watch?v=hWE4Atdehic">LM Studio MTP — Unlock 25% Faster Local LLM Speed ...</a><div>Speed</div></li><li data-topics="Documents|Spreadsheets|Agents|RTX" data-source="Firecrawl">
         <small>Tech With Tim · Firecrawl · 26,468 characters</small>
         <a href="https://www.youtube.com/watch?v=pTaSDVz0gok">EASIEST Way to Fine-Tune a LLM and Use It With Ollama</a><div>Documents · Spreadsheets · Agents · RTX</div></li><li data-topics="Speed" data-source="Firecrawl">
         <small>Amir Tutorial · Firecrawl · 4,211 characters</small>

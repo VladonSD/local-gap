@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2026-12-21T15:55:20Z",
- "as_of": "2026-12-21",
- "data_through": "2026-12-17",
+ "generated_at": "2026-12-22T14:27:49Z",
+ "as_of": "2026-12-22",
+ "data_through": "2026-12-18",
  "method": {
   "index": "Epoch Capabilities Index (ECI)",
   "rule": "days since a closed-weight model first scored at least as high",
@@ -10,13 +10,13 @@
   "headroom": 0.15
  },
  "counts": {
-  "open": 120,
-  "closed": 136
+  "open": 130,
+  "closed": 141
  },
  "frontier": {
   "name": "GPT-6.3 Astra",
   "org": "OpenAI",
-  "score": 174.7,
+  "score": 174.8,
   "released": "2026-12-11"
  },
  "frontier_history": [
@@ -24,31 +24,31 @@
    "date": "2023-03-14",
    "model": "GPT-4 (Mar 2023)",
    "org": "OpenAI",
-   "score": 121.6
+   "score": 122.8
   },
   {
    "date": "2024-01-25",
    "model": "GPT-4 Turbo (Nov 2023)",
    "org": "OpenAI",
-   "score": 124.8
+   "score": 125.0
   },
   {
    "date": "2024-02-29",
    "model": "Claude 3 Opus",
    "org": "Anthropic",
-   "score": 125.7
+   "score": 125.9
   },
   {
    "date": "2024-04-09",
    "model": "GPT-4 Turbo (Apr 2024)",
    "org": "OpenAI",
-   "score": 125.9
+   "score": 126.3
   },
   {
    "date": "2024-05-13",
    "model": "GPT-4o (May 2024)",
    "org": "OpenAI",
-   "score": 128.1
+   "score": 128.6
   },
   {
    "date": "2024-06-20",
@@ -60,31 +60,37 @@
    "date": "2024-09-12",
    "model": "o1-mini",
    "org": "OpenAI",
-   "score": 135.4
+   "score": 135.2
   },
   {
    "date": "2024-12-17",
    "model": "o1",
    "org": "OpenAI",
+   "score": 141.1
+  },
+  {
+   "date": "2025-02-24",
+   "model": "Claude 3.7 Sonnet",
+   "org": "Anthropic",
    "score": 141.3
   },
   {
    "date": "2025-03-31",
    "model": "Gemini 2.5 Pro (Mar 2025)",
    "org": "Google DeepMind",
-   "score": 144.1
+   "score": 144.3
   },
   {
    "date": "2025-04-16",
    "model": "o3",
    "org": "OpenAI",
-   "score": 147.0
+   "score": 146.9
   },
   {
    "date": "2025-06-10",
    "model": "o3-pro",
    "org": "OpenAI",
-   "score": 147.4
+   "score": 147.3
   },
   {
    "date": "2025-08-07",
@@ -96,67 +102,67 @@
    "date": "2025-10-07",
    "model": "GPT-5 Pro",
    "org": "OpenAI",
-   "score": 151.3
+   "score": 151.5
   },
   {
    "date": "2025-11-18",
    "model": "Gemini 3 Pro",
    "org": "Google DeepMind",
-   "score": 153.0
+   "score": 152.7
   },
   {
    "date": "2025-12-11",
    "model": "GPT-5.2 Pro",
    "org": "OpenAI",
-   "score": 157.4
+   "score": 157.2
   },
   {
    "date": "2026-03-05",
    "model": "GPT-5.4 Pro",
    "org": "OpenAI",
-   "score": 160.3
+   "score": 160.2
   },
   {
    "date": "2026-04-23",
    "model": "GPT-5.5 Pro",
    "org": "OpenAI",
-   "score": 162.8
+   "score": 163.0
   },
   {
    "date": "2026-06-09",
    "model": "Claude Fable 5",
    "org": "Anthropic",
-   "score": 164.0
+   "score": 163.6
   },
   {
    "date": "2026-07-24",
    "model": "Claude Opus 5",
    "org": "Anthropic",
-   "score": 164.4
+   "score": 164.2
   },
   {
    "date": "2026-09-01",
    "model": "Claude Fable 5.1",
    "org": "Anthropic",
-   "score": 166.4
+   "score": 166.2
   },
   {
    "date": "2026-09-03",
    "model": "GPT-6 Astra",
    "org": "OpenAI",
-   "score": 169.1
+   "score": 169.4
   },
   {
    "date": "2026-11-09",
    "model": "Claude Fable 5.2",
    "org": "Anthropic",
-   "score": 172.5
+   "score": 172.1
   },
   {
    "date": "2026-12-11",
    "model": "GPT-6.3 Astra",
    "org": "OpenAI",
-   "score": 174.7
+   "score": 174.8
   }
  ],
  "tiers": [
@@ -167,41 +173,41 @@
    "memory_gb": 32,
    "max_params_b": 45.3,
    "now": {
-    "lag_days": 398,
-    "lag_months": 13.1,
-    "lag_at_release_days": 367,
-    "points_behind": 23.2,
+    "lag_days": 376,
+    "lag_months": 12.4,
+    "lag_at_release_days": 372,
+    "points_behind": 18.4,
     "model": {
-     "name": "Inkling 2 Mini",
-     "org": "Thinking Machines",
-     "score": 151.5,
-     "released": "2026-11-20",
-     "params_b": 26.4
+     "name": "Muse Glimmer 1.5",
+     "org": "Meta AI",
+     "score": 156.3,
+     "released": "2026-12-18",
+     "params_b": 30.0
     },
     "matched": {
-     "name": "Gemini 3 Pro",
-     "org": "Google DeepMind",
-     "score": 153.0,
-     "released": "2025-11-18"
+     "name": "GPT-5.2 Pro",
+     "org": "OpenAI",
+     "score": 157.2,
+     "released": "2025-12-11"
     }
    },
-   "summary": "The strongest open-weight model that fits in 32 GB is Inkling 2 Mini (26B parameters, released 20 Nov 2026). Closed models first reached its score on 18 Nov 2025 with Gemini 3 Pro, 398 days ago.",
+   "summary": "The strongest open-weight model that fits in 32 GB is Muse Glimmer 1.5 (30B parameters, released 18 Dec 2026). Closed models first reached its score on 11 Dec 2025 with GPT-5.2 Pro, 376 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 398,
-     "lag_months": 13.1,
+     "lag_days": 376,
+     "lag_months": 12.4,
      "model": {
-      "name": "Inkling 2 Mini",
-      "params_b": 26.4,
-      "released": "2026-11-20"
+      "name": "Muse Glimmer 1.5",
+      "params_b": 30.0,
+      "released": "2026-12-18"
      },
      "matched": {
-      "name": "Gemini 3 Pro",
-      "released": "2025-11-18"
+      "name": "GPT-5.2 Pro",
+      "released": "2025-12-11"
      }
     },
     {
@@ -209,25 +215,25 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 564,
-     "lag_months": 18.5,
+     "lag_days": 565,
+     "lag_months": 18.6,
      "model": {
       "name": "Gemma 4 31B",
       "params_b": 31.0,
-      "released": "2026-12-18"
+      "released": "2026-12-20"
      },
      "matched": {
       "name": "Gemini 2.5 Pro",
       "released": "2025-06-05"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-20"
     },
     {
      "id": "arena-webdev",
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "Qwen3.8-27B",
@@ -238,14 +244,14 @@
       "name": "Claude Fable 5 (High)",
       "released": "2026-06-09"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-21"
     },
     {
      "id": "bench-apex-agents",
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
       "name": "Inkling 2 Mini",
@@ -262,7 +268,7 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
       "name": "Muse Glimmer 1.5",
@@ -279,7 +285,7 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
       "name": "Muse Glimmer 1.5",
@@ -296,7 +302,7 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 242,
+     "lag_days": 243,
      "lag_months": 8.0,
      "model": {
       "name": "Muse Glimmer 1.5",
@@ -313,7 +319,7 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 501,
+     "lag_days": 502,
      "lag_months": 16.5,
      "model": {
       "name": "Inkling 2 Mini",
@@ -330,7 +336,7 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 398,
+     "lag_days": 399,
      "lag_months": 13.1,
      "model": {
       "name": "Muse Glimmer 1.5",
@@ -347,8 +353,8 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 375,
-     "lag_months": 12.3,
+     "lag_days": 376,
+     "lag_months": 12.4,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -364,8 +370,8 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 564,
-     "lag_months": 18.5,
+     "lag_days": 565,
+     "lag_months": 18.6,
      "model": {
       "name": "Qwen 3.8 27B",
       "params_b": 27.0,
@@ -381,7 +387,7 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 867,
+     "lag_days": 868,
      "lag_months": 28.5,
      "model": {
       "name": "Qwen4-35B-A3B",
@@ -408,46 +414,13 @@
     },
     "text": "Across 12 separate scales the gap runs from 6.4 months (web apps, by human vote) to 28.5 months (facts from memory, no search)."
    },
-   "evidence": [
-    {
-     "url": "https://pub.towardsai.net/inkling-2-mini-vs-qwen3-8-27b-on-a-mac-which-local-llm-to-run-from-16gb-to-128gb-2026-0adf45df848c",
-     "title": "Inkling 2 Mini vs Qwen3.8-27B on a Mac: which local LLM to run from 16GB to 128GB (2026)",
-     "site": "pub.towardsai.net",
-     "published": null,
-     "hardware": "Macs from 16 GB to 128 GB",
-     "quant": "",
-     "speed": "",
-     "summary": "Same memory need and the same independent score as Qwen3.8-27B; its speed lead goes away once draft models are switched on.",
-     "collected": "2026-12-17",
-     "by": "search"
-    },
-    {
-     "url": "https://news.ycombinator.com/item?id=50581260",
-     "title": "Inkling 2 Mini (discussion)",
-     "site": "news.ycombinator.com",
-     "published": null,
-     "hardware": "MacBook Pro M1 Pro, 32 GB",
-     "quant": "Q4 XL",
-     "speed": "about 10 tokens/s",
-     "summary": "Readers report that it works on a 32 GB laptop but sits at the edge of that much memory.",
-     "collected": "2026-12-17",
-     "by": "search"
-    }
-   ],
+   "evidence": [],
    "segments": [
     {
      "start": "2023-02-24",
      "model": "LLaMA-33B",
      "params_b": 32.5,
-     "score": 96.8,
-     "matched_model": "GPT-4 (Mar 2023)",
-     "matched_released": "2023-03-14"
-    },
-    {
-     "start": "2023-07-18",
-     "model": "Llama 2-13B",
-     "params_b": 13.0,
-     "score": 96.8,
+     "score": 95.7,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -455,7 +428,7 @@
      "start": "2023-09-24",
      "model": "Qwen-14B",
      "params_b": 14.0,
-     "score": 102.0,
+     "score": 101.1,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -463,23 +436,15 @@
      "start": "2023-09-27",
      "model": "Mistral 7B v0.1",
      "params_b": 7.0,
-     "score": 102.9,
+     "score": 102.3,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
     {
-     "start": "2024-02-21",
-     "model": "Gemma 7B",
-     "params_b": 8.54,
-     "score": 103.4,
-     "matched_model": "GPT-4 (Mar 2023)",
-     "matched_released": "2023-03-14"
-    },
-    {
-     "start": "2024-04-18",
-     "model": "Llama 3-8B",
-     "params_b": 8.0,
-     "score": 109.2,
+     "start": "2023-11-02",
+     "model": "Yi-34B",
+     "params_b": 34.0,
+     "score": 110.3,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -487,7 +452,7 @@
      "start": "2024-04-23",
      "model": "phi-3-small 7.4B",
      "params_b": 7.4,
-     "score": 116.3,
+     "score": 116.1,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -495,7 +460,7 @@
      "start": "2024-06-24",
      "model": "Gemma 2 27B",
      "params_b": 27.0,
-     "score": 118.8,
+     "score": 119.0,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -503,7 +468,7 @@
      "start": "2024-12-12",
      "model": "Phi-4",
      "params_b": 14.0,
-     "score": 129.4,
+     "score": 129.7,
      "matched_model": "Claude 3.5 Sonnet",
      "matched_released": "2024-06-20"
     },
@@ -511,7 +476,7 @@
      "start": "2025-03-05",
      "model": "QwQ-32B",
      "params_b": 32.5,
-     "score": 136.7,
+     "score": 136.4,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -519,7 +484,7 @@
      "start": "2025-04-29",
      "model": "Qwen3-32B",
      "params_b": 32.8,
-     "score": 137.1,
+     "score": 136.7,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -527,7 +492,7 @@
      "start": "2025-07-30",
      "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
      "params_b": 30.0,
-     "score": 138.6,
+     "score": 138.1,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -535,15 +500,15 @@
      "start": "2026-02-24",
      "model": "Qwen3.5-35B-A3B",
      "params_b": 35.0,
-     "score": 144.1,
-     "matched_model": "o3",
-     "matched_released": "2025-04-16"
+     "score": 143.9,
+     "matched_model": "Gemini 2.5 Pro (Mar 2025)",
+     "matched_released": "2025-03-31"
     },
     {
      "start": "2026-04-02",
      "model": "Gemma 4 31B IT",
      "params_b": 31.0,
-     "score": 146.5,
+     "score": 145.9,
      "matched_model": "o3",
      "matched_released": "2025-04-16"
     },
@@ -551,7 +516,7 @@
      "start": "2026-04-22",
      "model": "Qwen3.6 27B",
      "params_b": 27.0,
-     "score": 146.9,
+     "score": 146.7,
      "matched_model": "o3",
      "matched_released": "2025-04-16"
     },
@@ -559,17 +524,25 @@
      "start": "2026-08-14",
      "model": "Qwen 3.8 27B",
      "params_b": 27.0,
-     "score": 151.4,
-     "matched_model": "Gemini 3 Pro",
-     "matched_released": "2025-11-18"
+     "score": 150.7,
+     "matched_model": "GPT-5 Pro",
+     "matched_released": "2025-10-07"
     },
     {
      "start": "2026-11-20",
      "model": "Inkling 2 Mini",
      "params_b": 26.4,
-     "score": 151.5,
-     "matched_model": "Gemini 3 Pro",
-     "matched_released": "2025-11-18"
+     "score": 151.0,
+     "matched_model": "GPT-5 Pro",
+     "matched_released": "2025-10-07"
+    },
+    {
+     "start": "2026-12-18",
+     "model": "Muse Glimmer 1.5",
+     "params_b": 30.0,
+     "score": 156.3,
+     "matched_model": "GPT-5.2 Pro",
+     "matched_released": "2025-12-11"
     }
    ]
   },
@@ -580,41 +553,41 @@
    "memory_gb": 128,
    "max_params_b": 181.3,
    "now": {
-    "lag_days": 398,
-    "lag_months": 13.1,
-    "lag_at_release_days": 367,
-    "points_behind": 23.2,
+    "lag_days": 292,
+    "lag_months": 9.6,
+    "lag_at_release_days": 287,
+    "points_behind": 17.6,
     "model": {
-     "name": "Inkling 2 Mini",
-     "org": "Thinking Machines",
-     "score": 151.5,
-     "released": "2026-11-20",
-     "params_b": 26.4
+     "name": "Mistral 5 Nano Preview",
+     "org": "Mistral AI,Nvidia",
+     "score": 157.2,
+     "released": "2026-12-17",
+     "params_b": 95.2
     },
     "matched": {
-     "name": "Gemini 3 Pro",
-     "org": "Google DeepMind",
-     "score": 153.0,
-     "released": "2025-11-18"
+     "name": "GPT-5.4 Pro",
+     "org": "OpenAI",
+     "score": 160.2,
+     "released": "2026-03-05"
     }
    },
-   "summary": "The strongest open-weight model that fits in 128 GB is Inkling 2 Mini (26B parameters, released 20 Nov 2026). Closed models first reached its score on 18 Nov 2025 with Gemini 3 Pro, 398 days ago.",
+   "summary": "The strongest open-weight model that fits in 128 GB is Mistral 5 Nano Preview (95B parameters, released 17 Dec 2026). Closed models first reached its score on 5 Mar 2026 with GPT-5.4 Pro, 292 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 398,
-     "lag_months": 13.1,
+     "lag_days": 292,
+     "lag_months": 9.6,
      "model": {
-      "name": "Inkling 2 Mini",
-      "params_b": 26.4,
-      "released": "2026-11-20"
+      "name": "Mistral 5 Nano Preview",
+      "params_b": 95.2,
+      "released": "2026-12-17"
      },
      "matched": {
-      "name": "Gemini 3 Pro",
-      "released": "2025-11-18"
+      "name": "GPT-5.4 Pro",
+      "released": "2026-03-05"
      }
     },
     {
@@ -622,43 +595,43 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 564,
-     "lag_months": 18.5,
+     "lag_days": 565,
+     "lag_months": 18.6,
      "model": {
       "name": "Gemma 4 31B",
       "params_b": 31.0,
-      "released": "2026-12-18"
+      "released": "2026-12-20"
      },
      "matched": {
       "name": "Gemini 2.5 Pro",
       "released": "2025-06-05"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-20"
     },
     {
      "id": "arena-webdev",
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 150,
-     "lag_months": 4.9,
+     "lag_days": 151,
+     "lag_months": 5.0,
      "model": {
       "name": "Qwen3.8-Flash-Next",
       "params_b": 180.0,
-      "released": "2026-12-18"
+      "released": "2026-12-21"
      },
      "matched": {
       "name": "Claude Opus 5 (Max)",
       "released": "2026-07-24"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-21"
     },
     {
      "id": "bench-frontiercode",
      "label": "Code a maintainer would merge (FrontierCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 319,
+     "lag_days": 320,
      "lag_months": 10.5,
      "model": {
       "name": "Mistral Medium 3.5",
@@ -675,7 +648,7 @@
      "label": "Machine-learning code (WeirdML)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 614,
+     "lag_days": 615,
      "lag_months": 20.2,
      "model": {
       "name": "Gemma 4 31B IT",
@@ -692,7 +665,7 @@
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
       "name": "Inkling 2 Mini",
@@ -709,12 +682,12 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
-      "name": "Muse Glimmer 1.5",
-      "params_b": 30.0,
-      "released": "2026-12-18"
+      "name": "Mistral 5 Nano Preview",
+      "params_b": 95.2,
+      "released": "2026-12-17"
      },
      "matched": {
       "name": "GPT-5.4 Pro",
@@ -726,7 +699,7 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
       "name": "Muse Glimmer 1.5",
@@ -743,12 +716,12 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 242,
+     "lag_days": 243,
      "lag_months": 8.0,
      "model": {
-      "name": "Muse Glimmer 1.5",
-      "params_b": 30.0,
-      "released": "2026-12-18"
+      "name": "Mistral 5 Nano Preview",
+      "params_b": 95.2,
+      "released": "2026-12-17"
      },
      "matched": {
       "name": "GPT-5.5",
@@ -760,7 +733,7 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 501,
+     "lag_days": 502,
      "lag_months": 16.5,
      "model": {
       "name": "Inkling 2 Mini",
@@ -777,12 +750,12 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 398,
+     "lag_days": 399,
      "lag_months": 13.1,
      "model": {
-      "name": "Muse Glimmer 1.5",
-      "params_b": 30.0,
-      "released": "2026-12-18"
+      "name": "Mistral 5 Nano Preview",
+      "params_b": 95.2,
+      "released": "2026-12-17"
      },
      "matched": {
       "name": "Gemini 3 Pro",
@@ -794,8 +767,8 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 375,
-     "lag_months": 12.3,
+     "lag_days": 376,
+     "lag_months": 12.4,
      "model": {
       "name": "Inkling 2 Mini",
       "params_b": 26.4,
@@ -811,8 +784,8 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 564,
-     "lag_months": 18.5,
+     "lag_days": 565,
+     "lag_months": 18.6,
      "model": {
       "name": "Qwen 3.8 27B",
       "params_b": 27.0,
@@ -828,12 +801,12 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 867,
+     "lag_days": 868,
      "lag_months": 28.5,
      "model": {
-      "name": "Qwen4-35B-A3B",
-      "params_b": 35.0,
-      "released": "2026-12-04"
+      "name": "Mistral 5 Nano Preview",
+      "params_b": 95.2,
+      "released": "2026-12-17"
      },
      "matched": {
       "name": "GPT-4o (Aug 2024)",
@@ -846,47 +819,22 @@
     "min": {
      "id": "arena-webdev",
      "label": "Web apps, human votes (LMArena WebDev)",
-     "lag_months": 4.9
+     "lag_months": 5.0
     },
     "max": {
      "id": "bench-simpleqa-verified",
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "lag_months": 28.5
     },
-    "text": "Across 14 separate scales the gap runs from 4.9 months (web apps, by human vote) to 28.5 months (facts from memory, no search)."
+    "text": "Across 14 separate scales the gap runs from 5.0 months (web apps, by human vote) to 28.5 months (facts from memory, no search)."
    },
-   "evidence": [
-    {
-     "url": "https://pub.towardsai.net/inkling-2-mini-vs-qwen3-8-27b-on-a-mac-which-local-llm-to-run-from-16gb-to-128gb-2026-0adf45df848c",
-     "title": "Inkling 2 Mini vs Qwen3.8-27B on a Mac: which local LLM to run from 16GB to 128GB (2026)",
-     "site": "pub.towardsai.net",
-     "published": null,
-     "hardware": "Macs from 16 GB to 128 GB",
-     "quant": "",
-     "speed": "",
-     "summary": "Same memory need and the same independent score as Qwen3.8-27B; its speed lead goes away once draft models are switched on.",
-     "collected": "2026-12-17",
-     "by": "search"
-    },
-    {
-     "url": "https://news.ycombinator.com/item?id=50581260",
-     "title": "Inkling 2 Mini (discussion)",
-     "site": "news.ycombinator.com",
-     "published": null,
-     "hardware": "MacBook Pro M1 Pro, 32 GB",
-     "quant": "Q4 XL",
-     "speed": "about 10 tokens/s",
-     "summary": "Readers report that it works on a 32 GB laptop but sits at the edge of that much memory.",
-     "collected": "2026-12-17",
-     "by": "search"
-    }
-   ],
+   "evidence": [],
    "segments": [
     {
      "start": "2023-02-24",
      "model": "LLaMA-65B",
      "params_b": 65.2,
-     "score": 101.8,
+     "score": 100.7,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -894,7 +842,7 @@
      "start": "2023-07-18",
      "model": "Llama 2-70B",
      "params_b": 70.0,
-     "score": 106.0,
+     "score": 104.7,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -902,7 +850,15 @@
      "start": "2023-07-20",
      "model": "Stable Beluga 2",
      "params_b": 70.0,
-     "score": 109.6,
+     "score": 108.9,
+     "matched_model": "GPT-4 (Mar 2023)",
+     "matched_released": "2023-03-14"
+    },
+    {
+     "start": "2023-11-02",
+     "model": "Yi-34B",
+     "params_b": 34.0,
+     "score": 110.3,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -910,7 +866,7 @@
      "start": "2023-12-11",
      "model": "Mixtral 8x7B",
      "params_b": 46.7,
-     "score": 113.3,
+     "score": 113.5,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -918,7 +874,7 @@
      "start": "2024-04-17",
      "model": "Mixtral 8x22B",
      "params_b": 141.0,
-     "score": 118.8,
+     "score": 119.1,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -926,7 +882,7 @@
      "start": "2024-04-18",
      "model": "Llama 3-70B",
      "params_b": 70.0,
-     "score": 121.5,
+     "score": 121.6,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -934,23 +890,23 @@
      "start": "2024-06-07",
      "model": "Qwen2-72B",
      "params_b": 72.71,
-     "score": 122.5,
-     "matched_model": "GPT-4 Turbo (Nov 2023)",
-     "matched_released": "2024-01-25"
+     "score": 122.7,
+     "matched_model": "GPT-4 (Mar 2023)",
+     "matched_released": "2023-03-14"
     },
     {
      "start": "2024-07-23",
      "model": "Llama 3.1-70B",
      "params_b": 70.0,
-     "score": 124.8,
-     "matched_model": "GPT-4 Turbo (Nov 2023)",
-     "matched_released": "2024-01-25"
+     "score": 125.1,
+     "matched_model": "Claude 3 Opus",
+     "matched_released": "2024-02-29"
     },
     {
      "start": "2024-07-24",
      "model": "Mistral Large 2 (Jul 2024)",
      "params_b": 123.0,
-     "score": 126.5,
+     "score": 126.9,
      "matched_model": "GPT-4o (May 2024)",
      "matched_released": "2024-05-13"
     },
@@ -958,7 +914,15 @@
      "start": "2024-09-19",
      "model": "Qwen2.5-72B",
      "params_b": 72.7,
-     "score": 127.3,
+     "score": 127.6,
+     "matched_model": "GPT-4o (May 2024)",
+     "matched_released": "2024-05-13"
+    },
+    {
+     "start": "2024-11-18",
+     "model": "Mistral Large 2 (Nov 2024)",
+     "params_b": 123.0,
+     "score": 127.8,
      "matched_model": "GPT-4o (May 2024)",
      "matched_released": "2024-05-13"
     },
@@ -966,7 +930,7 @@
      "start": "2024-12-12",
      "model": "Phi-4",
      "params_b": 14.0,
-     "score": 129.4,
+     "score": 129.7,
      "matched_model": "Claude 3.5 Sonnet",
      "matched_released": "2024-06-20"
     },
@@ -974,7 +938,7 @@
      "start": "2025-03-05",
      "model": "QwQ-32B",
      "params_b": 32.5,
-     "score": 136.7,
+     "score": 136.4,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -982,7 +946,7 @@
      "start": "2025-04-29",
      "model": "Qwen3-32B",
      "params_b": 32.8,
-     "score": 137.1,
+     "score": 136.7,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -990,7 +954,7 @@
      "start": "2025-07-30",
      "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
      "params_b": 30.0,
-     "score": 138.6,
+     "score": 138.1,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -998,7 +962,7 @@
      "start": "2025-08-05",
      "model": "gpt-oss-120b",
      "params_b": 116.83,
-     "score": 140.3,
+     "score": 139.7,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -1006,15 +970,15 @@
      "start": "2026-02-24",
      "model": "Qwen3.5-35B-A3B",
      "params_b": 35.0,
-     "score": 144.1,
-     "matched_model": "o3",
-     "matched_released": "2025-04-16"
+     "score": 143.9,
+     "matched_model": "Gemini 2.5 Pro (Mar 2025)",
+     "matched_released": "2025-03-31"
     },
     {
      "start": "2026-04-02",
      "model": "Gemma 4 31B IT",
      "params_b": 31.0,
-     "score": 146.5,
+     "score": 145.9,
      "matched_model": "o3",
      "matched_released": "2025-04-16"
     },
@@ -1022,7 +986,7 @@
      "start": "2026-04-22",
      "model": "Qwen3.6 27B",
      "params_b": 27.0,
-     "score": 146.9,
+     "score": 146.7,
      "matched_model": "o3",
      "matched_released": "2025-04-16"
     },
@@ -1030,17 +994,25 @@
      "start": "2026-08-14",
      "model": "Qwen 3.8 27B",
      "params_b": 27.0,
-     "score": 151.4,
-     "matched_model": "Gemini 3 Pro",
-     "matched_released": "2025-11-18"
+     "score": 150.7,
+     "matched_model": "GPT-5 Pro",
+     "matched_released": "2025-10-07"
     },
     {
      "start": "2026-11-20",
      "model": "Inkling 2 Mini",
      "params_b": 26.4,
-     "score": 151.5,
-     "matched_model": "Gemini 3 Pro",
-     "matched_released": "2025-11-18"
+     "score": 151.0,
+     "matched_model": "GPT-5 Pro",
+     "matched_released": "2025-10-07"
+    },
+    {
+     "start": "2026-12-17",
+     "model": "Mistral 5 Nano Preview",
+     "params_b": 95.2,
+     "score": 157.2,
+     "matched_model": "GPT-5.4 Pro",
+     "matched_released": "2026-03-05"
     }
    ]
   },
@@ -1051,41 +1023,41 @@
    "memory_gb": 512,
    "max_params_b": 725.3,
    "now": {
-    "lag_days": 242,
-    "lag_months": 8.0,
-    "lag_at_release_days": 238,
-    "points_behind": 14.3,
+    "lag_days": 292,
+    "lag_months": 9.6,
+    "lag_at_release_days": 287,
+    "points_behind": 14.6,
     "model": {
      "name": "Mistral 5 Flash Preview",
      "org": "Mistral AI,Nvidia",
-     "score": 160.4,
+     "score": 160.2,
      "released": "2026-12-17",
      "params_b": 422.1
     },
     "matched": {
-     "name": "GPT-5.5 Pro",
+     "name": "GPT-5.4 Pro",
      "org": "OpenAI",
-     "score": 162.8,
-     "released": "2026-04-23"
+     "score": 160.2,
+     "released": "2026-03-05"
     }
    },
-   "summary": "The strongest open-weight model that fits in 512 GB is Mistral 5 Flash Preview (422B parameters, released 17 Dec 2026). Closed models first reached its score on 23 Apr 2026 with GPT-5.5 Pro, 242 days ago.",
+   "summary": "The strongest open-weight model that fits in 512 GB is Mistral 5 Flash Preview (422B parameters, released 17 Dec 2026). Closed models first reached its score on 5 Mar 2026 with GPT-5.4 Pro, 292 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 242,
-     "lag_months": 8.0,
+     "lag_days": 292,
+     "lag_months": 9.6,
      "model": {
       "name": "Mistral 5 Flash Preview",
       "params_b": 422.1,
       "released": "2026-12-17"
      },
      "matched": {
-      "name": "GPT-5.5 Pro",
-      "released": "2026-04-23"
+      "name": "GPT-5.4 Pro",
+      "released": "2026-03-05"
      }
     },
     {
@@ -1093,7 +1065,7 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 398,
+     "lag_days": 399,
      "lag_months": 13.1,
      "model": {
       "name": "GLM-5.3-Flash",
@@ -1104,15 +1076,15 @@
       "name": "Gemini 3 Pro",
       "released": "2025-11-18"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-20"
     },
     {
      "id": "arena-webdev",
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 111,
-     "lag_months": 3.6,
+     "lag_days": 112,
+     "lag_months": 3.7,
      "model": {
       "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
       "params_b": 552.0,
@@ -1122,14 +1094,14 @@
       "name": "Claude Fable 5.1 (Max)",
       "released": "2026-09-01"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-21"
     },
     {
      "id": "bench-frontiercode",
      "label": "Code a maintainer would merge (FrontierCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 207,
+     "lag_days": 208,
      "lag_months": 6.8,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1146,7 +1118,7 @@
      "label": "Day-long engineering tasks (FrontierSWE)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "Inkling 2 Small",
@@ -1163,7 +1135,7 @@
      "label": "Rebuilding whole programs (MirrorCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 207,
+     "lag_days": 208,
      "lag_months": 6.8,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1180,7 +1152,7 @@
      "label": "Machine-learning code (WeirdML v3)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1197,7 +1169,7 @@
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 91,
+     "lag_days": 92,
      "lag_months": 3.0,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1214,7 +1186,7 @@
      "label": "Paid freelance projects (Remote Labor Index)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1231,7 +1203,7 @@
      "label": "Fine-tuning other models (PostTrainBench)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "GLM-5.3-Flash",
@@ -1248,7 +1220,7 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
       "name": "Mistral 5 Flash Preview",
@@ -1265,7 +1237,7 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 291,
+     "lag_days": 292,
      "lag_months": 9.6,
      "model": {
       "name": "Mistral 5 Flash Preview",
@@ -1282,7 +1254,7 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 242,
+     "lag_days": 243,
      "lag_months": 8.0,
      "model": {
       "name": "Mistral 5 Flash Preview",
@@ -1299,7 +1271,7 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 207,
+     "lag_days": 208,
      "lag_months": 6.8,
      "model": {
       "name": "MiMo-V2.6 Flash",
@@ -1316,8 +1288,8 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 305,
-     "lag_months": 10.0,
+     "lag_days": 306,
+     "lag_months": 10.1,
      "model": {
       "name": "Mistral 5 Flash Preview",
       "params_b": 422.1,
@@ -1333,7 +1305,7 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 312,
+     "lag_days": 313,
      "lag_months": 10.3,
      "model": {
       "name": "Inkling 2 Small",
@@ -1350,7 +1322,7 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 398,
+     "lag_days": 399,
      "lag_months": 13.1,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1367,7 +1339,7 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 614,
+     "lag_days": 615,
      "lag_months": 20.2,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1400,7 +1372,7 @@
      "start": "2023-02-24",
      "model": "LLaMA-65B",
      "params_b": 65.2,
-     "score": 101.8,
+     "score": 100.7,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1408,7 +1380,7 @@
      "start": "2023-07-18",
      "model": "Llama 2-70B",
      "params_b": 70.0,
-     "score": 106.0,
+     "score": 104.7,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1416,7 +1388,15 @@
      "start": "2023-07-20",
      "model": "Stable Beluga 2",
      "params_b": 70.0,
-     "score": 109.6,
+     "score": 108.9,
+     "matched_model": "GPT-4 (Mar 2023)",
+     "matched_released": "2023-03-14"
+    },
+    {
+     "start": "2023-11-02",
+     "model": "Yi-34B",
+     "params_b": 34.0,
+     "score": 110.3,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1424,7 +1404,7 @@
      "start": "2023-12-11",
      "model": "Mixtral 8x7B",
      "params_b": 46.7,
-     "score": 113.3,
+     "score": 113.5,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1432,7 +1412,7 @@
      "start": "2024-04-17",
      "model": "Mixtral 8x22B",
      "params_b": 141.0,
-     "score": 118.8,
+     "score": 119.1,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1440,7 +1420,7 @@
      "start": "2024-04-18",
      "model": "Llama 3-70B",
      "params_b": 70.0,
-     "score": 121.5,
+     "score": 121.6,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1448,15 +1428,15 @@
      "start": "2024-06-07",
      "model": "Qwen2-72B",
      "params_b": 72.71,
-     "score": 122.5,
-     "matched_model": "GPT-4 Turbo (Nov 2023)",
-     "matched_released": "2024-01-25"
+     "score": 122.7,
+     "matched_model": "GPT-4 (Mar 2023)",
+     "matched_released": "2023-03-14"
     },
     {
      "start": "2024-07-23",
      "model": "Llama 3.1-405B",
      "params_b": 405.0,
-     "score": 127.9,
+     "score": 128.3,
      "matched_model": "GPT-4o (May 2024)",
      "matched_released": "2024-05-13"
     },
@@ -1464,7 +1444,7 @@
      "start": "2024-12-12",
      "model": "Phi-4",
      "params_b": 14.0,
-     "score": 129.4,
+     "score": 129.7,
      "matched_model": "Claude 3.5 Sonnet",
      "matched_released": "2024-06-20"
     },
@@ -1480,7 +1460,7 @@
      "start": "2025-01-20",
      "model": "DeepSeek-R1",
      "params_b": 671.0,
-     "score": 138.7,
+     "score": 138.6,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -1496,7 +1476,7 @@
      "start": "2025-07-25",
      "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
      "params_b": 235.0,
-     "score": 143.4,
+     "score": 143.6,
      "matched_model": "Gemini 2.5 Pro (Mar 2025)",
      "matched_released": "2025-03-31"
     },
@@ -1512,7 +1492,7 @@
      "start": "2025-12-01",
      "model": "DeepSeek-V3.2",
      "params_b": 671.0,
-     "score": 146.2,
+     "score": 145.9,
      "matched_model": "o3",
      "matched_released": "2025-04-16"
     },
@@ -1520,7 +1500,7 @@
      "start": "2026-02-13",
      "model": "Qwen3.5 397B-A17B",
      "params_b": 397.0,
-     "score": 147.9,
+     "score": 147.5,
      "matched_model": "GPT-5",
      "matched_released": "2025-08-07"
     },
@@ -1528,7 +1508,7 @@
      "start": "2026-06-01",
      "model": "MiniMax-M3",
      "params_b": 428.0,
-     "score": 148.9,
+     "score": 148.8,
      "matched_model": "GPT-5",
      "matched_released": "2025-08-07"
     },
@@ -1536,7 +1516,7 @@
      "start": "2026-07-15",
      "model": "Inkling-Small",
      "params_b": 276.0,
-     "score": 150.7,
+     "score": 150.5,
      "matched_model": "GPT-5 Pro",
      "matched_released": "2025-10-07"
     },
@@ -1544,7 +1524,7 @@
      "start": "2026-07-31",
      "model": "DeepSeek V4 Flash 0731",
      "params_b": 284.0,
-     "score": 154.3,
+     "score": 154.1,
      "matched_model": "GPT-5.2 Pro",
      "matched_released": "2025-12-11"
     },
@@ -1552,7 +1532,7 @@
      "start": "2026-09-09",
      "model": "DeepSeek V4.1 Flash",
      "params_b": 552.0,
-     "score": 156.9,
+     "score": 156.7,
      "matched_model": "GPT-5.2 Pro",
      "matched_released": "2025-12-11"
     },
@@ -1560,7 +1540,7 @@
      "start": "2026-10-17",
      "model": "DeepSeek V4.1 Flash 1017",
      "params_b": 552.0,
-     "score": 159.0,
+     "score": 158.8,
      "matched_model": "GPT-5.4 Pro",
      "matched_released": "2026-03-05"
     },
@@ -1568,9 +1548,9 @@
      "start": "2026-12-17",
      "model": "Mistral 5 Flash Preview",
      "params_b": 422.1,
-     "score": 160.4,
-     "matched_model": "GPT-5.5 Pro",
-     "matched_released": "2026-04-23"
+     "score": 160.2,
+     "matched_model": "GPT-5.4 Pro",
+     "matched_released": "2026-03-05"
     }
    ]
   },
@@ -1581,10 +1561,10 @@
    "memory_gb": null,
    "max_params_b": null,
    "now": {
-    "lag_days": 242,
+    "lag_days": 243,
     "lag_months": 8.0,
     "lag_at_release_days": 183,
-    "points_behind": 13.6,
+    "points_behind": 13.7,
     "model": {
      "name": "Kimi K3.1 Pro",
      "org": "Moonshot",
@@ -1595,18 +1575,18 @@
     "matched": {
      "name": "GPT-5.5 Pro",
      "org": "OpenAI",
-     "score": 162.8,
+     "score": 163.0,
      "released": "2026-04-23"
     }
    },
-   "summary": "The strongest open-weight model of any size is Kimi K3.1 Pro (2.8T parameters, released 23 Oct 2026). It is too large for a 512 GB machine. Closed models first reached its score on 23 Apr 2026 with GPT-5.5 Pro, 242 days ago.",
+   "summary": "The strongest open-weight model of any size is Kimi K3.1 Pro (2.8T parameters, released 23 Oct 2026). It is too large for a 512 GB machine. Closed models first reached its score on 23 Apr 2026 with GPT-5.5 Pro, 243 days ago.",
    "scales": [
     {
      "id": "eci",
      "label": "Composite index (Epoch ECI)",
      "group": "Overall",
      "source": "Epoch Capabilities Index",
-     "lag_days": 242,
+     "lag_days": 243,
      "lag_months": 8.0,
      "model": {
       "name": "Kimi K3.1 Pro",
@@ -1623,7 +1603,7 @@
      "label": "Chat, human votes (LMArena Text)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 319,
+     "lag_days": 320,
      "lag_months": 10.5,
      "model": {
       "name": "MiMo-V2.6-Pro",
@@ -1634,15 +1614,15 @@
       "name": "Claude Opus 4.6 (High)",
       "released": "2026-02-05"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-20"
     },
     {
      "id": "arena-webdev",
      "label": "Web apps, human votes (LMArena WebDev)",
      "group": "Human votes",
      "source": "LMArena leaderboard dataset",
-     "lag_days": 111,
-     "lag_months": 3.6,
+     "lag_days": 112,
+     "lag_months": 3.7,
      "model": {
       "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
       "params_b": 552.0,
@@ -1652,14 +1632,14 @@
       "name": "Claude Fable 5.1 (Max)",
       "released": "2026-09-01"
      },
-     "snapshot": "2026-12-18"
+     "snapshot": "2026-12-21"
     },
     {
      "id": "bench-frontiercode",
      "label": "Code a maintainer would merge (FrontierCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 207,
+     "lag_days": 208,
      "lag_months": 6.8,
      "model": {
       "name": "Kimi K3",
@@ -1676,7 +1656,7 @@
      "label": "Day-long engineering tasks (FrontierSWE)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "GLM-5.3",
@@ -1693,7 +1673,7 @@
      "label": "Rebuilding whole programs (MirrorCode)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 207,
+     "lag_days": 208,
      "lag_months": 6.8,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1710,7 +1690,7 @@
      "label": "Machine-learning code (WeirdML v3)",
      "group": "Coding",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1727,7 +1707,7 @@
      "label": "Professional services work (APEX-Agents)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 91,
+     "lag_days": 92,
      "lag_months": 3.0,
      "model": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -1744,7 +1724,7 @@
      "label": "Paid freelance projects (Remote Labor Index)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1761,7 +1741,7 @@
      "label": "Fine-tuning other models (PostTrainBench)",
      "group": "Agents doing work",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "GLM-5.3-Flash",
@@ -1778,7 +1758,7 @@
      "label": "Research-level math (FrontierMath, tiers 1 to 3)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 242,
+     "lag_days": 243,
      "lag_months": 8.0,
      "model": {
       "name": "Tencent Hy4",
@@ -1795,7 +1775,7 @@
      "label": "Hardest research math (FrontierMath, tier 4)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 242,
+     "lag_days": 243,
      "lag_months": 8.0,
      "model": {
       "name": "Kimi K3.1 Pro",
@@ -1812,7 +1792,7 @@
      "label": "Olympiad-style math (OTIS Mock AIME)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 242,
+     "lag_days": 243,
      "lag_months": 8.0,
      "model": {
       "name": "Kimi K3.1 Pro",
@@ -1829,7 +1809,7 @@
      "label": "Machine-checked proofs (ProofBench)",
      "group": "Math",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 195,
+     "lag_days": 196,
      "lag_months": 6.4,
      "model": {
       "name": "Kimi K3.1 Pro",
@@ -1846,8 +1826,8 @@
      "label": "Graduate science questions (GPQA Diamond)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 305,
-     "lag_months": 10.0,
+     "lag_days": 306,
+     "lag_months": 10.1,
      "model": {
       "name": "Kimi K3.1 Pro",
       "params_b": 2800.0,
@@ -1863,7 +1843,7 @@
      "label": "Abstract puzzles (ARC-AGI-2)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 312,
+     "lag_days": 313,
      "lag_months": 10.3,
      "model": {
       "name": "Inkling 2 Small",
@@ -1880,7 +1860,7 @@
      "label": "Trick questions (SimpleBench)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 398,
+     "lag_days": 399,
      "lag_months": 13.1,
      "model": {
       "name": "DeepSeek V4.1 Flash",
@@ -1897,8 +1877,8 @@
      "label": "Facts from memory, no search (SimpleQA Verified)",
      "group": "Reasoning and knowledge",
      "source": "Epoch AI benchmarking hub",
-     "lag_days": 369,
-     "lag_months": 12.1,
+     "lag_days": 370,
+     "lag_months": 12.2,
      "model": {
       "name": "Kimi K3.1 Pro",
       "params_b": 2800.0,
@@ -1930,7 +1910,7 @@
      "start": "2023-02-24",
      "model": "LLaMA-65B",
      "params_b": 65.2,
-     "score": 101.8,
+     "score": 100.7,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1938,7 +1918,7 @@
      "start": "2023-07-18",
      "model": "Llama 2-70B",
      "params_b": 70.0,
-     "score": 106.0,
+     "score": 104.7,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1946,7 +1926,15 @@
      "start": "2023-07-20",
      "model": "Stable Beluga 2",
      "params_b": 70.0,
-     "score": 109.6,
+     "score": 108.9,
+     "matched_model": "GPT-4 (Mar 2023)",
+     "matched_released": "2023-03-14"
+    },
+    {
+     "start": "2023-11-02",
+     "model": "Yi-34B",
+     "params_b": 34.0,
+     "score": 110.3,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1954,7 +1942,7 @@
      "start": "2023-12-11",
      "model": "Mixtral 8x7B",
      "params_b": 46.7,
-     "score": 113.3,
+     "score": 113.5,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1962,7 +1950,7 @@
      "start": "2024-04-17",
      "model": "Mixtral 8x22B",
      "params_b": 141.0,
-     "score": 118.8,
+     "score": 119.1,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1970,7 +1958,7 @@
      "start": "2024-04-18",
      "model": "Llama 3-70B",
      "params_b": 70.0,
-     "score": 121.5,
+     "score": 121.6,
      "matched_model": "GPT-4 (Mar 2023)",
      "matched_released": "2023-03-14"
     },
@@ -1978,15 +1966,15 @@
      "start": "2024-06-07",
      "model": "Qwen2-72B",
      "params_b": 72.71,
-     "score": 122.5,
-     "matched_model": "GPT-4 Turbo (Nov 2023)",
-     "matched_released": "2024-01-25"
+     "score": 122.7,
+     "matched_model": "GPT-4 (Mar 2023)",
+     "matched_released": "2023-03-14"
     },
     {
      "start": "2024-07-23",
      "model": "Llama 3.1-405B",
      "params_b": 405.0,
-     "score": 127.9,
+     "score": 128.3,
      "matched_model": "GPT-4o (May 2024)",
      "matched_released": "2024-05-13"
     },
@@ -1994,7 +1982,7 @@
      "start": "2024-12-12",
      "model": "Phi-4",
      "params_b": 14.0,
-     "score": 129.4,
+     "score": 129.7,
      "matched_model": "Claude 3.5 Sonnet",
      "matched_released": "2024-06-20"
     },
@@ -2010,7 +1998,7 @@
      "start": "2025-01-20",
      "model": "DeepSeek-R1",
      "params_b": 671.0,
-     "score": 138.7,
+     "score": 138.6,
      "matched_model": "o1",
      "matched_released": "2024-12-17"
     },
@@ -2023,18 +2011,10 @@
      "matched_released": "2024-12-17"
     },
     {
-     "start": "2025-07-12",
-     "model": "Kimi K2 (Jul 2025)",
-     "params_b": 1000.0,
-     "score": 141.2,
-     "matched_model": "o1",
-     "matched_released": "2024-12-17"
-    },
-    {
      "start": "2025-07-25",
      "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
      "params_b": 235.0,
-     "score": 143.4,
+     "score": 143.6,
      "matched_model": "Gemini 2.5 Pro (Mar 2025)",
      "matched_released": "2025-03-31"
     },
@@ -2050,7 +2030,7 @@
      "start": "2025-11-06",
      "model": "Kimi K2 Thinking",
      "params_b": 1000.0,
-     "score": 145.5,
+     "score": 145.8,
      "matched_model": "o3",
      "matched_released": "2025-04-16"
     },
@@ -2058,7 +2038,7 @@
      "start": "2025-12-01",
      "model": "DeepSeek-V3.2",
      "params_b": 671.0,
-     "score": 146.2,
+     "score": 145.9,
      "matched_model": "o3",
      "matched_released": "2025-04-16"
     },
@@ -2066,7 +2046,7 @@
      "start": "2026-01-27",
      "model": "Kimi K2.5",
      "params_b": 1040.0,
-     "score": 148.8,
+     "score": 148.5,
      "matched_model": "GPT-5",
      "matched_released": "2025-08-07"
     },
@@ -2074,7 +2054,7 @@
      "start": "2026-04-07",
      "model": "GLM-5.1",
      "params_b": 754.0,
-     "score": 150.7,
+     "score": 150.4,
      "matched_model": "GPT-5 Pro",
      "matched_released": "2025-10-07"
     },
@@ -2082,7 +2062,7 @@
      "start": "2026-04-20",
      "model": "Kimi K2.6",
      "params_b": 1040.0,
-     "score": 151.9,
+     "score": 151.5,
      "matched_model": "Gemini 3 Pro",
      "matched_released": "2025-11-18"
     },
@@ -2090,7 +2070,7 @@
      "start": "2026-06-16",
      "model": "GLM-5.2",
      "params_b": 744.0,
-     "score": 153.1,
+     "score": 153.0,
      "matched_model": "GPT-5.2 Pro",
      "matched_released": "2025-12-11"
     },
@@ -2098,7 +2078,7 @@
      "start": "2026-07-16",
      "model": "Kimi K3",
      "params_b": 2800.0,
-     "score": 158.5,
+     "score": 158.4,
      "matched_model": "GPT-5.4 Pro",
      "matched_released": "2026-03-05"
     },
@@ -2106,7 +2086,7 @@
      "start": "2026-10-17",
      "model": "DeepSeek V4.1 Flash 1017",
      "params_b": 552.0,
-     "score": 159.0,
+     "score": 158.8,
      "matched_model": "GPT-5.4 Pro",
      "matched_released": "2026-03-05"
     },
@@ -2123,6 +2103,45 @@
  ],
  "events": [
   {
+   "date": "2026-12-22",
+   "type": "revision",
+   "reason": "scored",
+   "model": "Muse Glimmer 1.5",
+   "tiers": [
+    {
+     "id": "32gb",
+     "before_days": 399,
+     "after_days": 376
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "revision",
+   "reason": "scored",
+   "model": "Mistral 5 Nano Preview",
+   "tiers": [
+    {
+     "id": "128gb",
+     "before_days": 399,
+     "after_days": 292
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "revision",
+   "reason": "revised",
+   "model": "Mistral 5 Flash Preview",
+   "tiers": [
+    {
+     "id": "512gb",
+     "before_days": 243,
+     "after_days": 292
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "type": "revision",
    "reason": "scored",
@@ -2136,6 +2155,34 @@
    ]
   },
   {
+   "date": "2026-12-18",
+   "type": "local",
+   "model": "Muse Glimmer 1.5",
+   "org": "Meta AI",
+   "params_b": 30.0,
+   "tiers": [
+    {
+     "id": "32gb",
+     "before_days": 437,
+     "after_days": 372
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "local",
+   "model": "Mistral 5 Nano Preview",
+   "org": "Mistral AI,Nvidia",
+   "params_b": 95.2,
+   "tiers": [
+    {
+     "id": "128gb",
+     "before_days": 436,
+     "after_days": 287
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "type": "local",
    "model": "Mistral 5 Flash Preview",
@@ -2145,7 +2192,7 @@
     {
      "id": "512gb",
      "before_days": 287,
-     "after_days": 238
+     "after_days": 287
     }
    ]
   },
@@ -2154,8 +2201,8 @@
    "type": "frontier",
    "model": "GPT-6.3 Astra",
    "org": "OpenAI",
-   "score": 174.7,
-   "gain": 2.2
+   "score": 174.8,
+   "gain": 2.6
   },
   {
    "date": "2026-11-20",
@@ -2166,13 +2213,13 @@
    "tiers": [
     {
      "id": "32gb",
-     "before_days": 367,
-     "after_days": 367
+     "before_days": 409,
+     "after_days": 409
     },
     {
      "id": "128gb",
-     "before_days": 367,
-     "after_days": 367
+     "before_days": 409,
+     "after_days": 409
     }
    ]
   },
@@ -2181,8 +2228,8 @@
    "type": "frontier",
    "model": "Claude Fable 5.2",
    "org": "Anthropic",
-   "score": 172.5,
-   "gain": 3.4
+   "score": 172.1,
+   "gain": 2.7
   },
   {
    "date": "2026-10-23",
@@ -2236,15 +2283,15 @@
    "type": "frontier",
    "model": "GPT-6 Astra",
    "org": "OpenAI",
-   "score": 169.1,
-   "gain": 2.8
+   "score": 169.4,
+   "gain": 3.2
   },
   {
    "date": "2026-09-01",
    "type": "frontier",
    "model": "Claude Fable 5.1",
    "org": "Anthropic",
-   "score": 166.4,
+   "score": 166.2,
    "gain": 2.0
   },
   {
@@ -2257,12 +2304,12 @@
     {
      "id": "32gb",
      "before_days": 485,
-     "after_days": 269
+     "after_days": 311
     },
     {
      "id": "128gb",
      "before_days": 485,
-     "after_days": 269
+     "after_days": 311
     }
    ]
   },
@@ -2285,8 +2332,8 @@
    "type": "frontier",
    "model": "Claude Opus 5",
    "org": "Anthropic",
-   "score": 164.4,
-   "gain": 0.4
+   "score": 164.2,
+   "gain": 0.6
   },
   {
    "date": "2026-07-16",
@@ -2335,8 +2382,8 @@
    "type": "frontier",
    "model": "Claude Fable 5",
    "org": "Anthropic",
-   "score": 164.0,
-   "gain": 1.2
+   "score": 163.6,
+   "gain": 0.7
   },
   {
    "date": "2026-06-01",
@@ -2357,8 +2404,8 @@
    "type": "frontier",
    "model": "GPT-5.5 Pro",
    "org": "OpenAI",
-   "score": 162.8,
-   "gain": 2.5
+   "score": 163.0,
+   "gain": 2.7
   },
   {
    "date": "2026-04-22",
@@ -2416,12 +2463,12 @@
    "tiers": [
     {
      "id": "32gb",
-     "before_days": 351,
+     "before_days": 367,
      "after_days": 351
     },
     {
      "id": "128gb",
-     "before_days": 351,
+     "before_days": 367,
      "after_days": 351
     }
    ]
@@ -2431,8 +2478,8 @@
    "type": "frontier",
    "model": "GPT-5.4 Pro",
    "org": "OpenAI",
-   "score": 160.3,
-   "gain": 3.0
+   "score": 160.2,
+   "gain": 3.1
   },
   {
    "date": "2026-02-24",
@@ -2444,12 +2491,12 @@
     {
      "id": "32gb",
      "before_days": 434,
-     "after_days": 314
+     "after_days": 330
     },
     {
      "id": "128gb",
      "before_days": 434,
-     "after_days": 314
+     "after_days": 330
     }
    ]
   },
@@ -2486,8 +2533,8 @@
    "type": "frontier",
    "model": "GPT-5.2 Pro",
    "org": "OpenAI",
-   "score": 157.4,
-   "gain": 4.4
+   "score": 157.2,
+   "gain": 4.5
   },
   {
    "date": "2025-12-01",
@@ -2513,8 +2560,8 @@
    "type": "frontier",
    "model": "Gemini 3 Pro",
    "org": "Google DeepMind",
-   "score": 153.0,
-   "gain": 1.6
+   "score": 152.7,
+   "gain": 1.2
   },
   {
    "date": "2025-11-06",
@@ -2535,8 +2582,8 @@
    "type": "frontier",
    "model": "GPT-5 Pro",
    "org": "OpenAI",
-   "score": 151.3,
-   "gain": 1.3
+   "score": 151.5,
+   "gain": 1.5
   },
   {
    "date": "2025-09-29",
@@ -2563,7 +2610,7 @@
    "model": "GPT-5",
    "org": "OpenAI",
    "score": 150.0,
-   "gain": 2.6
+   "gain": 2.7
   },
   {
    "date": "2025-08-05",
@@ -2618,25 +2665,11 @@
    ]
   },
   {
-   "date": "2025-07-12",
-   "type": "local",
-   "model": "Kimi K2 (Jul 2025)",
-   "org": "Moonshot",
-   "params_b": 1000.0,
-   "tiers": [
-    {
-     "id": "any",
-     "before_days": 207,
-     "after_days": 207
-    }
-   ]
-  },
-  {
    "date": "2025-06-10",
    "type": "frontier",
    "model": "o3-pro",
    "org": "OpenAI",
-   "score": 147.4,
+   "score": 147.3,
    "gain": 0.4
   },
   {
@@ -2682,16 +2715,16 @@
    "type": "frontier",
    "model": "o3",
    "org": "OpenAI",
-   "score": 147.0,
-   "gain": 2.9
+   "score": 146.9,
+   "gain": 2.6
   },
   {
    "date": "2025-03-31",
    "type": "frontier",
    "model": "Gemini 2.5 Pro (Mar 2025)",
    "org": "Google DeepMind",
-   "score": 144.1,
-   "gain": 2.8
+   "score": 144.3,
+   "gain": 3.0
   },
   {
    "date": "2025-03-05",
@@ -2711,6 +2744,14 @@
      "after_days": 78
     }
    ]
+  },
+  {
+   "date": "2025-02-24",
+   "type": "frontier",
+   "model": "Claude 3.7 Sonnet",
+   "org": "Anthropic",
+   "score": 141.3,
+   "gain": 0.2
   },
   {
    "date": "2025-01-20",
@@ -2755,8 +2796,8 @@
    "type": "frontier",
    "model": "o1",
    "org": "OpenAI",
-   "score": 141.3,
-   "gain": 5.8
+   "score": 141.1,
+   "gain": 5.9
   },
   {
    "date": "2024-12-12",
@@ -2788,6 +2829,20 @@
    ]
   },
   {
+   "date": "2024-11-18",
+   "type": "local",
+   "model": "Mistral Large 2 (Nov 2024)",
+   "org": "Mistral AI",
+   "params_b": 123.0,
+   "tiers": [
+    {
+     "id": "128gb",
+     "before_days": 189,
+     "after_days": 189
+    }
+   ]
+  },
+  {
    "date": "2024-09-19",
    "type": "local",
    "model": "Qwen2.5-72B",
@@ -2806,8 +2861,8 @@
    "type": "frontier",
    "model": "o1-mini",
    "org": "OpenAI",
-   "score": 135.4,
-   "gain": 5.4
+   "score": 135.2,
+   "gain": 5.2
   },
   {
    "date": "2024-07-24",
@@ -2818,7 +2873,7 @@
    "tiers": [
     {
      "id": "128gb",
-     "before_days": 181,
+     "before_days": 146,
      "after_days": 72
     }
    ]
@@ -2832,8 +2887,8 @@
    "tiers": [
     {
      "id": "128gb",
-     "before_days": 180,
-     "after_days": 180
+     "before_days": 497,
+     "after_days": 145
     }
    ]
   },
@@ -2846,12 +2901,12 @@
    "tiers": [
     {
      "id": "512gb",
-     "before_days": 180,
+     "before_days": 497,
      "after_days": 71
     },
     {
      "id": "any",
-     "before_days": 180,
+     "before_days": 497,
      "after_days": 71
     }
    ]
@@ -2859,20 +2914,47 @@
  ],
  "releases": [
   {
+   "released": "2026-12-18",
+   "model": "Muse Glimmer 1.5",
+   "org": "Meta AI",
+   "params_b": 30.0,
+   "score": 156.3,
+   "fits": "32gb",
+   "lag_at_release_days": 372
+  },
+  {
+   "released": "2026-12-18",
+   "model": "Muse Glimmer 1.5 INT4",
+   "org": "Meta AI",
+   "params_b": 30.0,
+   "score": 154.7,
+   "fits": "32gb",
+   "lag_at_release_days": 372
+  },
+  {
    "released": "2026-12-17",
    "model": "Mistral 5 Flash Preview",
    "org": "Mistral AI,Nvidia",
    "params_b": 422.1,
-   "score": 160.4,
+   "score": 160.2,
    "fits": "512gb",
-   "lag_at_release_days": 238
+   "lag_at_release_days": 287
+  },
+  {
+   "released": "2026-12-17",
+   "model": "Mistral 5 Nano Preview",
+   "org": "Mistral AI,Nvidia",
+   "params_b": 95.2,
+   "score": 157.2,
+   "fits": "128gb",
+   "lag_at_release_days": 287
   },
   {
    "released": "2026-12-04",
    "model": "Qwen4-35B-A3B",
    "org": "Alibaba",
    "params_b": 35.0,
-   "score": 151.3,
+   "score": 150.9,
    "fits": "32gb",
    "lag_at_release_days": 423
   },
@@ -2883,23 +2965,23 @@
    "params_b": 1100.0,
    "score": 157.2,
    "fits": "any",
-   "lag_at_release_days": 355
+   "lag_at_release_days": 271
   },
   {
    "released": "2026-11-20",
    "model": "Inkling 2 Mini",
    "org": "Thinking Machines",
    "params_b": 26.4,
-   "score": 151.5,
+   "score": 151.0,
    "fits": "32gb",
-   "lag_at_release_days": 367
+   "lag_at_release_days": 409
   },
   {
    "released": "2026-11-05",
    "model": "Inkling 2 Small",
    "org": "Thinking Machines",
    "params_b": 594.0,
-   "score": 159.0,
+   "score": 158.4,
    "fits": "512gb",
    "lag_at_release_days": 245
   },
@@ -2908,7 +2990,7 @@
    "model": "Tencent Hy4",
    "org": "Tencent",
    "params_b": 771.23,
-   "score": 160.8,
+   "score": 160.3,
    "fits": "any",
    "lag_at_release_days": 195
   },
@@ -2917,7 +2999,7 @@
    "model": "Mistral Large 4",
    "org": "Mistral AI",
    "params_b": 1050.0,
-   "score": 155.0,
+   "score": 153.9,
    "fits": "any",
    "lag_at_release_days": 322
   },
@@ -2935,7 +3017,7 @@
    "model": "DeepSeek V4.1 Flash 1017",
    "org": "DeepSeek",
    "params_b": 552.0,
-   "score": 159.0,
+   "score": 158.8,
    "fits": "512gb",
    "lag_at_release_days": 226
   },
@@ -2944,7 +3026,7 @@
    "model": "Muse Spark Open",
    "org": "Meta AI",
    "params_b": 816.0,
-   "score": 155.6,
+   "score": 155.2,
    "fits": "any",
    "lag_at_release_days": 308
   },
@@ -2953,16 +3035,16 @@
    "model": "Mistral Large 4 Preview",
    "org": "Mistral AI",
    "params_b": 1050.0,
-   "score": 153.0,
+   "score": 152.5,
    "fits": "any",
-   "lag_at_release_days": 299
+   "lag_at_release_days": 322
   },
   {
    "released": "2026-10-05",
    "model": "Beam 1.0",
    "org": "Reflection",
    "params_b": 501.0,
-   "score": 151.0,
+   "score": 150.9,
    "fits": "512gb",
    "lag_at_release_days": 363
   },
@@ -2971,12 +3053,21 @@
    "model": "DeepSeek V4.1 Flash",
    "org": "DeepSeek",
    "params_b": 552.0,
-   "score": 156.9,
+   "score": 156.7,
    "fits": "512gb",
    "lag_at_release_days": 272
   }
  ],
  "unscored": [
+  {
+   "model": "Nemotron-Labs-Cascade-3-30B-A3B",
+   "org": "nvidia",
+   "released": "2026-12-18",
+   "params_b": 31.58,
+   "fits": "32gb",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "evidence": []
+  },
   {
    "model": "NemoChonk-Nano-95B-A7B-Preview",
    "org": "mistralai",
