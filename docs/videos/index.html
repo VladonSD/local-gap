@@ -7,16 +7,24 @@
 <link rel="stylesheet" href="../assets/reports.css"><script defer src="../assets/reports.js"></script></head>
 <body class="report"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="../">Local AI Gap</a><nav aria-label="Site"><a href="../">Gap</a><a href="../office/">Office</a><a href="../speed/">Speed</a><a href="../videos/" aria-current="page">Videos</a><a href="https://github.com/VladonSD/local-gap">GitHub</a></nav></header>
-<main id="main"><section><p class="eyebrow">216 channel names · 51 timed transcripts</p>
-    <h1>336 local AI videos indexed by topic</h1>
+<main id="main"><section><p class="eyebrow">220 channel names · 51 timed transcripts</p>
+    <h1>340 local AI videos indexed by topic</h1>
     <p class="lede">Find a demo by hardware, model or task. Linked times jump to the first caption line matching that topic. A mention alone tells you nothing about how well the model performed.</p>
     <p class="note">For results checked against the captions, see <a href="../speed/">speed readings</a> and <a href="../office/">office tasks</a>. Download the <a href="../data/videos.json">index (JSON)</a>.</p>
     <div class="filters"><label>Search videos<input type="search" placeholder="Try Qwen, Mac mini or OCR"></label>
     <label>Caption topic<select id="topic"><option value="">All topics</option><option>Agents</option><option>Documents</option><option>Email</option><option>Invoices &amp; OCR</option><option>MLX</option><option>Mac Studio</option><option>Mac mini</option><option>Meetings</option><option>Ollama</option><option>RTX</option><option>Speed</option><option>Spreadsheets</option></select></label>
     <label>Source<select id="source"><option value="">All transcripts</option><option value="YouTube">Timed captions</option><option value="Firecrawl">Firecrawl text</option></select></label></div>
-    <p class="note" id="count" role="status">336 videos</p>
+    <p class="note" id="count" role="status">340 videos</p>
     <details><summary>How the index works</summary><p>Firecrawl searches YouTube using 30 rotating queries plus a small seed list. We deduplicate by video ID and require at least 500 transcript characters. Topic rules scan only the caption body. Auto captions may contain errors. Firecrawl text has no timecodes. We publish metadata and matches only. This sample includes tutorials, reviews and potentially sponsored videos.</p></details>
-    <ul class="library"><li data-topics="Documents|Agents" data-source="Firecrawl">
+    <ul class="library"><li data-topics="Email|Ollama" data-source="Firecrawl">
+        <small>PromptFlow AI · Firecrawl · 2,663 characters</small>
+        <a href="https://www.youtube.com/watch?v=Y1cvYMFWMRQ">I Built a $0 Local AI Email &amp; Lead Classifier (n8n + Ollama ...</a><div>Email · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Email|Agents|Ollama" data-source="Firecrawl">
+        <small>Leon van Zyl · Firecrawl · 22,610 characters</small>
+        <a href="https://www.youtube.com/watch?v=qqjzohCle48">How to Build a Local AI Agent With n8n (NO CODE!)</a><div>Documents · Invoices &amp; OCR · Email · Agents · Ollama</div></li><li data-topics="Documents|Invoices &amp; OCR|Email" data-source="Firecrawl">
+        <small>Elliot Gherardi · Firecrawl · 12,841 characters</small>
+        <a href="https://www.youtube.com/watch?v=LfuPWIJGh44">Automate PDF Data Extraction with n8n (Step-by-Step Guide)</a><div>Documents · Invoices &amp; OCR · Email</div></li><li data-topics="Email" data-source="Firecrawl">
+        <small>All About AI · Firecrawl · 13,048 characters</small>
+        <a href="https://www.youtube.com/watch?v=0X7raD1kISQ">100% Local Super Easy Private Email RAG Setup | Ollama</a><div>Email</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
         <small>Eric Tech · Firecrawl · 19,292 characters</small>
         <a href="https://www.youtube.com/watch?v=FHzWptAH9V0">LM Studio Is Getting Insane — Master Local AI Now</a><div>Documents · Agents</div></li><li data-topics="Documents|Agents" data-source="Firecrawl">
         <small>PRP Coding · Firecrawl · 6,753 characters</small>

@@ -1,6 +1,6 @@
 {
  "about": "Hands-on tests of the models this project tracks, found by web search. Each entry links to its source; the summary line is this project's own wording of what the search result says. Entries marked \"firecrawl\" were collected automatically by localgap/evidence.py.",
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "models": {
   "Qwen 3.8 27B": [
    {
@@ -215,11 +215,92 @@
     "collected": "2026-12-17",
     "by": "firecrawl"
    }
+  ],
+  "Muse Glimmer 1.5": [
+   {
+    "url": "https://note.com/akb428/n/n167035a3fd47?hl=en",
+    "title": "Muse Glimmer 1.5 writes Japanese well and is decent at ...",
+    "site": "note.com",
+    "published": "2026-12-20",
+    "hardware": "RTX 5070 Ti (16GB VRAM), RTX 5090 (32GB VRAM)",
+    "quant": "",
+    "speed": "135 tokens/s",
+    "summary": "Muse Glimmer 1.5 excels in creating web games, illustrations, and novels, but struggles with censorship.",
+    "collected": "2026-12-23",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://news.ycombinator.com/item?id=50957517",
+    "title": "Muse Glimmer 1.5",
+    "site": "news.ycombinator.com",
+    "published": "2023-10-20",
+    "hardware": "Older M1 Max",
+    "quant": "4 bit",
+    "speed": "20 tokens/s",
+    "summary": "Muse Glimmer 1.5 is slower but produces better code than Qwen 4 35B.",
+    "collected": "2026-12-23",
+    "by": "firecrawl"
+   }
+  ],
+  "Mistral 5 Nano Preview": [
+   {
+    "url": "https://www.youtube.com/watch?v=vaUqliiHkEo",
+    "title": "MISTRAL IS BACK?! The 95B Open Model That Runs On ...",
+    "site": "youtube.com",
+    "published": "2026-12-19",
+    "hardware": "RTX 3060 12 GB, 64 GB DDR4, i5-12400",
+    "quant": "Unsloth NemoChonk-Nano-95B-A7B-Preview…",
+    "speed": "22.8 tokens/s",
+    "summary": "Mistral 5 Nano can run on a 12 GB GPU, producing useful applications, but is slower than some alternatives.",
+    "collected": "2026-12-23",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=LxmKXXZNR2k",
+    "title": "Who Is Mistral 5 For? I Tried to Run It on a 96GB Mac",
+    "site": "youtube.com",
+    "published": "2026-12-17",
+    "hardware": "M2 Max Mac Studio, 96 GB",
+    "quant": "4 bits",
+    "speed": "27 tokens/s",
+    "summary": "Nano is designed for developers wanting a capable model on a small GPU footprint.",
+    "collected": "2026-12-23",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://laurencemoroney.com/2026/12/18/mistral-5-nano-open-weights.html",
+    "title": "Mistral 5 Nano: 95B Open Weights, 7B Active, and Already ...",
+    "site": "laurencemoroney.com",
+    "published": "2026-12-17",
+    "hardware": "64 GB M4 Pro Mac mini",
+    "quant": "MLX",
+    "speed": "32.6 tokens per second",
+    "summary": "Mistral 5 Nano can run on consumer hardware with notable performance.",
+    "collected": "2026-12-23",
+    "by": "firecrawl"
+   }
+  ],
+  "Nemotron-Labs-Cascade-3-30B-A3B": [
+   {
+    "url": "https://neurohive.io/en/news/nemotron-labs-cascade-3-nvidia-open-coding-model/",
+    "title": "Nemotron-Labs Cascade-3: NVIDIA's Open Model for Agentic ...",
+    "site": "neurohive.io",
+    "published": "2026-12-20",
+    "hardware": "ASUS Zenbook A16 laptop with 48 GB",
+    "quant": "Q4_K_M",
+    "speed": "45 tokens/s",
+    "summary": "Cascade-3 performs well in coding tasks and can run on a laptop with quantization.",
+    "collected": "2026-12-23",
+    "by": "firecrawl"
+   }
   ]
  },
  "searched": {
   "medgemma-2-26B-A4B-it": "2026-12-17",
   "Mistral 5 Flash Preview": "2026-12-20",
-  "NemoChonk-Nano-95B-A7B-Preview": "2026-12-20"
+  "NemoChonk-Nano-95B-A7B-Preview": "2026-12-20",
+  "Muse Glimmer 1.5": "2026-12-23",
+  "Mistral 5 Nano Preview": "2026-12-23",
+  "Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-23"
  }
 }

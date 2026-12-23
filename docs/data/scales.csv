@@ -371,3 +371,65 @@ date,tier,scale,lag_days,model,matched_model,matched_released
 2026-12-22,any,bench-arc-agi-2,313,Inkling 2 Small,Gemini 3 Deep Think,2026-02-12
 2026-12-22,any,bench-simplebench,399,DeepSeek V4.1 Flash,Gemini 3 Pro,2025-11-18
 2026-12-22,any,bench-simpleqa-verified,370,Kimi K3.1 Pro,Gemini 3 Flash,2025-12-17
+2026-12-23,32gb,eci,377,Muse Glimmer 1.5,GPT-5.2 Pro,2025-12-11
+2026-12-23,32gb,arena-text,566,Gemma 4 31B,Gemini 2.5 Pro,2025-06-05
+2026-12-23,32gb,arena-webdev,197,Qwen3.8-27B,Claude Fable 5 (High),2026-06-09
+2026-12-23,32gb,bench-apex-agents,293,Inkling 2 Mini,GPT-5.4,2026-03-05
+2026-12-23,32gb,bench-frontiermath-tiers-1-3-v2-private,293,Muse Glimmer 1.5,GPT-5.4 Pro,2026-03-05
+2026-12-23,32gb,bench-frontiermath-tier-4-v2-private,293,Muse Glimmer 1.5,GPT-5.4 Pro,2026-03-05
+2026-12-23,32gb,bench-otis-mock-aime-2024-2025,244,Muse Glimmer 1.5,GPT-5.5,2026-04-23
+2026-12-23,32gb,bench-proofbench,503,Inkling 2 Mini,GPT-5,2025-08-07
+2026-12-23,32gb,bench-gpqa-diamond,400,Muse Glimmer 1.5,Gemini 3 Pro,2025-11-18
+2026-12-23,32gb,bench-arc-agi-2,377,Inkling 2 Mini,GPT-5.2 Pro,2025-12-11
+2026-12-23,32gb,bench-simplebench,566,Qwen 3.8 27B,Gemini 2.5 Pro (Jun 2025),2025-06-05
+2026-12-23,32gb,bench-simpleqa-verified,869,Qwen4-35B-A3B,GPT-4o (Aug 2024),2024-08-06
+2026-12-23,128gb,eci,293,Mistral 5 Nano Preview,GPT-5.4 Pro,2026-03-05
+2026-12-23,128gb,arena-text,566,Gemma 4 31B,Gemini 2.5 Pro,2025-06-05
+2026-12-23,128gb,arena-webdev,152,Qwen3.8-Flash-Next,Claude Opus 5 (Max),2026-07-24
+2026-12-23,128gb,bench-frontiercode,321,Mistral Medium 3.5,Claude Opus 4.6,2026-02-05
+2026-12-23,128gb,bench-weirdml,616,Gemma 4 31B IT,o4-mini,2025-04-16
+2026-12-23,128gb,bench-apex-agents,293,Inkling 2 Mini,GPT-5.4,2026-03-05
+2026-12-23,128gb,bench-frontiermath-tiers-1-3-v2-private,293,Mistral 5 Nano Preview,GPT-5.4 Pro,2026-03-05
+2026-12-23,128gb,bench-frontiermath-tier-4-v2-private,293,Muse Glimmer 1.5,GPT-5.4 Pro,2026-03-05
+2026-12-23,128gb,bench-otis-mock-aime-2024-2025,244,Mistral 5 Nano Preview,GPT-5.5,2026-04-23
+2026-12-23,128gb,bench-proofbench,503,Inkling 2 Mini,GPT-5,2025-08-07
+2026-12-23,128gb,bench-gpqa-diamond,400,Mistral 5 Nano Preview,Gemini 3 Pro,2025-11-18
+2026-12-23,128gb,bench-arc-agi-2,377,Inkling 2 Mini,GPT-5.2 Pro,2025-12-11
+2026-12-23,128gb,bench-simplebench,566,Qwen 3.8 27B,Gemini 2.5 Pro (Jun 2025),2025-06-05
+2026-12-23,128gb,bench-simpleqa-verified,869,Mistral 5 Nano Preview,GPT-4o (Aug 2024),2024-08-06
+2026-12-23,512gb,eci,293,Mistral 5 Flash Preview,GPT-5.4 Pro,2026-03-05
+2026-12-23,512gb,arena-text,400,GLM-5.3-Flash,Gemini 3 Pro,2025-11-18
+2026-12-23,512gb,arena-webdev,113,DeepSeek-V4.1-Flash-20261214 (Max),Claude Fable 5.1 (Max),2026-09-01
+2026-12-23,512gb,bench-frontiercode,209,DeepSeek V4.1 Flash,Claude Opus 4.8,2026-05-28
+2026-12-23,512gb,bench-frontierswe,197,Inkling 2 Small,Claude Fable 5,2026-06-09
+2026-12-23,512gb,bench-mirrorcode,209,DeepSeek V4.1 Flash,Claude Opus 4.8,2026-05-28
+2026-12-23,512gb,bench-weirdml-v3,197,DeepSeek V4.1 Flash 1017,Claude Fable 5,2026-06-09
+2026-12-23,512gb,bench-apex-agents,93,DeepSeek V4.1 Flash 1017,Grok 4.7,2026-09-21
+2026-12-23,512gb,bench-remote-labor-index,197,DeepSeek V4.1 Flash,Claude Fable 5,2026-06-09
+2026-12-23,512gb,bench-posttrainbench,197,GLM-5.3-Flash,Claude Fable 5,2026-06-09
+2026-12-23,512gb,bench-frontiermath-tiers-1-3-v2-private,293,Mistral 5 Flash Preview,GPT-5.4 Pro,2026-03-05
+2026-12-23,512gb,bench-frontiermath-tier-4-v2-private,293,Mistral 5 Flash Preview,GPT-5.4 Pro,2026-03-05
+2026-12-23,512gb,bench-otis-mock-aime-2024-2025,244,Mistral 5 Flash Preview,GPT-5.5,2026-04-23
+2026-12-23,512gb,bench-proofbench,209,MiMo-V2.6 Flash,Claude Opus 4.8,2026-05-28
+2026-12-23,512gb,bench-gpqa-diamond,307,Mistral 5 Flash Preview,Gemini 3.1 Pro,2026-02-19
+2026-12-23,512gb,bench-arc-agi-2,314,Inkling 2 Small,Gemini 3 Deep Think,2026-02-12
+2026-12-23,512gb,bench-simplebench,400,DeepSeek V4.1 Flash,Gemini 3 Pro,2025-11-18
+2026-12-23,512gb,bench-simpleqa-verified,616,DeepSeek V4.1 Flash,o3,2025-04-16
+2026-12-23,any,eci,244,Kimi K3.1 Pro,GPT-5.5 Pro,2026-04-23
+2026-12-23,any,arena-text,321,MiMo-V2.6-Pro,Claude Opus 4.6 (High),2026-02-05
+2026-12-23,any,arena-webdev,113,DeepSeek-V4.1-Flash-20261214 (Max),Claude Fable 5.1 (Max),2026-09-01
+2026-12-23,any,bench-frontiercode,209,Kimi K3,Claude Opus 4.8,2026-05-28
+2026-12-23,any,bench-frontierswe,197,GLM-5.3,Claude Fable 5,2026-06-09
+2026-12-23,any,bench-mirrorcode,209,DeepSeek V4.1 Flash,Claude Opus 4.8,2026-05-28
+2026-12-23,any,bench-weirdml-v3,197,DeepSeek V4.1 Flash 1017,Claude Fable 5,2026-06-09
+2026-12-23,any,bench-apex-agents,93,DeepSeek V4.1 Flash 1017,Grok 4.7,2026-09-21
+2026-12-23,any,bench-remote-labor-index,197,DeepSeek V4.1 Flash,Claude Fable 5,2026-06-09
+2026-12-23,any,bench-posttrainbench,197,GLM-5.3-Flash,Claude Fable 5,2026-06-09
+2026-12-23,any,bench-frontiermath-tiers-1-3-v2-private,244,Tencent Hy4,GPT-5.5 Pro,2026-04-23
+2026-12-23,any,bench-frontiermath-tier-4-v2-private,244,Kimi K3.1 Pro,GPT-5.5 Pro,2026-04-23
+2026-12-23,any,bench-otis-mock-aime-2024-2025,244,Kimi K3.1 Pro,GPT-5.5,2026-04-23
+2026-12-23,any,bench-proofbench,197,Kimi K3.1 Pro,Claude Fable 5,2026-06-09
+2026-12-23,any,bench-gpqa-diamond,307,Kimi K3.1 Pro,Gemini 3.1 Pro,2026-02-19
+2026-12-23,any,bench-arc-agi-2,314,Inkling 2 Small,Gemini 3 Deep Think,2026-02-12
+2026-12-23,any,bench-simplebench,400,DeepSeek V4.1 Flash,Gemini 3 Pro,2025-11-18
+2026-12-23,any,bench-simpleqa-verified,371,Kimi K3.1 Pro,Gemini 3 Flash,2025-12-17

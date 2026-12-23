@@ -5399,5 +5399,68 @@
     "topics": {
       "Speed": null
     }
+  },
+  {
+    "id": "Y1cvYMFWMRQ",
+    "title": "I Built a $0 Local AI Email & Lead Classifier (n8n + Ollama ...",
+    "channel": "PromptFlow AI",
+    "collected": "2026-12-23",
+    "url": "https://www.youtube.com/watch?v=Y1cvYMFWMRQ",
+    "characters": 2663,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "qqjzohCle48",
+    "title": "How to Build a Local AI Agent With n8n (NO CODE!)",
+    "channel": "Leon van Zyl",
+    "collected": "2026-12-23",
+    "url": "https://www.youtube.com/watch?v=qqjzohCle48",
+    "characters": 22610,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null,
+      "Agents": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "LfuPWIJGh44",
+    "title": "Automate PDF Data Extraction with n8n (Step-by-Step Guide)",
+    "channel": "Elliot Gherardi",
+    "collected": "2026-12-23",
+    "url": "https://www.youtube.com/watch?v=LfuPWIJGh44",
+    "characters": 12841,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "0X7raD1kISQ",
+    "title": "100% Local Super Easy Private Email RAG Setup | Ollama",
+    "channel": "All About AI",
+    "collected": "2026-12-23",
+    "url": "https://www.youtube.com/watch?v=0X7raD1kISQ",
+    "characters": 13048,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Email": null
+    }
   }
 ]
