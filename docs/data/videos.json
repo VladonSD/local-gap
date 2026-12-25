@@ -5462,5 +5462,23 @@
     "topics": {
       "Email": null
     }
+  },
+  {
+    "id": "bY5IlWLXRkk",
+    "title": "Qwen 4, Gemma 4, Mistral, and GPT-OSS vs. the Cloud",
+    "channel": "Onur Sinoplu",
+    "collected": "2026-12-25",
+    "url": "https://www.youtube.com/watch?v=bY5IlWLXRkk",
+    "characters": 13355,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null,
+      "RTX": null
+    }
   }
 ]
