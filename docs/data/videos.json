@@ -5480,5 +5480,145 @@
       "Email": null,
       "RTX": null
     }
+  },
+  {
+    "id": "qzUOEEzXWkQ",
+    "title": "Qwen 3.8 Flash Next Tested on a 128GB Mac. Best model for ...",
+    "channel": "CloudYeti | Practical AI Engineering",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=qzUOEEzXWkQ",
+    "characters": 10979,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "JZF4H1JW2cc",
+    "title": "Локальная LLM за 20 минут: Qwen 3.6 + LM Studio | Без воды",
+    "channel": "Дмитрий Черкашин | AI, Нейросети и Автоматизация",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=JZF4H1JW2cc",
+    "characters": 22540,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "TotjvcrvFNs",
+    "title": "Тест Qwen 3.6 27B MTP: как удвоить скорость LLM на двух ...",
+    "channel": "nizamov school",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=TotjvcrvFNs",
+    "characters": 6166,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Email": null,
+      "Agents": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "OZ1FNxHwbhA",
+    "title": "Local AI: Qwen 3.8 27B as Loyal, on a 16GB MacBook Pro",
+    "channel": "Dragos Roua",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=OZ1FNxHwbhA",
+    "characters": 3382,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "uk0pd3MBLjk",
+    "title": "Qwen4-35B-A3B vs Qwen3.8-27B. Бенчмарки врут?",
+    "channel": "Сигнал-Шум",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=uk0pd3MBLjk",
+    "characters": 13149,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "Agents": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "6W3FUlPMqfw",
+    "title": "I've Been Timing AI All Wrong",
+    "channel": "Alex Ziskind",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=6W3FUlPMqfw",
+    "characters": 13870,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "d_alVsAmfiw",
+    "title": "Qwen4 Local Coding on Mac: I Tested 6 Small Tasks",
+    "channel": "500x Engineer",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=d_alVsAmfiw",
+    "characters": 7110,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Meetings": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "VAcn_MtF68g",
+    "title": "Все способы получить 128 ГБ видеопамяти (VRAM) для ...",
+    "channel": "Сигнал-Шум",
+    "collected": "2026-12-26",
+    "url": "https://www.youtube.com/watch?v=VAcn_MtF68g",
+    "characters": 17972,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Spreadsheets": null,
+      "Email": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
   }
 ]
