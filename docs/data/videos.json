@@ -5620,5 +5620,71 @@
       "RTX": null,
       "MLX": null
     }
+  },
+  {
+    "id": "9_uJOuxbzq0",
+    "title": "How to Run AI on a Computer Offline and for Free",
+    "channel": "Web3nity",
+    "collected": "2026-12-27",
+    "url": "https://www.youtube.com/watch?v=9_uJOuxbzq0",
+    "characters": 25863,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Spreadsheets": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "ygtp8Z5Mslk",
+    "title": "AI-powered document management (LLM). Paperless NGX ...",
+    "channel": "RomNero",
+    "collected": "2026-12-27",
+    "url": "https://www.youtube.com/watch?v=ygtp8Z5Mslk",
+    "characters": 34695,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "Spreadsheets": null,
+      "Email": null
+    }
+  },
+  {
+    "id": "i0CHdNl2vbA",
+    "title": "What Is Ollama? A Complete Practical Guide 2025",
+    "channel": "Web3Day AI",
+    "collected": "2026-12-27",
+    "url": "https://www.youtube.com/watch?v=i0CHdNl2vbA",
+    "characters": 9848,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "RTX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "wXX9y-C5PMw",
+    "title": "Бесплатный AI-агент в VSCode на твоём ПК",
+    "channel": "hq-web / AI-инструменты / разработка",
+    "collected": "2026-12-27",
+    "url": "https://www.youtube.com/watch?v=wXX9y-C5PMw",
+    "characters": 12173,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Email": null,
+      "Agents": null,
+      "Mac mini": null,
+      "Ollama": null
+    }
   }
 ]
