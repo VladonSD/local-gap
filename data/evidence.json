@@ -1,6 +1,6 @@
 {
  "about": "Hands-on tests of the models this project tracks, found by web search. Each entry links to its source; the summary line is this project's own wording of what the search result says. Entries marked \"firecrawl\" were collected automatically by localgap/evidence.py.",
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "models": {
   "Qwen 3.8 27B": [
    {
@@ -293,11 +293,37 @@
     "collected": "2026-12-23",
     "by": "firecrawl"
    }
+  ],
+  "Mistral 5 Flash Preview": [
+   {
+    "url": "https://www.youtube.com/watch?v=y9EWN6oBGiU",
+    "title": "Is Mistral 5 Free? Vibe & API Tested vs $14.99 Pro",
+    "site": "youtube.com",
+    "published": "2026-12-26",
+    "hardware": "Nvidia Hopper GPU",
+    "quant": "",
+    "speed": "3 seconds",
+    "summary": "Vibe free is usable for quick builds but doesn't include Mistral 5.",
+    "collected": "2026-12-28",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "title": "Mistral 5. Nano and Flash",
+    "site": "mistral.ai",
+    "published": "2026-12-17",
+    "hardware": "NVIDIA Hopper GPU",
+    "quant": "",
+    "speed": "over 15x faster",
+    "summary": "Mistral 5 Flash and Nano outperform larger models in various tasks, achieving impressive results efficiently.",
+    "collected": "2026-12-28",
+    "by": "firecrawl"
+   }
   ]
  },
  "searched": {
   "medgemma-2-26B-A4B-it": "2026-12-17",
-  "Mistral 5 Flash Preview": "2026-12-20",
+  "Mistral 5 Flash Preview": "2026-12-28",
   "NemoChonk-Nano-95B-A7B-Preview": "2026-12-20",
   "Muse Glimmer 1.5": "2026-12-23",
   "Mistral 5 Nano Preview": "2026-12-23",

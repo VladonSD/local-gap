@@ -5686,5 +5686,96 @@
       "Mac mini": null,
       "Ollama": null
     }
+  },
+  {
+    "id": "aQDnMynfot0",
+    "title": "olmOCR-2 : Better than Deepseek-OCR & PaddleOCR",
+    "channel": "Codedigipt",
+    "collected": "2026-12-28",
+    "url": "https://www.youtube.com/watch?v=aQDnMynfot0",
+    "characters": 6493,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "c-P4394y6Zc",
+    "title": "Mistral OCR vs PaddleOCR-VL Benchmarked",
+    "channel": "Tech with Aditya Mangal",
+    "collected": "2026-12-28",
+    "url": "https://www.youtube.com/watch?v=c-P4394y6Zc",
+    "characters": 3242,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "PkxtbgNZX9g",
+    "title": "A Closer Look at PaddleOCR's Approach",
+    "channel": "Baidu Inc.",
+    "collected": "2026-12-28",
+    "url": "https://www.youtube.com/watch?v=PkxtbgNZX9g",
+    "characters": 4393,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "DygMF1uu10I",
+    "title": "How to run GLM-OCR, a state-of-the-art OCR model, 100% ...",
+    "channel": "Niels Rogge",
+    "collected": "2026-12-28",
+    "url": "https://www.youtube.com/watch?v=DygMF1uu10I",
+    "characters": 11653,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "E-rFPGv8k9Y",
+    "title": "Which OCR Model Wins in 2025?",
+    "channel": "Labellerr AI",
+    "collected": "2026-12-28",
+    "url": "https://www.youtube.com/watch?v=E-rFPGv8k9Y",
+    "characters": 21636,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
+  },
+  {
+    "id": "zcikIautNR4",
+    "title": "olmOCR-7B - Amazing AI Model for OCR - Image/PDF/Table to ...",
+    "channel": "Aleksandar Haber PhD",
+    "collected": "2026-12-28",
+    "url": "https://www.youtube.com/watch?v=zcikIautNR4",
+    "characters": 11148,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Invoices & OCR": null
+    }
   }
 ]
