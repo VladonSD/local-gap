@@ -47,3 +47,7 @@ date,tier,lag_days,model,score,matched_model,matched_released
 2026-12-28,128gb,298,Mistral 5 Nano Preview,157.4,GPT-5.4 Pro,2026-03-05
 2026-12-28,512gb,298,Mistral 5 Flash Preview,160.1,GPT-5.4 Pro,2026-03-05
 2026-12-28,any,249,Kimi K3.1 Pro,161.1,GPT-5.5 Pro,2026-04-23
+2026-12-29,32gb,383,Muse Glimmer 1.5,156.4,GPT-5.2 Pro,2025-12-11
+2026-12-29,128gb,383,Mistral 5 Nano Preview,157.0,GPT-5.2 Pro,2025-12-11
+2026-12-29,512gb,299,Mistral 5 Flash Preview,160.1,GPT-5.4 Pro,2026-03-05
+2026-12-29,any,250,Kimi K3.1 Pro,161.2,GPT-5.5 Pro,2026-04-23

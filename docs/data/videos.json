@@ -5777,5 +5777,79 @@
       "Documents": null,
       "Invoices & OCR": null
     }
+  },
+  {
+    "id": "Tu3K-VJ6eaU",
+    "title": "Qwen vs Opus 5.5: Can Free Local AI Match Claude?",
+    "channel": "Josh's DevBox",
+    "collected": "2026-12-29",
+    "url": "https://www.youtube.com/watch?v=Tu3K-VJ6eaU",
+    "characters": 8116,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Spreadsheets": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "_kAf7rd2l8Q",
+    "title": "I Tested Qwen 4 Max: Alibaba's 2.4T AI Model vs Claude (10x ...",
+    "channel": "The Metaverse Guy",
+    "collected": "2026-12-29",
+    "url": "https://www.youtube.com/watch?v=_kAf7rd2l8Q",
+    "characters": 13781,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
+  },
+  {
+    "id": "RQr6B3BdcsA",
+    "title": "I Switched After This: GPT-5 vs Claude vs Qwen",
+    "channel": "Rob Shocks - Switch Dimension",
+    "collected": "2026-12-29",
+    "url": "https://www.youtube.com/watch?v=RQr6B3BdcsA",
+    "characters": 19578,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Invoices & OCR": null,
+      "Email": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "cUwH8wxYDx8",
+    "title": "Pi + Ollama I Replaced Claude Code With This FREE Local ...",
+    "channel": "Leon van Zyl",
+    "collected": "2026-12-29",
+    "url": "https://www.youtube.com/watch?v=cUwH8wxYDx8",
+    "characters": 24518,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Documents": null,
+      "Agents": null
+    }
+  },
+  {
+    "id": "YXab4P4Gro8",
+    "title": "Qwen 3.7 Max: The Model Beating Claude Opus (Nobody's ...",
+    "channel": "Universe of AI",
+    "collected": "2026-12-29",
+    "url": "https://www.youtube.com/watch?v=YXab4P4Gro8",
+    "characters": 9687,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Agents": null
+    }
   }
 ]
