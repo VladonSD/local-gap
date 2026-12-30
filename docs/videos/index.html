@@ -7,16 +7,26 @@
 <link rel="stylesheet" href="../assets/reports.css"><script defer src="../assets/reports.js"></script></head>
 <body class="report"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="../">Local AI Gap</a><nav aria-label="Site"><a href="../">Gap</a><a href="../office/">Office</a><a href="../speed/">Speed</a><a href="../videos/" aria-current="page">Videos</a><a href="https://github.com/VladonSD/local-gap">GitHub</a></nav></header>
-<main id="main"><section><p class="eyebrow">235 channel names · 51 timed transcripts</p>
-    <h1>364 local AI videos indexed by topic</h1>
+<main id="main"><section><p class="eyebrow">238 channel names · 51 timed transcripts</p>
+    <h1>369 local AI videos indexed by topic</h1>
     <p class="lede">Find a demo by hardware, model or task. Linked times jump to the first caption line matching that topic. A mention alone tells you nothing about how well the model performed.</p>
     <p class="note">For results checked against the captions, see <a href="../speed/">speed readings</a> and <a href="../office/">office tasks</a>. Download the <a href="../data/videos.json">index (JSON)</a>.</p>
     <div class="filters"><label>Search videos<input type="search" placeholder="Try Qwen, Mac mini or OCR"></label>
     <label>Caption topic<select id="topic"><option value="">All topics</option><option>Agents</option><option>Documents</option><option>Email</option><option>Invoices &amp; OCR</option><option>MLX</option><option>Mac Studio</option><option>Mac mini</option><option>Meetings</option><option>Ollama</option><option>RTX</option><option>Speed</option><option>Spreadsheets</option></select></label>
     <label>Source<select id="source"><option value="">All transcripts</option><option value="YouTube">Timed captions</option><option value="Firecrawl">Firecrawl text</option></select></label></div>
-    <p class="note" id="count" role="status">364 videos</p>
+    <p class="note" id="count" role="status">369 videos</p>
     <details><summary>How the index works</summary><p>Firecrawl searches YouTube using 30 rotating queries plus a small seed list. We deduplicate by video ID and require at least 500 transcript characters. Topic rules scan only the caption body. Auto captions may contain errors. Firecrawl text has no timecodes. We publish metadata and matches only. This sample includes tutorials, reviews and potentially sponsored videos.</p></details>
-    <ul class="library"><li data-topics="Spreadsheets|Agents" data-source="Firecrawl">
+    <ul class="library"><li data-topics="Speed|Agents|Mac Studio|MLX|Ollama" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 16,079 characters</small>
+        <a href="https://www.youtube.com/watch?v=b1WYs_tmpCw">Can Local AI Write Your Entire Codebase? (Live Test)</a><div>Speed · Agents · Mac Studio · MLX · Ollama</div></li><li data-topics="Speed|Agents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>AIex The AI Workbench · Firecrawl · 12,670 characters</small>
+        <a href="https://www.youtube.com/watch?v=doznj7c24q0">Can Mac Studio M5 Ultra Replace a Cloud Coding Agent?</a><div>Speed · Agents · Mac Studio · MLX</div></li><li data-topics="Speed|Agents|Mac Studio|RTX" data-source="Firecrawl">
+        <small>Forward Pass · Firecrawl · 5,706 characters</small>
+        <a href="https://www.youtube.com/watch?v=PfSDw9IgdgM">Which AI Models Can M5 Ultra Mac Studio Actually Run?</a><div>Speed · Agents · Mac Studio · RTX</div></li><li data-topics="Speed|RTX" data-source="Firecrawl">
+        <small>Hugging Face · Firecrawl · 2,411 characters</small>
+        <a href="https://www.youtube.com/watch?v=qaP4pymNrEc">RTX 5090 vs M5 Ultra: Which AI Powerhouse Wins?</a><div>Speed · RTX</div></li><li data-topics="Speed|Agents|RTX|MLX" data-source="Firecrawl">
+        <small>WisdomFac · Firecrawl · 9,940 characters</small>
+        <a href="https://www.youtube.com/watch?v=UJwaRlcZ4W8">What can the M5 Ultra actually run?</a><div>Speed · Agents · RTX · MLX</div></li><li data-topics="Spreadsheets|Agents" data-source="Firecrawl">
         <small>Josh&#x27;s DevBox · Firecrawl · 8,116 characters</small>
         <a href="https://www.youtube.com/watch?v=Tu3K-VJ6eaU">Qwen vs Opus 5.5: Can Free Local AI Match Claude?</a><div>Spreadsheets · Agents</div></li><li data-topics="Agents" data-source="Firecrawl">
         <small>The Metaverse Guy · Firecrawl · 13,781 characters</small>

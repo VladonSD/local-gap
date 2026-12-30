@@ -13,12 +13,12 @@ Live page: https://localaigap.com/
 <!-- gap:start -->
 | Hardware class | Strongest open-weight model that fits | Behind the closed frontier | Closed models were there | Across all scales |
 |---|---|---|---|---|
-| **32 GB** (one consumer GPU or a laptop) | Muse Glimmer 1.5 (30B) | **12.6 months** (383 days) | 11 Dec 2025 (GPT-5.2 Pro) | 6.7 to 28.7 months |
-| **128 GB** (DGX Spark, Mac Studio M5 Max, Ryzen AI Max) | Mistral 5 Nano Preview (95B) | **12.6 months** (383 days) | 11 Dec 2025 (GPT-5.2 Pro) | 5.2 to 28.7 months |
-| **512 GB** (Mac Studio M5 Ultra) | Mistral 5 Flash Preview (422B) | **9.8 months** (299 days) | 5 Mar 2026 (GPT-5.4 Pro) | 3.9 to 20.4 months |
-| **Any size** (datacenter hardware) | Kimi K3.1 Pro (2.8T) | **8.2 months** (250 days) | 23 Apr 2026 (GPT-5.5 Pro) | 3.9 to 13.3 months |
+| **32 GB** (one consumer GPU or a laptop) | Muse Glimmer 1.5 (30B) | **12.6 months** (384 days) | 11 Dec 2025 (GPT-5.2 Pro) | 6.7 to 28.8 months |
+| **128 GB** (DGX Spark, Mac Studio M5 Max, Ryzen AI Max) | Mistral 5 Nano Preview (95B) | **12.6 months** (384 days) | 11 Dec 2025 (GPT-5.2 Pro) | 5.2 to 28.8 months |
+| **512 GB** (Mac Studio M5 Ultra) | Mistral 5 Flash Preview (422B) | **9.9 months** (300 days) | 5 Mar 2026 (GPT-5.4 Pro) | 3.9 to 20.5 months |
+| **Any size** (datacenter hardware) | Kimi K3.1 Pro (2.8T) | **8.2 months** (251 days) | 23 Apr 2026 (GPT-5.5 Pro) | 3.9 to 13.4 months |
 
-As of 29 Dec 2026. Closed frontier: Claude Opus 5.6 (Anthropic). The headline column uses the [Epoch Capabilities Index](https://epoch.ai/eci); the last column spans every scale tracked, including [LMArena](https://lmarena.ai) votes and single benchmarks.
+As of 30 Dec 2026. Closed frontier: Claude Opus 5.6 (Anthropic). The headline column uses the [Epoch Capabilities Index](https://epoch.ai/eci); the last column spans every scale tracked, including [LMArena](https://lmarena.ai) votes and single benchmarks.
 <!-- gap:end -->
 
 A scheduled GitHub Action rewrites this table every day.

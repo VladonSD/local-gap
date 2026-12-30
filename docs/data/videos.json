@@ -5851,5 +5851,89 @@
     "topics": {
       "Agents": null
     }
+  },
+  {
+    "id": "b1WYs_tmpCw",
+    "title": "Can Local AI Write Your Entire Codebase? (Live Test)",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-30",
+    "url": "https://www.youtube.com/watch?v=b1WYs_tmpCw",
+    "characters": 16079,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "doznj7c24q0",
+    "title": "Can Mac Studio M5 Ultra Replace a Cloud Coding Agent?",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-30",
+    "url": "https://www.youtube.com/watch?v=doznj7c24q0",
+    "characters": 12670,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "PfSDw9IgdgM",
+    "title": "Which AI Models Can M5 Ultra Mac Studio Actually Run?",
+    "channel": "Forward Pass",
+    "collected": "2026-12-30",
+    "url": "https://www.youtube.com/watch?v=PfSDw9IgdgM",
+    "characters": 5706,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "qaP4pymNrEc",
+    "title": "RTX 5090 vs M5 Ultra: Which AI Powerhouse Wins?",
+    "channel": "Hugging Face",
+    "collected": "2026-12-30",
+    "url": "https://www.youtube.com/watch?v=qaP4pymNrEc",
+    "characters": 2411,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "UJwaRlcZ4W8",
+    "title": "What can the M5 Ultra actually run?",
+    "channel": "WisdomFac",
+    "collected": "2026-12-30",
+    "url": "https://www.youtube.com/watch?v=UJwaRlcZ4W8",
+    "characters": 9940,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null,
+      "MLX": null
+    }
   }
 ]
