@@ -5935,5 +5935,139 @@
       "RTX": null,
       "MLX": null
     }
+  },
+  {
+    "id": "YkHDlCWRggk",
+    "title": "Two Mac Studios in a Backpack: DeepSeek Running Offline at 220 token/s",
+    "channel": "Open Geek Lab",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=YkHDlCWRggk",
+    "characters": 976,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null
+    }
+  },
+  {
+    "id": "U82na7grEik",
+    "title": "DeepSeek V4.1 Flash Is Here: Cheap, Fast and It Runs at Home",
+    "channel": "hinter",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=U82na7grEik",
+    "characters": 7661,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "zY11Mss9fsw",
+    "title": "I Joined Macbook M5 Max and Studio M5 Ultra to Run a 432 GB Model",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=zY11Mss9fsw",
+    "characters": 10108,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "6tihP50zlcE",
+    "title": "Every Way to Get 512GB of VRAM for Local AI (at Full Context)",
+    "channel": "Kai",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=6tihP50zlcE",
+    "characters": 19660,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "4m9yn2Bx4UU",
+    "title": "Run DeepSeek V4.1 Flash 1214 Faster on Your PC",
+    "channel": "AI Hardware & VRAM",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=4m9yn2Bx4UU",
+    "characters": 10746,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "Mr9sj51ccoE",
+    "title": "Mac Studio M5 Ultra 512GB: Local Coding Agents at 512K Context",
+    "channel": "l8w8",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=Mr9sj51ccoE",
+    "characters": 7263,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "JPHT9AvoPSA",
+    "title": "Every Way to Get 256 GB of VRAM for Local AI at Full Context",
+    "channel": "Kai",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=JPHT9AvoPSA",
+    "characters": 24432,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "2SwNN9o1eik",
+    "title": "Best Local AI Model for Coding on a Mac? DeepSeek V4.1 Flash vs GLM 5.3",
+    "channel": "AIex The AI Workbench",
+    "collected": "2026-12-31",
+    "url": "https://www.youtube.com/watch?v=2SwNN9o1eik",
+    "characters": 14046,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
   }
 ]

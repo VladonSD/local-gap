@@ -1,6 +1,6 @@
 {
  "about": "Hands-on tests of the models this project tracks, found by web search. Each entry links to its source; the summary line is this project's own wording of what the search result says. Entries marked \"firecrawl\" were collected automatically by localgap/evidence.py.",
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "models": {
   "Qwen 3.8 27B": [
    {
@@ -218,6 +218,42 @@
   ],
   "Muse Glimmer 1.5": [
    {
+    "url": "https://x.com/analogalok/status/2138579615904047513",
+    "title": "Alok (@analogalok) on X",
+    "site": "x.com",
+    "published": "2026-12-31",
+    "hardware": "RTX 4060 Laptop 8 GB, 16 GB RAM",
+    "quant": "Q4_K",
+    "speed": "5-11 tokens/sec",
+    "summary": "Muse Glimmer 1.5 can run on an 8 GB VRAM GPU with optimizations.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://amd.com/en/blogs/2026/run-muse-glimmer-15-on-amd-ryzen-ai-max-agentic-pcs.html",
+    "title": "Run Muse Glimmer 1.5 on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+    "site": "amd.com",
+    "published": "2026-12-29",
+    "hardware": "AMD Ryzen™ AI Max+ 395 processor, 128 GB",
+    "quant": "UD-Q4_K_XL",
+    "speed": "60 tokens/s",
+    "summary": "Muse Glimmer 1.5 shows promising performance on AMD hardware with good token generation rates.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://youtube.com/watch?v=Gie8GhxTyuQ",
+    "title": "Muse Glimmer 1.5: Same Score, Less Waiting | Mac mini 64GB Benchmark",
+    "site": "youtube.com",
+    "published": "2026-12-24",
+    "hardware": "64GB M5 Pro Mac Mini",
+    "quant": "Q80 Q4 K",
+    "speed": "18.3 tokens/s",
+    "summary": "Glimmer 1.5 reduced response time and memory usage compared to the original version.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
     "url": "https://note.com/akb428/n/n167035a3fd47?hl=en",
     "title": "Muse Glimmer 1.5 writes Japanese well and is decent at ...",
     "site": "note.com",
@@ -227,6 +263,30 @@
     "speed": "135 tokens/s",
     "summary": "Muse Glimmer 1.5 excels in creating web games, illustrations, and novels, but struggles with censorship.",
     "collected": "2026-12-23",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://coolspeed.org/blog/muse-glimmer-1-5-rtx-3090",
+    "title": "Running Muse Glimmer 1.5 on a single RTX 3090: tokens per second, measured",
+    "site": "coolspeed.org",
+    "published": "2026-12-19",
+    "hardware": "RTX 3090 24 GB",
+    "quant": "4-bit (INT4)",
+    "speed": "44–52 tokens/s",
+    "summary": "The performance of Muse Glimmer 1.5 varies significantly based on the setup and request type.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+    "site": "research.meta.ai",
+    "published": "2026-12-18",
+    "hardware": "MacBook Pro (M5 Max, 64 GB)",
+    "quant": "INT4, NVFP4",
+    "speed": "4.0K tokens/s",
+    "summary": "Muse Glimmer 1.5 runs locally, enabling efficient handling of complex tasks.",
+    "collected": "2026-12-31",
     "by": "firecrawl"
    },
    {
@@ -244,6 +304,42 @@
   ],
   "Mistral 5 Nano Preview": [
    {
+    "url": "https://madweights.ai",
+    "title": "MadWeights: large AI models on hardware people own",
+    "site": "madweights.ai",
+    "published": "2026-12-28",
+    "hardware": "2 × Tesla V100 32 GB",
+    "quant": "NemoChonksFNX",
+    "speed": "260 tok/s",
+    "summary": "The Mistral 5 Nano performed well, filling the context window efficiently.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://kingy.ai/blog/mistral-5-nano-strix-halo",
+    "title": "Mistral 5 Nano Preview on Strix Halo: Which of four engines was fastest?",
+    "site": "kingy.ai",
+    "published": "2026-12-22",
+    "hardware": "Lucy AI Studio, Ryzen AI Max+ 395, Radeon 8060S, 128 GB",
+    "quant": "Original MXFP4 weights",
+    "speed": "79.4 tokens/s",
+    "summary": "Crucible outperformed other engines in both speed and accuracy tests.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://youtube.com/watch?v=4ZAkyF2Y5WM",
+    "title": "Mistral 5 Nano (95B) Hit 102 Tokens a Second on One RTX 3090",
+    "site": "youtube.com",
+    "published": "2026-12-21",
+    "hardware": "RTX 3090, 64 GB",
+    "quant": "Q8_0-MXFP4 + MTP-2 draft",
+    "speed": "102 tokens/s",
+    "summary": "A 95 billion parameter model can run fast on a normal RTX 3090 machine.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
     "url": "https://www.youtube.com/watch?v=vaUqliiHkEo",
     "title": "MISTRAL IS BACK?! The 95B Open Model That Runs On ...",
     "site": "youtube.com",
@@ -253,6 +349,18 @@
     "speed": "22.8 tokens/s",
     "summary": "Mistral 5 Nano can run on a 12 GB GPU, producing useful applications, but is slower than some alternatives.",
     "collected": "2026-12-23",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://teapawt.net/niklaslenz_ai/status/2133911477161504839",
+    "title": "Niklas (@niklaslenz_ai)",
+    "site": "teapawt.net",
+    "published": "2026-12-18",
+    "hardware": "one DGX Spark with 128 GB",
+    "quant": "E32",
+    "speed": "46.8 tok/s",
+    "summary": "E32 improves speed significantly over the stock model settings.",
+    "collected": "2026-12-31",
     "by": "firecrawl"
    },
    {
@@ -319,14 +427,53 @@
     "collected": "2026-12-28",
     "by": "firecrawl"
    }
+  ],
+  "Hy4.1-flash": [
+   {
+    "url": "https://lcz.me/topic/4299/1",
+    "title": "【凑热闹】单卡 RTX PRO 6000D 84GB 跑 HY4.1 Flash 220B：Basalt v0.12.0＋Engram RAM，512K 热解码稳定 130 tok/s，真实多轮 TTFT 0.27s",
+    "site": "lcz.me",
+    "published": "2026-12-29",
+    "hardware": "RTX PRO 6000D 84GB",
+    "quant": "NVFP4",
+    "speed": "130.9 tok/s",
+    "summary": "The model achieved approximately 130 tokens per second using optimized configurations.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://allsmartllm.com/en/engineering/hy4-1-flash-dgx-spark",
+    "title": "Hy4.1 Flash on the DGX Spark: strong, but too slow",
+    "site": "allsmartllm.com",
+    "published": "2026-12-28",
+    "hardware": "NVIDIA DGX Spark",
+    "quant": "NVFP4",
+    "speed": "24 to 34 tokens/s",
+    "summary": "Hy4.1 Flash is slow on the DGX Spark, but may perform better on faster hardware.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   },
+   {
+    "url": "https://arca.live/b/alpaca/193511887?p=1&target=all",
+    "title": "[벤치/후기] 7900 XTX 24GB + 64GB 램으로 Hy4.1-Flash 모델 35tok/s(실사용중) - Ai 언어모델 로컬 채널",
+    "site": "arca.live",
+    "published": "2026-12-27",
+    "hardware": "RX 7900 XTX 24GB + Ryzen 7 7800X3D (64GB RAM)",
+    "quant": "Maya-M (3.5 bpw)",
+    "speed": "35 tok/s",
+    "summary": "Hy4.1-Flash performs well on local hardware with significant capabilities.",
+    "collected": "2026-12-31",
+    "by": "firecrawl"
+   }
   ]
  },
  "searched": {
   "medgemma-2-26B-A4B-it": "2026-12-17",
   "Mistral 5 Flash Preview": "2026-12-28",
   "NemoChonk-Nano-95B-A7B-Preview": "2026-12-20",
-  "Muse Glimmer 1.5": "2026-12-23",
-  "Mistral 5 Nano Preview": "2026-12-23",
-  "Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-23"
+  "Muse Glimmer 1.5": "2026-12-31",
+  "Mistral 5 Nano Preview": "2026-12-31",
+  "Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-23",
+  "Hy4.1-flash": "2026-12-31"
  }
 }
