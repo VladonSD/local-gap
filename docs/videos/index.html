@@ -7,16 +7,34 @@
 <link rel="stylesheet" href="../assets/reports.css"><script defer src="../assets/reports.js"></script></head>
 <body class="report"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="../">Local AI Gap</a><nav aria-label="Site"><a href="../">Gap</a><a href="../office/">Office</a><a href="../speed/">Speed</a><a href="../videos/" aria-current="page">Videos</a><a href="https://github.com/VladonSD/local-gap">GitHub</a></nav></header>
-<main id="main"><section><p class="eyebrow">241 channel names · 51 timed transcripts</p>
-    <h1>377 local AI videos indexed by topic</h1>
+<main id="main"><section><p class="eyebrow">247 channel names · 51 timed transcripts</p>
+    <h1>386 local AI videos indexed by topic</h1>
     <p class="lede">Find a demo by hardware, model or task. Linked times jump to the first caption line matching that topic. A mention alone tells you nothing about how well the model performed.</p>
     <p class="note">For results checked against the captions, see <a href="../speed/">speed readings</a> and <a href="../office/">office tasks</a>. Download the <a href="../data/videos.json">index (JSON)</a>.</p>
     <div class="filters"><label>Search videos<input type="search" placeholder="Try Qwen, Mac mini or OCR"></label>
     <label>Caption topic<select id="topic"><option value="">All topics</option><option>Agents</option><option>Documents</option><option>Email</option><option>Invoices &amp; OCR</option><option>MLX</option><option>Mac Studio</option><option>Mac mini</option><option>Meetings</option><option>Ollama</option><option>RTX</option><option>Speed</option><option>Spreadsheets</option></select></label>
     <label>Source<select id="source"><option value="">All transcripts</option><option value="YouTube">Timed captions</option><option value="Firecrawl">Firecrawl text</option></select></label></div>
-    <p class="note" id="count" role="status">377 videos</p>
+    <p class="note" id="count" role="status">386 videos</p>
     <details><summary>How the index works</summary><p>Firecrawl searches YouTube using 30 rotating queries plus a small seed list. We deduplicate by video ID and require at least 500 transcript characters. Topic rules scan only the caption body. Auto captions may contain errors. Firecrawl text has no timecodes. We publish metadata and matches only. This sample includes tutorials, reviews and potentially sponsored videos.</p></details>
-    <ul class="library"><li data-topics="Speed" data-source="Firecrawl">
+    <ul class="library"><li data-topics="Speed|Agents|Mac Studio|MLX" data-source="Firecrawl">
+        <small>Alex Ziskind · Firecrawl · 14,509 characters</small>
+        <a href="https://www.youtube.com/watch?v=Ze5XLooTt6g">youtube.com/watch</a><div>Speed · Agents · Mac Studio · MLX</div></li><li data-topics="Speed|Mac Studio|RTX" data-source="Firecrawl">
+        <small>yvslnt · Firecrawl · 7,528 characters</small>
+        <a href="https://www.youtube.com/watch?v=Iuxaq6QkFmw">GLM 5.4 Local: Why 16GB GPUs Take 9 Hours</a><div>Speed · Mac Studio · RTX</div></li><li data-topics="Speed|Mac Studio|Mac mini" data-source="Firecrawl">
+        <small>Code Craft Studio · Firecrawl · 3,957 characters</small>
+        <a href="https://www.youtube.com/watch?v=urYvrFXY8_Y">Best Mac for Local LLMs: M1 to M5 Ultra, Which Chip Is Worth It?</a><div>Speed · Mac Studio · Mac mini</div></li><li data-topics="Speed|Agents|Mac Studio|RTX" data-source="Firecrawl">
+        <small>Kai · Firecrawl · 16,053 characters</small>
+        <a href="https://www.youtube.com/watch?v=_NZeV2uOVnk">Mac Studio vs DGX Spark: Which Is Better for Local AI?</a><div>Speed · Agents · Mac Studio · RTX</div></li><li data-topics="Speed|Documents|Mac Studio|Mac mini|MLX|Ollama" data-source="Firecrawl">
+        <small>Ring Zero · Firecrawl · 4,785 characters</small>
+        <a href="https://www.youtube.com/watch?v=QiyTfZ9xemA">Ollama vs LM Studio vs MLX on Mac: Which Runs AI Fastest? (2026)</a><div>Speed · Documents · Mac Studio · Mac mini · MLX · Ollama</div></li><li data-topics="Speed|Agents|RTX|MLX|Ollama" data-source="Firecrawl">
+        <small>Morgans Code · Firecrawl · 13,263 characters</small>
+        <a href="https://www.youtube.com/watch?v=mLGKwCQFrkg">Mistral 5 Nano: Can Your Card Run It? (12GB to 128GB + Mac)</a><div>Speed · Agents · RTX · MLX · Ollama</div></li><li data-topics="Speed|Documents|Mac Studio|RTX|MLX" data-source="Firecrawl">
+        <small>DD214 HQ · Firecrawl · 9,545 characters</small>
+        <a href="https://www.youtube.com/watch?v=J6V99AyWwKY">Mac Studio M5 Ultra 256GB vs RTX 5090 for Local AI: What Each Wins (2026)</a><div>Speed · Documents · Mac Studio · RTX · MLX</div></li><li data-topics="Speed|Documents|Mac Studio" data-source="Firecrawl">
+        <small>Tech and Chip News With Mike · Firecrawl · 2,116 characters</small>
+        <a href="https://www.youtube.com/watch?v=1e__k2YiQeI">Two 512 GB Macs. One Runs Local AI FASTER.</a><div>Speed · Documents · Mac Studio</div></li><li data-topics="Speed|RTX|MLX" data-source="Firecrawl">
+        <small>Compute Node · Firecrawl · 7,441 characters</small>
+        <a href="https://www.youtube.com/watch?v=GtHBvpQ2VfE">Apple Silicon vs. AI Servers: The Unified Memory Architecture Trap</a><div>Speed · RTX · MLX</div></li><li data-topics="Speed" data-source="Firecrawl">
         <small>Open Geek Lab · Firecrawl · 976 characters</small>
         <a href="https://www.youtube.com/watch?v=YkHDlCWRggk">Two Mac Studios in a Backpack: DeepSeek Running Offline at 220 token/s</a><div>Speed</div></li><li data-topics="Speed|Agents|Mac Studio|Ollama" data-source="Firecrawl">
         <small>hinter · Firecrawl · 7,661 characters</small>

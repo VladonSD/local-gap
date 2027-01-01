@@ -6069,5 +6069,158 @@
       "Mac Studio": null,
       "MLX": null
     }
+  },
+  {
+    "id": "Ze5XLooTt6g",
+    "title": "youtube.com/watch",
+    "channel": "Alex Ziskind",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=Ze5XLooTt6g",
+    "characters": 14509,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "Iuxaq6QkFmw",
+    "title": "GLM 5.4 Local: Why 16GB GPUs Take 9 Hours",
+    "channel": "yvslnt",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=Iuxaq6QkFmw",
+    "characters": 7528,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "urYvrFXY8_Y",
+    "title": "Best Mac for Local LLMs: M1 to M5 Ultra, Which Chip Is Worth It?",
+    "channel": "Code Craft Studio",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=urYvrFXY8_Y",
+    "characters": 3957,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Mac Studio": null,
+      "Mac mini": null
+    }
+  },
+  {
+    "id": "_NZeV2uOVnk",
+    "title": "Mac Studio vs DGX Spark: Which Is Better for Local AI?",
+    "channel": "Kai",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=_NZeV2uOVnk",
+    "characters": 16053,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "Mac Studio": null,
+      "RTX": null
+    }
+  },
+  {
+    "id": "QiyTfZ9xemA",
+    "title": "Ollama vs LM Studio vs MLX on Mac: Which Runs AI Fastest? (2026)",
+    "channel": "Ring Zero",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=QiyTfZ9xemA",
+    "characters": 4785,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null,
+      "Mac mini": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "mLGKwCQFrkg",
+    "title": "Mistral 5 Nano: Can Your Card Run It? (12GB to 128GB + Mac)",
+    "channel": "Morgans Code",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=mLGKwCQFrkg",
+    "characters": 13263,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Agents": null,
+      "RTX": null,
+      "MLX": null,
+      "Ollama": null
+    }
+  },
+  {
+    "id": "J6V99AyWwKY",
+    "title": "Mac Studio M5 Ultra 256GB vs RTX 5090 for Local AI: What Each Wins (2026)",
+    "channel": "DD214 HQ",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=J6V99AyWwKY",
+    "characters": 9545,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null,
+      "RTX": null,
+      "MLX": null
+    }
+  },
+  {
+    "id": "1e__k2YiQeI",
+    "title": "Two 512 GB Macs. One Runs Local AI FASTER.",
+    "channel": "Tech and Chip News With Mike",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=1e__k2YiQeI",
+    "characters": 2116,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "Documents": null,
+      "Mac Studio": null
+    }
+  },
+  {
+    "id": "GtHBvpQ2VfE",
+    "title": "Apple Silicon vs. AI Servers: The Unified Memory Architecture Trap",
+    "channel": "Compute Node",
+    "collected": "2027-01-01",
+    "url": "https://www.youtube.com/watch?v=GtHBvpQ2VfE",
+    "characters": 7441,
+    "source": "Firecrawl",
+    "language": null,
+    "auto": null,
+    "topics": {
+      "Speed": null,
+      "RTX": null,
+      "MLX": null
+    }
   }
 ]
